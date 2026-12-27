@@ -6,13 +6,13 @@ E: "I am fine, it is just that the process was poorly designed." Compare: "I am 
 O: The samples are small, amygdala activity is not the same as how you feel, and I know of no large preregistered replication of the original. Treat it as a cheap habit with modest support.
 Q: Which is a label, not an explanation?
 + "I'm envious"
-- "I feel like they never listen"
-- "I feel that this was unfair"
+- "I'm being ignored"
+- "I feel judged"
 Y: "I feel like" and "I feel that" usually introduce a thought.
 Q: What does lower amygdala activity show?
 + A change in brain response, which is not the same as less distress
-- The person feels better
-- The emotion is gone
+- That the person now feels better, whether or not they are able to say so
+- That the emotion has been processed and is not likely to come back again
 Y: Inferring a feeling from a brain region is a leap.
 K: What are you feeling right now, in one word? What is the second word, underneath?
 M: There is no wrong answer, except a sentence that begins with "that".
@@ -33,8 +33,8 @@ Q: Why might a finer word help?
 Y: The value is in what it lets you do next.
 Q: What do we not know?
 + Whether granularity causes better coping
-- Whether people differ in it
-- Whether the two go together
+- Whether people differ in their granularity
+- Whether granularity and coping go together
 Y: Correlated, not shown to cause. You know this ladder.
 K: Take the last time you said "stressed". Which of these was it: overloaded, afraid, resentful, uncertain, lonely?
 M: Pick one and say what it would have asked you to do.
@@ -74,8 +74,8 @@ Q: What makes intellectualization hard to spot?
 Y: Accuracy is the disguise. The sign is what is missing, not what is wrong.
 Q: Where does Vaillant place it?
 + In the middle: better than denial, less mature than humor
-- Among the most harmful
-- Among the most mature
+- Near the bottom: as immature as denial, and harder to change
+- At the top: together with humor, because it uses the intellect
 Y: It is a decent tool that turns costly when it is the only one.
 K: Which subject do you explain most fluently that you have never cried about?
 M: You do not have to write the answer here. Notice whether you began to explain.
@@ -94,8 +94,8 @@ Q: Confidence matching accuracy is called:
 Y: It is the inner version of a good Brier score.
 Q: What is the problem with heartbeat counting?
 + People can score well by guessing a normal heart rate
-- Hearts beat irregularly
-- It is painful
+- People score badly because their hearts beat irregularly
+- People score well only if they are very anxious already
 Y: A test you can pass with general knowledge does not show perception.
 K: What are your body's first three signs of overload? How early do you notice each?
 M: Put them in the order they arrive. The earliest is the most useful and the easiest to ignore.
@@ -115,8 +115,8 @@ Q: On Nussbaum's view, what can you ask of an emotion?
 Y: Judgments can be correct, mistaken or out of proportion.
 Q: What is a strong objection?
 + Fear can persist when you fully believe there is no danger
-- Emotions are unpleasant
-- Women are more emotional
+- Fear disappears once you stop believing that there is danger
+- Fear is unpleasant, and judgments are neither good nor bad
 Y: If the emotion were the judgment, changing the judgment should end it.
 K: Take a strong feeling from this week. Finish the sentence: "This says that ... matters, and that ... is happening to it."
 M: Then ask which half you would check first.
@@ -131,13 +131,13 @@ E: In Sophocles, Antigone buries her brother against the law and Creon defends t
 O: The whole theory of catharsis rests on one disputed sentence in the Poetics.
 Q: Why can rules not replace practical wisdom?
 + Knowing which rule fits this case is itself the skill
-- Rules are usually unjust
-- Aristotle disliked laws
+- Rules are written by people who have power over others
+- Rules only work when everybody in a city agrees on them
 Y: You would need another rule for applying the rule, and so on.
 Q: How firm is our knowledge of what "catharsis" means?
 + Not very: it depends on one contested sentence
-- Settled: it means release
-- Settled: it means moral lesson
+- Fairly: most scholars agree that it means moral instruction
+- Very: Aristotle defines the word fully in the same chapter
 Y: Beware of anyone who explains it to you with great confidence.
 K: Think of a time when you followed the rule and it was wrong. What did you fail to see?
 M: Name the particular: a face, a pause, a detail in the file.
@@ -153,13 +153,13 @@ E: A friend tells you about a hard decision. You have a solution within forty se
 O: It can be an excuse for vagueness. A surgeon or an engineer should reach after fact, promptly. The skill is knowing which kind of question you are in.
 Q: What is Keats warning against?
 + Grabbing an answer to end the discomfort of not knowing
-- Using reason
-- Studying facts
+- Using feelings to answer a question that needs facts
+- Staying with a question for longer than it deserves
 Y: The reaching is a problem when irritation drives it.
 Q: When is negative capability the wrong tool?
 + When the question has an answer and people are waiting for it
-- When reading poetry
-- When a friend is grieving
+- When a poem has several meanings and none of them is final
+- When a friend is grieving and there is nothing you can fix
 Y: Bridges and dosages need answers.
 K: Which question in your life are you trying to close too soon?
 M: State it as a question. Leave it there.
@@ -175,13 +175,13 @@ E: "Difficult client." Look again: someone who has repeated the story to nine pe
 O: Attention is not enough. You can see a person with perfect justice and still not help. And sometimes a second look confirms the first.
 Q: What does Murdoch's example show?
 + Moral work can happen without any change in behavior
-- Mothers-in-law are unfair
-- Politeness is what matters
+- A change of view counts only when it leads to a kind act
+- Being polite to someone is the same as seeing them well
 Y: M's conduct was correct all along. What changed was the truth of her picture.
 Q: What makes M's second look attention, not wishful thinking?
 + She is trying to see justly, and could have been wrong
-- She decides to be nice
-- She ignores D's faults
+- She decides to be kind, and keeps to that decision whatever she sees
+- She stops looking at D's faults and so feels better about the marriage
 Y: The aim is accuracy. Kindness is often its result.
 K: Whom have you stopped looking at because you already know what they are like?
 M: Name one thing you have seen in them recently that does not fit.
@@ -199,13 +199,13 @@ E: In Bruegel's Harvesters most people see the wheat first, then the group eatin
 O: Small studies in medical schools report that trainees observe better afterward, but the designs are weak. Do it because it is worth doing. The proof of transfer is thin.
 Q: What does the second question do?
 + It ties the interpretation to something visible
-- It tests your art history
-- It finds the right answer
+- It tests whether you know the history of the work
+- It tells you which interpretation is the right one
 Y: "What makes you say that?" is the evidence habit in another medium.
 Q: How strong is the evidence that slow looking improves clinical observation?
 + Suggestive, from small and weak studies
-- Strong
-- It has been disproved
+- Strong, from large randomized trials
+- Negative, from several good trials
 Y: A promising "maybe".
 K: What did you see in the last five minutes of looking that you had missed in the first?
 M: Do the exercise first. If you noticed nothing new, look at the edges.
@@ -222,13 +222,13 @@ E: "Am I good enough?" cannot be answered by collecting more verdicts. "What wou
 O: "Live the question" can be a graceful way to avoid deciding. And Rilke's life was paid for in part by patrons, and by a family he had left.
 Q: What did Rilke refuse to do for the young poet?
 + Judge whether his poems were good
-- Answer his letters
-- Encourage him
+- Tell him how to live alone
+- Reply to his private doubts
 Y: He handed the question back, since outside approval could not settle it.
 Q: How does this differ from procrastination?
 + You act in the meantime, in the direction of the question
-- It does not differ
-- You wait until you are certain
+- You wait patiently, and act only once the answer has become clear
+- You keep busy with other things, so the question loses its urgency
 Y: Living the question is something you do.
 K: What would you do this month if no one would ever see or grade it?
 M: Something specific and small. Then ask why it is not on the calendar.
@@ -249,8 +249,8 @@ Q: What failed to replicate?
 Y: The celebrated claim was about one short exposure.
 Q: Lifelong readers score higher on empathy tests. This shows:
 + A correlation that could run either way
-- Reading builds empathy
-- Empathy tests are worthless
+- That years of reading build empathy
+- That empathic people do not need fiction
 Y: Back to the ladder.
 K: Which book gave you access to a life you could not have imagined? What did you do with it?
 M: The second half is where it matters.

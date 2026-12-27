@@ -7,13 +7,13 @@ E: Try it in your next paper. State the strongest opposing view before yours, in
 O: Honoring both sides can turn into never deciding. The Talmud does decide. And the circle of people allowed to argue was narrow: women, for the most part, were not in the room.
 Q: Why, according to the passage, did the law follow Hillel's school?
 + They were gentle and cited their opponents' view, often before their own
-- They were more numerous
-- Their reasoning was always better
+- They were more numerous, and in the Talmud the majority always decides the law
+- They reasoned more sharply, and won nearly all of the recorded debates
 Y: The passage gives authority to a way of arguing, not only to a conclusion.
 Q: What does keeping minority opinions do for a tradition?
 + It lets a later generation reopen the question
-- It makes the text longer
-- It shows that nothing is true
+- It proves to later readers that the majority was right
+- It shows that the law is only a matter of opinion
 Y: The Mishnah itself gives this reason: a later court may need the rejected view.
 K: Recall your last argument. Were you trying to find out or to win? What would the other person say?
 M: One test: did you ask a question whose answer you did not know?
@@ -29,13 +29,13 @@ E: You will not repair the mental health system. You will answer this person's l
 O: A phrase that comforts a tired person can also be used by an employer. "The work is never finished" is a dangerous sentence from someone who profits by it.
 Q: Which two excuses does Tarfon's saying remove?
 + Having to finish everything, and giving up because you cannot
-- Laziness and pride
-- Poverty and ignorance
+- Being too busy with other work, and being too poor to have the time
+- Not knowing enough to begin, and fearing what others will say
 Y: It holds a middle position that is hard to stand in.
 Q: What does Hillel's second question do?
 + It limits the self-assertion of the first
-- It cancels the first
-- It repeats the first
+- It gives a reason to delay the first
+- It says that others matter more than I
 Y: The order matters. He does not begin with self-denial.
 K: Which of Hillel's three questions do you avoid?
 M: People who help for a living often skip the first. People who plan for a living often skip the third.
@@ -72,13 +72,13 @@ E: A food parcel handed over in front of the neighbors, or a card that works at 
 O: The top rung suits people who can work. Some will always need care, and independence is not the only form of dignity. The disability movement says as much: everyone depends on others, and the question is on what terms.
 Q: What is at the top of the ladder?
 + Help that makes further help unnecessary
-- The largest anonymous gift
-- A gift given with joy
+- Help that is given before anyone asks
+- Help where neither knows the other
 Y: Partnership, loan or work.
 Q: What does the ladder measure?
 + The recipient's dignity and freedom
-- The giver's sacrifice
-- The amount given
+- The giver's sacrifice and good will
+- The size of the gift against income
 Y: It is written from below, looking up.
 K: Think of a program you know. Which rung is it on? What would move it up one?
 M: Look at the waiting room, the forms and who has to ask whom.
@@ -93,13 +93,13 @@ E: "He ignored me on purpose" has one cause, and it burns. "He was tired, I spok
 O: Can understanding really do that much? Many people understand their grief perfectly. And if everything is caused, what is left of blame, including the just kind?
 Q: What happens to a passion, according to Spinoza, when we understand it clearly?
 + It loses some of its power over us
-- It gets stronger
-- It proves to be an illusion
+- It becomes stronger as we attend to it
+- It turns out not to have been real
 Y: The feeling stays. Our relation to it changes.
 Q: What is freedom, for Spinoza?
 + Acting from understanding of what moves us
-- Being uncaused
-- Doing whatever we want
+- Choosing without any prior cause
+- Following whatever we desire most
 Y: People think they are free, he says, because they know what they want and not why they want it.
 K: Take one resentment. List five causes, only one of which is the other person's character.
 M: If the resentment has not changed at all by the fifth, you may have a real complaint. That is useful to know as well.
@@ -114,8 +114,8 @@ E: You are typing notes while someone talks. They stop. You look up. For a few s
 O: Neither thinker tells you how to divide an infinite responsibility among forty clients. Justice needs files, rules and comparisons. That is It, and it protects people too.
 Q: What is Buber's view of the I-It relation?
 + Necessary, but not enough for a human life
-- Evil
-- The highest form of knowledge
+- Harmful, and to be overcome completely
+- Superior, since it gives us real knowledge
 Y: The trouble comes when it is the only one left.
 Q: For Levinas, when does responsibility for the other begin?
 + Before any agreement or calculation
@@ -136,13 +136,13 @@ E: Notice the moment in a meeting when a phrase does the work: "best practice", 
 O: She may have been wrong about Eichmann. Later research on his private papers, notably by Bettina Stangneth, shows a convinced ideologue who performed the role of a dull clerk. The idea may survive its most famous example.
 Q: What did Arendt mean by thoughtlessness?
 + Failing to think from another's position and hiding in clichés
-- Low intelligence
-- Forgetting things
+- Lacking the intelligence to understand what one has been ordered to do
+- Hating a group so strongly that one can no longer think about anything
 Y: She stressed that he was not stupid.
 Q: What is the main historical criticism?
 + Eichmann was more ideologically committed than he appeared
-- The trial never took place
-- She was not present
+- Eichmann was only a minor clerk who had no real influence
+- Eichmann was insane and so could not be held responsible
 Y: Her concept and her case should be judged separately.
 K: Which phrase do you use when you do not want to think further?
 M: Look in your sent mail. Replace it with what you mean, or with "I don't know".
@@ -158,13 +158,13 @@ E: Read Halevi's line as a person with a good job in the wrong city would. Then 
 O: The "golden age" of shared culture in Spain was real and also limited. Jews and Christians lived under legal restrictions, and in 1066 HaNagid's son was killed in a massacre. Be careful with golden ages.
 Q: What did these poets take from Arabic literature?
 + Meters, themes and forms, while writing in Hebrew
-- Their religion
-- Nothing: they rejected it
+- Religious ideas, while keeping the older biblical meters
+- The Arabic language, which they used for all their verse
 Y: They competed in a shared culture, in their own language.
 Q: In Amichai's image, what is wrong with the place where we are right?
 + It is hard ground where nothing can grow
-- We are never right
-- It is far away
+- It is high ground where nobody else can live
+- It is holy ground where no one is allowed to step
 Y: The image does not say that we were wrong. It says what being right does to the soil.
 K: Where in your life are you right, and nothing is growing?
 M: Keep it to a place or a person. Do not argue the case again.
@@ -181,8 +181,8 @@ E: You have probably been trained to do the first half: criticize the source. Th
 O: He is sometimes called "the first scientist". That is a slogan. Science had many parents, and he built on Greek, Indian and earlier Arabic work.
 Q: What does he add to "criticize your sources"?
 + Be suspicious of your own judgment while you do it
-- Trust the ancients more
-- Avoid mathematics
+- Give more weight to the sources that agree with one another
+- Trust the writers whom earlier scholars have already tested
 Y: The critic is also a source of error.
 Q: What did his optics support?
 + Vision works by light entering the eye
@@ -204,13 +204,13 @@ E: Try to prove that your memory works without using anything you remember.
 O: If trust simply returns, what do we say to someone whose trust returned to something false? And his later attack on the philosophers has been blamed, too simply, for a decline of science in the Islamic world. Historians now mostly reject that story.
 Q: Why could no argument cure his doubt?
 + Any argument would rely on principles he was doubting
-- He was not good at logic
-- He refused to listen
+- Every argument he found was refuted by some other philosopher
+- His teachers had forbidden him to reason about such subjects
 Y: This is the old problem of the criterion, and he sees it with great clarity.
 Q: What was his reason for doubting reason?
 + Something above it might correct it, as it had corrected the senses
-- Philosophers disagree
-- Reason is forbidden
+- The philosophers contradicted one another on every important question
+- Religious authority had shown that human reason leads people to error
 Y: The analogy with dreams makes the possibility vivid.
 K: What do you trust without being able to prove it? Is that a weakness?
 M: Memory, other minds, the regularity of nature, someone's love. Say what would shake it.
@@ -227,13 +227,13 @@ E: Everyone who has learned something at university and gone home for a holiday 
 O: Nobody becomes a person alone. Children without language or company do not turn into philosophers. And is Hayy's retreat wisdom or contempt?
 Q: What does the first part of the story test?
 + How far observation and reason can go without teaching
-- Whether animals can speak
-- Whether islands are healthy
+- How far a child can develop language with no human company
+- How far kindness between animals can take the place of family
 Y: It is a thought experiment in the form of a novel.
 Q: What complicates its praise of reason?
 + Hayy cannot get others to live by what he discovered
-- Hayy turns out to be wrong
-- The gazelle returns
+- Hayy's conclusions turn out to be false in the end
+- Hayy gives up reasoning once he meets other people
 Y: Being right and being able to share it are different achievements.
 K: When you explain something important and people do not take it up, what do you conclude about them? What might Hayy have done differently?
 M: Did he ever ask them anything? The story does not say that he did.
@@ -249,13 +249,13 @@ E: Your data and your theory disagree. Do not simply choose a favorite. One of t
 O: He wanted these difficult readings kept from the general public. Is that care for others or condescension? And what if the two really do conflict?
 Q: What does "truth does not oppose truth" tell you to do about a contradiction?
 + Look for the misreading in one of the two
-- Accept both without question
-- Always reject the text
+- Accept both of them, since each is true in its own field
+- Give up the reasoning, since the text has more authority
 Y: It is a working rule for investigation, not a claim that conflicts never appear.
 Q: What did he say about philosophy?
 + For those able to do it, it is a duty
-- It is forbidden
-- It is a harmless pastime
+- For believers, it is a dangerous temptation
+- For the public, it is the best form of teaching
 Y: He argued it in the form of a legal opinion.
 K: Which two things that you believe do not fit together? Which one have you been quietly ignoring?
 M: State both in one sentence joined by "but".
@@ -273,13 +273,13 @@ N: How many decisions per waking minute would 35,000 a day be, with 16 hours awa
 Y: 35,000 / 960 minutes is about 36, or one every 1.6 seconds. Now you know what to think of the statistic.
 Q: What does he check first?
 + Whether the reported event is possible at all
-- Whether the witness is honest
-- Whether the story is popular
+- Whether the witness is known to be honest
+- Whether other historians tell the same story
 Y: An honest witness can pass on an impossible number.
 Q: What wears asabiyya down?
 + Comfort and luxury over generations
-- Hardship
-- Education
+- Hardship and hunger in the desert
+- War against a much larger enemy
 Y: The solidarity that wins a kingdom does not outlive its pleasures.
 K: Which of his causes of error is most often yours?
 M: Partisanship, trust in the messenger, missing the purpose, pleasing the powerful, ignorance of how things work. Give one example.
@@ -294,13 +294,13 @@ E: "The free thinker" and "the Muslim world" are often described as opposites. T
 O: We should not turn them into modern atheists either. Al-Ma'arri also wrote devoutly. Irony, convention and danger all make it hard to know what a poet believed.
 Q: What was Khayyam best known for in his own time?
 + Mathematics and astronomy
-- Wine poetry
-- War
+- Love poetry and song
+- Medicine and law
 Y: The quatrains made him famous in Victorian England.
 Q: Why be careful in using FitzGerald's Rubaiyat as evidence for Khayyam's beliefs?
 + It is a free recreation, and the authorship of many verses is uncertain
-- It was written in Latin
-- Poems are never evidence
+- It was made from a Latin version, so that two translators stand in between
+- It is an exact translation, but of poems he wrote as a young man for the court
 Y: Two gaps: from Khayyam to the verses, and from the verses to the English.
 K: Which picture of a whole people do you carry that one good counterexample would trouble? Find the counterexample.
 M: Name a person, not a principle.
@@ -321,8 +321,8 @@ Q: What does the reed's music express?
 Y: The instrument sings because it is hollow and has been cut.
 Q: What is the honest complaint about many popular versions?
 + They are presented as translations without saying how far they have gone
-- They are too beautiful
-- They use modern English
+- They keep the religious content, which makes them hard for modern readers
+- They follow the original so closely that the poems lose all their music
 Y: It is a matter of labeling, which is a matter of evidence.
 K: What were you cut from? What sound does it make you produce?
 M: This is a poem's question. A short answer is best.
@@ -340,13 +340,13 @@ E: Attar's birds cross seven valleys to find their king, the Simorgh. Thirty of 
 O: "Infinity" and "unity" are what modern writers often see in these patterns. The people who made them left us little writing about what they meant. Be suspicious of confident symbolism, this lesson's included.
 Q: What does Dura-Europos show?
 + Ancient Jews did paint figures in a synagogue
-- Jews avoided all images
-- The synagogue was a church
+- Ancient Jews never made images of any living thing
+- Ancient synagogues were decorated only with patterns
 Y: One building overturned a long-repeated generalization.
 Q: What do the birds find at the end of their journey?
 + Themselves
-- A king who rewards them
-- Nothing at all
+- A throne
+- A king
 Y: The pun does what an argument could not.
 K: Which object that you use every day would you make beautiful? What stops you?
 M: Notice whether the answer is money, time or the feeling that it would be wasted on you.
@@ -363,13 +363,13 @@ E: "Timeless wisdom of the East" does a lot of work in five words. It says there
 O: Critics said that Said treated "the West" as a single block, much as he accused it of treating the East, and passed over the German scholars who had no empire there. Others add that he said little about what people in the region wrote about themselves.
 Q: What was Said's central claim?
 + Western accounts of the East were bound up with power and defined the West by contrast
-- Nobody should study other cultures
-- All translations are false
+- Western scholars made so many errors about the East that none of their work can be used today
+- Only people born in a culture are able to describe it correctly and should be allowed to do it
 Y: He was himself a scholar of Western literature. His quarrel was with a habit, not with learning.
 Q: Which question does his argument leave you with?
 + Who made this description, for whom, and what did it make possible?
-- Is this author a bad person?
-- Is this text old?
+- Was the author born in the culture, and so able to describe it?
+- Is the description accurate enough to be used by scholars today?
 Y: You can ask it of anything, including Said.
 K: Where in this path did you nod because it fit what you already pictured?
 M: Find one sentence. Then find someone from inside the tradition who would argue with it.

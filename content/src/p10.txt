@@ -8,13 +8,13 @@ O: Most studies measure belief and performance together, and success causes beli
 L: The link between self-efficacy and performance is one of the better supported in psychology. How much belief causes performance, over and above past performance, is debated.
 Q: Which is the strongest source of self-efficacy?
 + Having done a hard version of the thing
-- Being told you can do it
-- Feeling calm
+- Hearing from an expert that you can do it
+- Seeing yourself succeed in your mind
 Y: Bandura put mastery experience first, provided the task was hard enough to mean something.
 Q: Why do easy wins do little for confidence?
 + They are not evidence that you can handle difficulty
-- They make you lazy
-- They are unpleasant
+- They are forgotten sooner than failures of the same size
+- They make people expect that the next task will be hard
 Y: You discount them, and you are right to.
 K: List five hard things you have done that you once doubted you could do. What did you do on the worst day of each?
 M: The second question is the important one. It shows the method, which is what you can reuse.
@@ -30,13 +30,13 @@ O: Practice matters less than Ericsson claimed. Starting age, teaching, opportun
 L: That focused practice improves skill is well supported. How much of the difference between people it explains is contested.
 Q: Which is deliberate practice?
 + Drilling your weakest transition ten times with a recording to check
-- Giving the same talk to a new audience
-- Reading about public speaking
+- Giving the same talk ten times to friendly audiences to build up fluency
+- Watching ten excellent speakers and taking notes on what each does well
 Y: Specific, difficult, with feedback, repeated.
 Q: What is "10,000 hours"?
 + An average from one study, not a threshold
-- The amount needed for mastery
-- A complete invention
+- A minimum that applies to any skill
+- A figure with no study behind it
 Y: Some of those violinists had far fewer hours. Nothing happens at 10,000.
 K: What is the single weakest component of the skill you most want? How would you know, within a minute, whether an attempt was better?
 M: If you cannot get feedback within a minute, design it: a recording, a checklist, a partner.
@@ -52,8 +52,8 @@ E: The phone in another room beats the phone face down and a firm intention.
 O: That study had 96 volunteers and simple habits such as drinking water. Complex work like writing may never become automatic. What can is the **start**: sitting down, opening the file.
 Q: You miss a day on day 20. The evidence suggests:
 + Carry on, since one miss does little harm
-- Start the count again
-- Your habit has failed
+- Start again, since the chain has been broken
+- Add two days, since each miss doubles the time
 Y: The rule worth keeping is not to miss twice, and that one is advice, not a finding.
 Q: What do people high in self-control mostly do?
 + Arrange their lives to need less of it
@@ -74,8 +74,8 @@ E: "I must finish this degree" and "I want to be useful to people nobody listens
 O: Rewards do not always spoil interest. That happens mainly with expected, tangible rewards for things people already enjoyed. For dull tasks a reward does little harm.
 Q: "I'd feel like a failure if I stopped" is:
 + Pressure from inside, which is still pressure
-- True autonomy
-- A lack of motivation
+- A value you have made fully your own
+- A lack of motivation of either kind
 Y: It comes from within you but does not feel chosen. Researchers call it introjected.
 Q: Which change supports autonomy?
 + Choosing the order and the topic of your own work
@@ -101,8 +101,8 @@ Q: Which response keeps attention on the task?
 Y: It turns a verdict into a location.
 Q: What did the review find?
 + Feedback helps on average but often backfires
-- Feedback always helps
-- Praise works best
+- Feedback helps nearly everyone if it is kind
+- Feedback helps only when it includes praise
 Y: Kluger and DeNisi (1996). The average hides a great deal.
 K: What is the truest criticism you have ever dismissed? Who said it?
 M: You may still reject how it was said. Write down only the part that was right.
@@ -122,8 +122,8 @@ Q: What is self-compassion not?
 Y: It takes the failure seriously, and that is why it can lead to work.
 Q: Why might harsh self-criticism slow learning?
 + It makes errors painful to look at
-- It uses up time
-- It is always inaccurate
+- It makes the person try too many things
+- It makes standards rise a little too fast
 Y: You cannot fix what you cannot bear to see.
 K: Write what you said to yourself after your last mistake. Would you say it to a student you wanted to improve?
 M: Rewrite it as you would for that student: the same facts, the same standard, a next step.
@@ -139,13 +139,13 @@ E: "Thank you for asking me. I can't take this on." There is no reason given. A 
 O: Saying no is safer for some people than for others. A junior employee, or someone with a visa tied to a job, may not be free to refuse. Solidarity sometimes means yes when it is inconvenient.
 Q: Why give no reason?
 + A reason invites the other person to solve it
-- Reasons are rude
-- To seem mysterious
+- A reason shows that you have not really decided yet
+- A reason is a private matter, and it is rude to share it
 Y: "I'm busy Thursday" gets "how about Friday?"
 Q: What is the best default when you feel pulled to agree?
 + "Let me check and tell you tomorrow"
-- "Yes, probably"
-- "No, never"
+- "Yes, if nothing else comes up by then"
+- "No, I am afraid that I never do that"
 Y: It moves the decision away from the minute of pressure.
 K: What did you last agree to in order to end an uncomfortable minute? What has it cost?
 M: Add up the hours.
@@ -160,8 +160,8 @@ E: Decide what "done" is on the first day, when you are clear-headed. By the las
 O: Not everything should be finished. Quitting well, early and on purpose is also a skill. The failure is in neither finishing nor quitting.
 Q: Why define "done" at the start?
 + Near the end you are likely to move the line
-- It impresses supervisors
-- So the work goes faster
+- A written definition makes the work itself go faster
+- Other people can then finish the work in your place
 Y: The person who wrote the standard was not yet afraid of the result.
 Q: What is the third option besides finishing and continuing?
 + Quitting on purpose
@@ -187,8 +187,8 @@ Q: Why does avoidance strengthen fear?
 Y: The relief is real and immediate, which is just what makes it a good teacher of the wrong lesson.
 Q: For Aristotle, a person who fears nothing is:
 + Not brave, but rash or unfeeling
-- The bravest of all
-- Lucky
+- The bravest, as nothing can stop them
+- Wise, as fear is a kind of error
 Y: Courage needs something to be afraid of.
 K: What are you calling "not the right time" that is really fear?
 M: Say what you are afraid will happen, how likely it is, and what you would do if it did.
@@ -205,8 +205,8 @@ O: People differ in how much sleep they need, and caregivers and shift workers d
 L: That chronic short sleep impairs attention is well replicated. The particular study had 48 participants.
 Q: What was the most worrying finding?
 + People did not notice how impaired they were
-- People fell asleep
-- They became ill
+- People recovered fully after just one long night
+- People slept badly even when they were allowed to
 Y: Without that signal, you need a rule instead of a feeling.
 Q: Which plan takes rest seriously?
 + Decide the stopping time before the day begins
@@ -227,8 +227,8 @@ E: Look at last month's calendar and bank statement. An honest stranger could wr
 O: "Choose your values" can sound as if we stood outside our history. Families, religions and places gave us most of what we care about, and there is nothing false about keeping it.
 Q: What is a ground project?
 + A commitment that gives your life its reasons
-- The first step of a plan
-- A hobby
+- A plan that brings all your goals together
+- A task that has to be finished before others
 Y: Williams argued that morality asks too much if it demands that you treat these like any other preference.
 Q: For Beauvoir, my freedom:
 + Is bound up with the freedom of others
@@ -249,8 +249,8 @@ E: "I have finished 60 lessons" measures the course. "I left at five on eleven d
 O: Some goods do not show up in eight weeks or on any scale. If you kept reading because it was beautiful, that is a sufficient reason. But then call it that.
 Q: Which is evidence that the course is working?
 + Tasks now take about as long as you planned
-- You have a long streak
-- You know more terms
+- You have not missed a single day since the start
+- You can explain most of the ideas to another person
 Y: Streaks and vocabulary are inputs.
 Q: What should you do if nothing has changed after eight weeks?
 + Stop or change the program

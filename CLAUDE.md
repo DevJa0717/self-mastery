@@ -5,7 +5,7 @@ Purpose: push one learner out of an intellectual rut with rigor, and without sco
 ## Content rules
 - Lesson format in `content/src/p*.txt`: `# n | title | question | cover image`, then `## id | title | label` (well, mixed, failed, philosophical). Keys: G goal, I idea, E example, O strongest objection, L evidence note, W widget, Q question with `+` right and `-` wrong options, N number question (`prompt | answer | tolerance | unit`), Y why, K opening question, M what a strong answer does, T task, S source (`name | url`), C library ids.
 - Every lesson: attempt first, one honest objection, an evidence label, a source you have opened. Never state a figure you did not check. Say so in L if you could not.
-- Wrong options must be tempting. Keep all options similar in length.
+- Wrong options must be tempting. Keep all options similar in length: the build fails if the right one stands out. When you change options, check that the Y line still fits them.
 - Secular framing. Religious texts are read as philosophy, ethics and literature.
 - Balance: Jewish, Islamic, South and East Asian thought carry full weight, alongside European.
 - Plain sentences, no em or en dashes, no praise.
@@ -24,4 +24,4 @@ App: https://claude.ai/artifact/TQfZp7Wuv4kTxwNBxM6qBY (slug `d5db7a95-9060-4d7e
 
 GitHub Pages: `.github/workflows/pages.yml` deploys `site/` (made by `tools/pages.mjs`) on each push. It is public. The build fails if Mirror text or the learner's name gets in. Devon chose Pages over Vercel on 2026-12-27.
 
-PDF companions: `tools/pdf.mjs` (see README). Rebuild the PDFs of the paths that changed. Finished copies are in the project's shared folder under `pdf-companions/`. Lessons must start on page 3 so that each stays on one sheet.
+PDF companions: `tools/pdf.mjs` (see README). Rebuild the PDFs of the paths that changed. Finished copies are in the project's shared folder under `pdf-companions/`. Lessons must start on page 3 so that each stays on one sheet. Look at both sides of a sheet before handing them over: ruled lines once printed through onto the lesson text.

@@ -31,10 +31,10 @@ window.WIDGETS = {
     r.addEventListener('input', f); box.append(h('h3', {}, 'Move your workload'), h('label', {}, lab, r), out, sub, h('p', {class: 'small'}, 'Kingman\'s formula with ordinary variability in both arrivals and task lengths. It is a model of a single queue, not a measurement of you.')); f();
   },
   wason(box, h) {
-    const faces = ['E', 'K', '4', '7'], on = new Set(), msg = h('p', {'aria-live': 'polite'}), row = h('div', {class: 'cards'});
+    const faces = ['A', 'K', '4', '7'], on = new Set(), msg = h('p', {'aria-live': 'polite'}), row = h('div', {class: 'cards'});
     faces.forEach(c => { const b = h('button', {type: 'button', 'aria-pressed': 'false', 'aria-label': 'Card showing ' + c, onclick() { on.has(c) ? on.delete(c) : on.add(c); b.setAttribute('aria-pressed', on.has(c)); }}, c); row.append(b); });
     box.append(h('h3', {}, 'Which cards must you turn?'), h('p', {}, 'Each card has a letter on one side and a number on the other. The rule: if a card has a vowel on one side, it has an even number on the other. Choose only the cards you need to test the rule.'), row,
-      h('div', {class: 'row'}, h('button', {type: 'button', class: 'main', onclick() { const k = [...on].sort().join(''); msg.textContent = k === '7E' ? 'Right. E could hide an odd number, and 7 could hide a vowel. Nothing behind K or 4 can break the rule.' : on.has('7') ? 'You found 7, which most people miss. Now ask of each card you chose: what could be on the back that would break the rule?' : 'Not yet. Do not look for cards that could agree with the rule. Look for cards that could break it.'; }}, 'Check')), msg);
+      h('div', {class: 'row'}, h('button', {type: 'button', class: 'main', onclick() { const k = [...on].sort().join(''); msg.textContent = k === '7A' ? 'Right. A could hide an odd number, and 7 could hide a vowel. Nothing behind K or 4 can break the rule.' : on.has('7') ? 'You found 7, which most people miss. Now ask of each card you chose: what could be on the back that would break the rule?' : 'Not yet. Do not look for cards that could agree with the rule. Look for cards that could break it.'; }}, 'Check')), msg);
   },
   baserate(box, h) {
     const mk = (t, min, max, v, step = 1) => { const s = h('span'), r = h('input', {type: 'range', min, max, value: v, step}); r.addEventListener('input', f); return {r, s, t, el: h('label', {}, s, r)}; };

@@ -7,8 +7,8 @@ E: "If the training worked, staff would be calmer. Staff are calmer. So the trai
 O: Real arguments are rarely deductive. Most good reasoning makes a conclusion likely, not certain, and formal validity is silent about how likely.
 Q: "If she were angry she would not reply. She has not replied. So she is angry." This is:
 + Invalid: there are other reasons not to reply
-- Valid but unsound
-- Valid and sound
+- Valid: the conclusion follows from the two premises
+- Valid but unsound: the first premise may be false
 Y: It affirms the consequent. It is also how a lot of bad evenings begin.
 Q: A valid argument with a false conclusion must have:
 + At least one false premise
@@ -29,13 +29,13 @@ E: Imagine 100 doors. You choose one. The host opens 98 others, all goats, and l
 O: It depends on the host's rule. If he opens a door at random and just happens to reveal a goat, switching gains nothing. How you came to learn a thing is part of what you learned.
 Q: Why does switching win 2/3 of the time?
 + Your first pick is wrong 2/3 of the time, and then the remaining door has the car
-- The host tends to cheat
-- There are two doors left, and one is luckier
+- The host's choice adds new information that makes each of the two doors equally likely
+- Your first pick has a 1/3 chance, and it rises to 2/3 when the host opens another door
 Y: The host's action is information, because he was not free.
 Q: The host slips and opens a random door, which shows a goat. Now switching wins:
 + Half the time
-- Two thirds of the time
-- One third of the time
+- 2/3 of the time
+- 1/3 of the time
 Y: Same evidence, different process, different answer.
 K: In your own life, who "opens doors" for you, and what do they know when they do it?
 M: Any recommendation, search ranking or referral will do. Ask how the options you were shown were chosen.
@@ -71,13 +71,13 @@ E: Hospital A has a higher death rate than hospital B. Hospital A also takes the
 O: Splitting is not always right. If women were steered away from the generous departments, then department is part of the story, not something to be controlled away. The numbers cannot tell you which. You need to know how the world works.
 Q: Why did the Berkeley total mislead?
 + Women applied more often to departments with low admission rates
-- The numbers were recorded wrongly
-- Men had better grades
+- Men applied to more departments, and so had more chances to get in
+- Women were admitted at lower rates in almost every single department
 Y: Department affected both the comparison and the result.
 Q: When you see a surprising gap between groups, what do you ask first?
 + Did the groups differ in something that affects the result?
-- Is the sample large?
-- Who is to blame?
+- Is the sample large enough for the gap to be significant?
+- Which of the two groups has been treated less fairly here?
 Y: A large sample only makes a confounded number more precise.
 K: Take a comparison you have made between two people, teams or years. What was different before the comparison began?
 M: If you are comparing yourself with someone, list their starting conditions as carefully as their results.
@@ -92,13 +92,13 @@ E: "Everyone brilliant in my field is difficult." Perhaps. Or perhaps those who 
 O: Real links exist too. The paradox tells you that selection could have produced the pattern. It does not prove that it did.
 Q: Why might two unrelated diseases seem negatively linked in a hospital?
 + Either one can get you admitted, so patients without one are likelier to have the other
-- Hospitals give wrong diagnoses
-- One disease protects against the other
+- Having one of the diseases gives the body some protection against developing the other
+- Doctors who have found one disease stop looking, so that the second is never recorded
 Y: Everyone in the sample needed at least one reason to be there.
 Q: Which claim is most open to this problem?
 + "Among people admitted to this program, confident ones have weaker grades"
-- "Taller people weigh more"
-- "It rained more in April"
+- "In the whole city, people who sleep less report that they are less happy"
+- "In a random sample of adults, taller people are heavier on average"
 Y: Admission could depend on either. Those with neither are missing.
 K: What did people have to do to get into the group you generalize about most?
 M: Clients, classmates, dates, coworkers: each has a door. Describe the door.
@@ -113,13 +113,13 @@ E: You try a new method in your worst month, and the next month is better. It wo
 O: Improvement can be real as well. Regression explains part of a change, and how much depends on how noisy the measure is.
 Q: Why did the instructors conclude that criticism worked?
 + They criticized after unusually bad landings, which tend to be followed by better ones
-- Criticism does work better
-- They were unkind people
+- Praise made the pilots careless, so that their next landings really did become worse
+- They remembered the times when criticism had worked and forgot all of the other times
 Y: The world rewarded them for shouting, without shouting having done anything.
 Q: How would you test whether a remedy for bad weeks works?
 + Compare with bad weeks in which you did nothing
-- See whether next week is better
-- Try it on a good week
+- See whether the week after the remedy is better
+- Try it in a good week and see if it gets better
 Y: The comparison shows how much recovery comes for free.
 K: What do you believe works because things got better afterward?
 M: Name the remedy and what the untreated comparison would be.
@@ -134,13 +134,13 @@ E: You keep a job you dislike because the alternative is unclear. Is the alterna
 O: Perhaps the rule is wrong and not the people. Paying for certainty may be reasonable, since you will live with the outcome and not with the average.
 Q: Which principle do the Allais choices break?
 + Independence: a part shared by both options should not affect the choice
-- That more money is better
-- That probabilities add up to one
+- Transitivity: someone who prefers A to B and B to C should also prefer A to C
+- Dominance: an option that is better in every case should always be the one chosen
 Y: Changing the part that both options share flips most people's preference.
 Q: Preferring a known 50 percent to an unknown chance is called:
 + Ambiguity aversion
 - Loss aversion
-- Risk seeking
+- Certainty effect
 Y: It is discomfort with not knowing the odds, apart from the odds themselves.
 K: Which decision are you avoiding because it is unclear, not because it is bad?
 M: Write down the two facts that would clear up most of it, and who has them.
@@ -159,8 +159,8 @@ N: A bet wins 55 percent of the time at even odds. What fraction does Kelly reco
 Y: 0.55 - 0.45 = 0.10.
 Q: Why can a series of good bets ruin you?
 + Losses multiply, so one large loss can wipe out many gains
-- The odds secretly change
-- Good bets do not exist
+- The odds get a little worse with every bet that you win
+- A run of wins makes people careless about the later odds
 Y: Lose half and you need to double what is left to get back.
 Q: You are not sure your 60 percent estimate is right. You should bet:
 + Less than Kelly says
@@ -181,13 +181,13 @@ E: The shared kitchen is filthy. Hardin says people are selfish. Ostrom asks: wh
 O: Ostrom's cases are mostly small and local. The atmosphere has no village meeting.
 Q: What did Ostrom show?
 + Communities can manage commons under certain conditions
-- Commons always fail
-- Only governments can protect commons
+- Commons survive only when they are divided into private property
+- Commons survive only when a government sets the rules for them
 Y: She answered a theory by examining cases.
 Q: Which response to a first violation fits her findings?
 + A small penalty that grows if it is repeated
-- Expulsion
-- Ignoring it
+- Expulsion, so others see that rules matter
+- No reaction, as trust would be damaged
 Y: Graduated sanctions protect both the rule and the relationship.
 K: Name a shared thing that is going badly around you. Which of Ostrom's conditions is missing?
 M: Boundaries, rules made by users, monitoring, graduated penalties, conflict resolution. Pick the one you could add.
@@ -204,13 +204,13 @@ E: A conservator considers overriding a refusal of medication. Consequences: wha
 O: When the answers conflict, no fifth theory settles it. And running a checklist can become a way to postpone the decision.
 Q: Which question belongs to Scanlon?
 + Could anyone affected reasonably reject the principle behind this?
-- Does it produce the most happiness?
-- Would a virtuous person do it?
+- Would this act produce the best results for everyone affected?
+- Would a person of good character do this in the same situation?
 Y: He builds morality on what we can justify to one another.
 Q: "It worked out fine in the end" answers which question only?
 + Consequences
-- Duty
-- Character
+- The duties
+- The motives
 Y: It says nothing about whether anyone was used or deceived on the way.
 K: Take a decision you made about another person this year. Which of the four did you not ask?
 M: Ask it now. If the answer is uncomfortable, that is where the lesson is.
@@ -226,13 +226,13 @@ E: "We offered services and she declined." Capability asks: could she have reach
 O: Who writes the list of capabilities? And care can smother. The one who cares may be the last to notice.
 Q: What does the capability approach measure?
 + What people are actually able to do and be
-- How much income they have
-- How satisfied they say they are
+- How satisfied people say that they are with life
+- How fairly income is shared among the people
 Y: Income is a means, and people can adapt to very little and report that they are satisfied.
 Q: For Noddings, what completes an act of care?
 + That the other person receives it as care
-- That the intention was good
-- That it cost the carer something
+- That the carer acted from a good intention
+- That the carer gave up something of value
 Y: This is why "I was only trying to help" does not finish the matter.
 K: When did your help fail to arrive as help? How did you find out?
 M: If you have never found out, consider whether anyone would have told you.
@@ -248,13 +248,13 @@ E: "What do I want from this degree?" and "To whom will I be answerable for what
 O: A strong "we" can press down on those who do not fit. And these traditions are many, not one. A paragraph like this one flattens them, and reading the authors is the remedy.
 Q: What makes an act right on Metz's account?
 + It honors relationships of shared identity and mutual care
-- It gives the most people what they want
-- It follows an elder's instruction
+- It brings about the greatest total well-being for the community
+- It follows the decision that the elders of a community have made
 Y: He offers it as a philosophical theory, open to argument like any other.
 Q: What does Wilson mean by relational accountability?
 + Researchers owe something to those they learn with, and to what they learn
-- Researchers should have many contacts
-- All research should be done in groups
+- Researchers should declare any relationship that could bias their published results
+- Researchers must obtain signed consent from each person before they begin to ask
 Y: The obligation continues after the paper is finished.
 K: Whose knowledge have you built on without going back to them?
 M: Teachers, clients, communities, authors. What would going back look like?
@@ -273,13 +273,13 @@ E: "It is quicker if I do it myself" is often true for this one task and false f
 O: The argument assumes that the gains are shared. In real trade, some people lose their work and are never repaid. And doing something you are bad at may be how you learn, or simply a joy.
 Q: Why should someone who is better at everything still hand some things over?
 + Their time costs most where they are most productive
-- To be polite
-- Because others will eventually be better
+- Others will become better than they are if given practice
+- It is only fair that everyone should have something to do
 Y: Each hour spent formatting is an hour of your best work not done.
 Q: What is the cost of a free evening event?
 + Whatever you would otherwise have done with the evening
-- Nothing
-- The travel
+- Nothing, since the organizer has paid for everything
+- The money you spend on travel and food that evening
 Y: Free of charge is not free of cost.
 K: Which task do you keep because you do it well? What is it costing?
 M: Name the thing not getting done, not only the hours.
@@ -294,13 +294,13 @@ E: You take on one more project. You get the line on your resume. Your household
 O: Calling something an externality assumes we can put a price on it. Some harms should be forbidden, not taxed.
 Q: What makes a cost external?
 + It falls on someone who did not agree to the exchange
-- It is paid in another country
-- It is larger than expected
+- It is paid later than the time of the exchange
+- It is larger than the buyer and seller expected
 Y: The decision looks cheap because someone else is carrying part of it.
 Q: What did Coase emphasize?
 + The cost of reaching an agreement
-- That pollution is harmless
-- That taxes never work
+- The need for a tax on harm
+- The duty of the polluter
 Y: He is often quoted as if bargaining always solves things. He was explaining why it usually does not.
 K: Who pays for your overwork besides you? Have you asked them?
 M: Say what they pay in: hours, mood, meals, silence.

@@ -7,13 +7,13 @@ E: An expert's introduction reads "as is well known" just where the reader gets 
 O: Newton's study is an unpublished 1990 dissertation, mostly known from other people's retellings. The trading experiment is the firmer evidence.
 Q: Why does expertise make teaching harder?
 + Experts can no longer feel which steps are missing
-- Experts dislike beginners
-- Experts know too many facts
+- Experts know so much that they talk too quickly
+- Experts lose interest in questions with easy answers
 Y: The gaps are invisible from the inside. Only a learner can point to them.
 Q: What is the best remedy?
 + Have someone from the audience read it and say where they got lost
-- Try harder to imagine the reader
-- Add more detail everywhere
+- Try harder to imagine a reader who knows nothing about the subject
+- Add more detail and more definitions to every part of the text
 Y: Imagining uses the same knowledge that causes the problem. Asking goes around it.
 K: What do you know so well that you have stopped explaining it?
 M: Look for abbreviations, names of systems and the reasons behind procedures. Ask someone new which one confused them.
@@ -28,13 +28,13 @@ E: Before a talk you are certain that your nerves are visible. In studies, speak
 O: Some false consensus is sensible. If all you have is your own case, it is reasonable evidence about people like you. The error is in how far it is stretched.
 Q: Which is one of naive realism's three inferences about people who disagree?
 + They are biased
-- They are lying about their view
-- They may have seen something I missed
+- They know more
+- They are joking
 Y: Uninformed, irrational or biased. The missing fourth option, "they see something I do not", is the one to add.
 Q: You are sure everyone noticed your mistake. The evidence says:
 + Probably far fewer did than you think
-- They did and are being polite
-- They noticed but forgot
+- They noticed, and are being polite
+- They noticed, but will soon forget
 Y: Your attention was on it. Theirs was elsewhere.
 K: Recall a recent disagreement. Which of the three explanations did you reach for? What is the fourth?
 M: The fourth needs content: what might they have seen, from their position, that you did not?
@@ -51,13 +51,13 @@ O: The neat contrast between self and other is weaker than textbooks say. A 2006
 L: Judging character from constrained behavior is well shown. The broader self-versus-other claim is not.
 Q: In the essay study, what did people overlook?
 + That the writer had been told which side to argue
-- That the essay was badly written
-- That they disagreed with it
+- That the essay's arguments were in fact quite weak
+- That they themselves disagreed with the writer
 Y: The situation fully explained the behavior, and they still inferred a belief.
 Q: Which part of the story is weakest?
 + That we explain ourselves and others in reliably opposite ways
-- That people infer character from limited behavior
-- That situations influence behavior
+- That people infer a stable character from one piece of behavior
+- That a situation can strongly influence what a person will do
 Y: Malle's meta-analysis found little of that asymmetry overall.
 K: Whom have you filed under a trait? What situation would make a reasonable person act that way?
 M: One specific, plausible situation is enough. You do not have to believe it, only to see that you had ruled it out without evidence.
@@ -75,8 +75,8 @@ O: Most of the evidence comes from one group of researchers. Imagining may still
 L: Consistent across 25 experiments from one research program. Independent replication is limited.
 Q: What does imagining someone's view reliably change?
 + Your confidence, more than your accuracy
-- Your accuracy
-- Their opinion of you
+- Your accuracy, more than your confidence
+- Your behavior, more than your beliefs
 Y: That combination is what makes it risky.
 Q: You want to know whether your partner minds the extra shift. Best move?
 + Ask them, and make it easy to say yes
@@ -118,8 +118,8 @@ E: A form asks for a permanent address. Its designers see a harmless field. A pe
 O: If two standpoints conflict, what decides between them? There is a risk of treating a group as having one mind, and of deferring to the speaker when the evidence should be examined.
 Q: What does "achieved" mean here?
 + It takes reflection and shared work, not identity alone
-- It is reserved for scholars
-- It must be proved in court
+- It is given to every member of a group by birth
+- It is earned by academic study of a group
 Y: This answers the charge that the theory just grants authority to groups.
 Q: What is the hardest question for the theory?
 + How to decide when standpoints disagree
@@ -138,13 +138,13 @@ E: Thin: "The client did not attend the third session." Thick: "The third sessio
 O: Interpretations are hard to test. A beautiful thick description may tell you more about the writer than about the winker.
 Q: What does thick description add?
 + What the act meant to the people involved
-- More adjectives
-- More measurements
+- What the act looked like in every detail
+- How often the act occurs in that group
 Y: Length is not thickness.
 Q: What is the main risk?
 + A persuasive reading that nobody can check
-- It takes up too much space
-- It ignores culture
+- A long list of facts that nobody will read
+- A set of numbers that ignores the culture
 Y: One protection is to take the interpretation back to the people described.
 K: Take one line you wrote about another person. What would make it thicker? How would you know you were right?
 M: The second question matters most. Name who could correct you.
@@ -164,8 +164,8 @@ Q: What is the best use of the WEIRD critique?
 Y: Sometimes it travels and sometimes it does not. The point is to check.
 Q: What did many multi-site replications find?
 + Many effects varied little across samples
-- No effect held outside the West
-- Results were random
+- Most effects vanished outside the West
+- Most effects reversed between countries
 Y: This tempers the critique without removing it.
 K: Which belief about "how people are" did you form from a narrow sample? Whose?
 M: Your family, your profession and your friends all count as samples.
@@ -185,8 +185,8 @@ Q: How should this idea be used?
 Y: It is a noticing tool. The evidence does not support the tables.
 Q: "That might be difficult." What is the best response if you are unsure?
 + Ask an open question about what would make it possible
-- Take it as a yes with conditions
-- Take it as a no
+- Take it as a polite no and bring up another subject
+- Take it as a yes and ask when it is going to be ready
 Y: Getting the perspective beats guessing it, here as elsewhere.
 K: Which group that you belong to is high context? What would a newcomer get wrong?
 M: Name one phrase and what it really means there.
@@ -202,13 +202,13 @@ O: The core idea is philosophical and may be right even where one laboratory mea
 L: The moral point stands apart from the data. The specific information-transfer finding did not replicate.
 Q: What did the 2025 study find about passing on information?
 + No difference between matched and mixed chains
-- Mixed chains did much worse
-- Autistic chains did best
+- Mixed chains lost far more than matched ones
+- Autistic chains passed on the most detail
 Y: The earlier finding did not replicate in the larger study.
 Q: What did it find about rapport?
 + Knowing a partner's diagnosis was generally linked with better rapport
-- Diagnosis should be kept private
-- Rapport was the same everywhere
+- Knowing a partner's diagnosis generally made rapport worse
+- Rapport depended only on whether both had the same diagnosis
 Y: The effect was clear for the people receiving information and weaker for those giving it.
 K: Which relationship in your life do you describe as the other person's communication problem?
 M: Rewrite it with "we". Then name one thing you could change on your side.
@@ -225,8 +225,8 @@ E: Two notes about one event. Staff: "Patient agitated, redirected." Patient: "I
 O: Survivors who write books are not all survivors. Some people are glad, afterwards, that someone overrode them, and some did not live to say anything. No single voice stands for everyone.
 Q: What does "dignity of risk" claim?
 + Removing all risk also removes part of a human life
-- Risk is always good for people
-- Professionals should not intervene
+- A person who takes a risk is owed respect only if it goes well
+- Risk is good for people, and so professionals should not act
 Y: It is a cost to be weighed. It does not forbid protection.
 Q: Why read first-person accounts if they are not representative?
 + They show what the official record leaves out
@@ -250,13 +250,13 @@ O: Both arguments may be beside the point if there is no treatment to be compell
 L: I found no solid outcome data for SB 43 yet. Anyone who tells you it has worked, or failed, is ahead of the evidence.
 Q: What does the autonomy side say should decide?
 + Whether the person can make this particular decision
-- Whether the person has a diagnosis
-- Whether the family agrees
+- Whether the person has a serious enough diagnosis
+- Whether the family and doctors agree on treatment
 Y: Capacity is specific to a decision and can change. A diagnosis is neither.
 Q: What can honestly be said about SB 43's results?
 + There is not yet enough evidence to judge
-- It has reduced deaths
-- It has failed
+- Deaths have fallen, so it has clearly worked
+- Few people are held, so it has clearly failed
 Y: This is a good place to practice saying "we do not know yet".
 K: Write the best two sentences for the side you do not hold. Would someone on that side sign them?
 M: Apply the steelman test from path 3. If your version makes them sound naive or cruel, it did not pass.

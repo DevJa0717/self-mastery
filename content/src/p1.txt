@@ -33,19 +33,19 @@ O: The popular claim that maximizers are unhappier is shaky. Schwartz and collea
 L: The concept is solid. The happiness claim depends on which part of maximizing a scale measures.
 Q: What makes a rule a satisficing rule?
 + It states a bar in advance and ends the search when the bar is met
-- It accepts lower quality in exchange for speed
-- It picks the first option available
+- It lowers the bar a little each time the search goes on too long
+- It compares every option and then settles for the second best one
 Y: The bar can be demanding. The defining feature is a stopping condition fixed beforehand.
 Q: Why does "maximizers are unhappier" depend on the scale used?
 + Scales mix high standards with indecision, and mainly the second tracks distress
-- Happiness cannot be measured at all
-- Maximizers refuse to answer honestly
+- People who are unhappy give shorter and less careful answers on every scale
+- Happiness changes daily, so no scale can be linked with a stable trait
 Y: Separate the facets and most of the link to lower well-being sits with difficulty deciding and repeated searching.
 Q: Which is a usable aspiration level for a script?
 + Covers the three required criteria and runs under 15 minutes when read aloud
-- As complete as I can make it
-- Better than last time
-Y: Only the first can be checked by someone else and answered yes or no.
+- Covers as much as I can find and sounds polished to a careful listener
+- Is clearly better than my last script and leaves no question unanswered
+Y: Of the three, only this one can be checked by someone else and answered yes or no.
 K: Write an aspiration level for your next deliverable. Could a stranger tell whether you had met it?
 M: It should have two or three checkable conditions and a time or length limit. If it includes "thorough", "comprehensive" or "strong", replace that word with what a reader would see.
 T: Write the stopping rule for your next piece of work at the top of the file before you write anything else. When it is met, stop and log the time.
@@ -90,8 +90,8 @@ O: The vital few are often visible only afterwards. And some work does not separ
 L: A useful pattern to look for. Not a scientific law.
 Q: Where does 80/20 reasoning give the worst result?
 + Cutting the safety checks because they are only 5 percent of the procedure
-- Dropping the least-used slides from a talk
-- Reviewing your most common errors first
+- Dropping the least-used slides because most of the audience ignores them
+- Reviewing your most common errors first and leaving the rare ones for later
 Y: Safety checks are not separable from the rest. Removing them changes the value of everything else.
 Q: What is the honest form of the Pareto idea?
 + Effects are often concentrated, so measure where
@@ -116,8 +116,8 @@ Q: For Aristotle, what is wrong with excess thoroughness?
 Y: Virtue has two opposed failures. Being praised for one of them does not make it the mean.
 Q: What does "relative to us" mean?
 + The right amount depends on the person and situation, and can still be gotten wrong
-- Everyone decides what is right for themselves
-- The average person's amount is right
+- Each person decides what the right amount is, so nobody can be wrong about it
+- The right amount is the average of what sensible people around us would do
 Y: Milo's meal is right for Milo. If a beginner eats it, the beginner is simply mistaken.
 K: Name one quality people praise in you. What does its excess look like, and who pays for it?
 M: The answer should name a cost borne by somebody, perhaps you, perhaps a reader or a partner. "I care too much" is not an excess until you say what it does.
@@ -133,18 +133,18 @@ E: "Earn full marks" is partly up to you. "Submit work that meets the rubric by 
 O: Most outcomes are partly influenced, so a strict two-way split misleads. And detachment can turn into passivity: "not up to me" is sometimes true and sometimes an excuse for not acting with others against an injustice.
 Q: Which goal is fully up to you?
 + Rehearse the talk twice, timed, before Thursday
-- Impress the committee
-- Get the highest grade in the class
+- Impress the committee by being fully prepared
+- Get the highest grade by working the hardest
 Y: The other two depend on other people's judgments and performances.
 Q: What does Irvine's third bin add?
 + Things you partly influence, for which you set an internal goal
-- Things that are nobody's fault
-- Things you should stop caring about
+- Things you cannot influence, which you learn to accept calmly
+- Things others control, which you try to win by persuasion
 Y: Partial influence still deserves effort. The goal moves from the outcome to the quality of the attempt.
 Q: What is the strongest criticism of the dichotomy?
 + "Not up to me" can excuse inaction on things people could change together
-- Epictetus was not a real philosopher
-- Reputation is entirely under our control
+- Epictetus was once a slave, so the idea only suits people without power
+- Reputation is entirely up to us, so it belongs in the first category
 Y: Many things no individual controls are changed by people acting jointly.
 K: Sort five current worries into three bins: up to me, partly, not up to me. Rewrite one "partly" as a process goal.
 M: The rewritten goal should have a verb you perform and a time. If its success still depends on someone's reaction, it is not there yet.
@@ -162,8 +162,8 @@ O: Most of the evidence is correlational and self-reported. Contingency also has
 L: The distinction is well supported. How much contingency causes harm is less certain.
 Q: Two people have equally high self-esteem. One collapses after criticism. What differs?
 + Contingency: what their self-esteem is staked on
-- Level: one was secretly lower
-- Intelligence
+- Stability: one has had high self-esteem for longer
+- Honesty: one of them exaggerated on the scale
 Y: Level is how high it is. Contingency is what can knock it down.
 Q: Which sentence shows academic contingency?
 + "I got a B, so maybe I do not belong here"
@@ -186,13 +186,13 @@ O: Beyond measurement, calling it a personal syndrome can hide a real cause. If 
 L: The experience is widely reported. Its prevalence and treatment are poorly established. The 2020 review found no published treatment studies.
 Q: Why is "9 to 82 percent" mainly a measurement finding?
 + Different scales and cut-offs produce very different rates
-- People change their minds a lot
-- The studies were all fraudulent
+- People feel more like impostors in some years than they do in others
+- Successful people hide the feeling, so that true rates are always higher
 Y: Feelings do not vary ninefold between similar student samples. Definitions do.
 Q: "I feel like a fraud" is best treated as:
 + A feeling, to be checked against the record
-- Proof that I have deceived people
-- Proof that I am secretly brilliant
+- A warning, to be answered with more work
+- A sign of talent, as only able people have it
 Y: The feeling is real. What it claims is a separate question with separate evidence.
 K: What evidence would show, to a fair outsider, that you are qualified for what you do now? Do you have it?
 M: List documents and events, not impressions: completed courses, work others rely on, decisions that held up. If the list is long and the feeling remains, you have learned that the feeling does not track the list.
@@ -210,13 +210,13 @@ O: This was one university, and the first-generation comparison rests on about 6
 L: The federal What Works Clearinghouse rated the experiment as meeting its standards without reservations, with the first-generation result as a supplemental finding. One strong small study is still one small study.
 Q: Why is an effect that depends on context not a failed effect?
 + It may be real only where certain conditions hold, and those can be studied
-- Because all effects depend on context equally
-- Because one success is enough
+- One good study is enough to establish it, whatever later studies in other places find
+- All effects depend on context equally, so a failed replication never tells us anything
 Y: A seed that grows only in wet soil is not a fake seed. But you do have to show the soil matters, not merely claim it.
 Q: What was different about the effective panel?
 + It connected students' different backgrounds to their struggles and strategies
-- It taught study techniques
-- It told students they were smarter than they thought
+- It taught first-generation students the study techniques that others already had
+- It told students that background makes no difference once they are admitted
 Y: It framed difference as ordinary and workable, not as a deficit.
 K: Name one unwritten rule of a place you entered as a newcomer. Who told you, and when?
 M: Look for rules about asking for help, disagreeing, self-promotion or time. The useful part is noticing how much earlier someone else would have known.

@@ -21,6 +21,8 @@ for(const n of [1,2,3,4,5,7,8,9,10,11,12,13,14,15]){
 const ids=new Set(lessons.map(l=>l.id)), lib=new Set(library.map(x=>x.id)); if(ids.size!==lessons.length)errs.push('duplicate lesson ids');
 for(const l of lessons){ for(const f of ['goal','objection','example','open','model','apply'])if(!l[f])errs.push(`${l.id} missing ${f}`); if(l.q.length<2)errs.push(l.id+' has too few questions'); if(!l.src.length)errs.push(l.id+' no source');
   for(const q of l.q){ if(!q.why)errs.push(l.id+' no why: '+q.q); if(q.o&&(q.a==null||q.o.length<3||new Set(q.o).size!==q.o.length))errs.push(l.id+' options: '+q.q); if(q.n!==undefined&&(!isFinite(q.n)||!isFinite(q.tol)))errs.push(l.id+' number: '+q.q)}
+  // A right option that is much longer or shorter than the others gives itself away.
+  for(const q of l.q)if(q.o&&q.a!=null){const n=q.o.map(o=>o.length), r=n[q.a], w=n.filter((_,i)=>i!==q.a); if(r>Math.max(...w)*1.3+4||r<Math.min(...w)*.7-4)errs.push(`${l.id} the right option stands out by length (${n}): ${q.q}`)}
   for(const s of l.see)if(!lib.has(s))errs.push(`${l.id} see ${s}`)}
 for(const x of library){ if(x.kind==='read'){const f=path.join(root,'content/readings',x.id+'.json'); if(!fs.existsSync(f))errs.push('no reading '+x.id); else {const r=JSON.parse(fs.readFileSync(f));x.words=r.words;x.link=r.source;x.min=Math.max(1,Math.round(r.words/220))}} if(x.kind==='look'&&!fs.existsSync(path.join(root,'img',x.id+'.jpg')))errs.push('no image '+x.id); }
 for(const h of mirror.habits)for(const g of h.go)if(!ids.has(g))errs.push('mirror '+g); for(const v of mirror.views)if(!ids.has(v[2]))errs.push('view '+v[2]); for(const g of mirror.gap)if(!ids.has(g))errs.push('gap '+g);

@@ -12,8 +12,8 @@ Q: What completes learning, in the first line of the Analects?
 Y: Study without use is not yet the pleasure he describes.
 Q: Why does he begin with names?
 + Speech and action built on wrong names go wrong
-- He loved dictionaries
-- Names are sacred
+- Names were given by the ancestors and may not change
+- Students must learn to read before they learn to act
 Y: It is a theory of how institutions fail.
 K: What at work or at home is called by a gentler name than it deserves?
 M: Write the accurate name. Then ask who benefits from the gentle one.
@@ -33,8 +33,8 @@ Q: What is the point of the child at the well?
 Y: What matters to Mencius is the first moment, not the rescue.
 Q: For Xunzi, what makes people good?
 + Deliberate effort, teachers and ritual
-- Trusting their feelings
-- Fear of punishment alone
+- Natural kindness that is allowed to grow
+- Strict laws with fear of punishment
 Y: Goodness is a human achievement, like pottery.
 K: When you try to improve, do you garden or do you carpenter? Which does this particular fault need?
 M: Give the fault and the tool. Perfectionists often tug at seedlings.
@@ -50,13 +50,13 @@ E: "Be yourself" gives no help at a funeral. A ritual does. You know where to st
 O: What if the role is unjust? A wife's role, a servant's role? Confucians have an answer, that one should remonstrate, but history shows how often it went unheard.
 Q: On this view, what is the self?
 + The roles and relationships as they are lived
-- A soul inside the body
-- An illusion to be got rid of
+- A private inner core that then takes on various roles
+- An illusion that disappears when the roles are removed
 Y: Nothing is left over when the relationships are taken away, and that is not felt as a loss.
 Q: What does ritual do?
 + Gives feeling and respect a form, and trains the person
-- Pleases the gods
-- Wastes time
+- It shows other people the rank that each person holds in society
+- It frees a person from having to feel anything in particular
 Y: You can keep almost all of this with no belief in spirits.
 K: Which role do you perform on autopilot? What would it look like done well, for one day?
 M: Keep it small: how you answer the phone, how you come home.
@@ -71,13 +71,13 @@ E: You approve of impartiality in judges, nurses and airlines. You would be hurt
 O: Mencius replied that to care for a stranger's father as for your own is to have no father. And the traveler may only want a friend who is partial to **him**.
 Q: What does Mozi see as the root of disorder?
 + Partiality toward one's own
-- Lack of ritual
-- Weak rulers
+- Neglect of ritual and music
+- Ignorance among the rulers
 Y: War, theft and corruption are all, for him, forms of "mine first".
 Q: What does the traveler's story try to show?
 + Even partial people want others to be impartial
-- Travel is dangerous
-- Friends cannot be trusted
+- Impartial people are too rare to be relied on
+- A friend is safer to rely on than a stranger
 Y: He turns self-interest against partiality.
 K: For whom do you make exceptions that you would not allow others to make? Are they justified?
 M: Some are. Say why in a way that a stranger could accept.
@@ -92,13 +92,13 @@ E: You have rewritten the paragraph four times and it is getting worse. Chapter 
 O: "Do not force" is easy advice for those already on the winning side. And the book also recommends keeping people simple and without much knowledge, which should worry you.
 Q: What is the closest meaning of wu wei?
 + Acting without forcing
-- Doing nothing
-- Following orders
+- Withdrawing from the world
+- Following the older rules
 Y: The sage in the book gets a great deal done.
 Q: What does the pot illustrate?
 + What is left empty is what makes a thing useful
-- Clay is valuable
-- Simple objects are best
+- What is made slowly and by hand will last the longest
+- What is plain and simple is better than what is decorated
 Y: Apply it to a calendar.
 K: Where are you sharpening a blade that is already sharp?
 M: The first path asked this with numbers. Does the image change anything that the numbers did not?
@@ -115,13 +115,13 @@ E: A good interviewer does this. No force; long practice; a pause just where som
 O: The story leaves out the first three years. And the ox might have another view. The Zhuangzi would probably enjoy both objections.
 Q: Why does the knife stay sharp?
 + He moves through the gaps and not through bone
-- It is made of better metal
-- He sharpens it every night
+- He cuts quickly, before the blade can catch
+- He uses a lighter blade than other cooks do
 Y: The wear comes from forcing.
 Q: What does the cook do at a difficult joint?
 + He slows down and pays close attention
-- He speeds up to get through
-- He asks for help
+- He trusts his skill and does not look at it
+- He puts more force into a single clean stroke
 Y: Ease in most places is what makes care possible in the hard ones.
 K: Where in your work are you hacking? Where might the gap be?
 M: The gap is often a question that nobody has asked yet, or a person who already wants what you want.
@@ -142,8 +142,8 @@ Q: What does the keeper do well?
 Y: The total is seven both times. He does not need to be right about the order.
 Q: What is the weakness of saying "it all depends on perspective"?
 + It applies to itself, and some differences are real
-- It is too difficult to understand
-- It is a modern idea
+- It leads to more argument, as everyone defends their view
+- It is true of taste, but nobody has ever applied it to morals
 Y: The Zhuangzi knows this and keeps laughing at its own claims.
 K: Which current disagreement of yours is seven chestnuts either way?
 M: If you find one, give in today. If you cannot find one, look again.
@@ -161,13 +161,13 @@ E: "I'm just not a math person." Which of the five is that? When did you last lo
 O: Who is doing the looking? And if there is no self, who is responsible for the promise I made last year? Buddhist philosophers have worked on both questions for two thousand years.
 Q: What does the chariot show?
 + A name can be useful without there being a separate thing behind it
-- Chariots do not exist
-- The king is ignorant
+- A thing is real only if at least one of its parts is always the same
+- A name is always false when the thing it refers to is made of parts
 Y: He did arrive in it. The point concerns what the word refers to.
 Q: How does this differ from "you do not exist"?
 + It denies a fixed owner and not the changing person
-- It does not differ
-- It says that only the mind exists
+- It says the person is only an idea in the mind
+- It says a self exists, but nobody can find it
 Y: There is a process that is real enough to be kind or cruel.
 K: Take a sentence that starts "I'm the kind of person who..." When was it last untrue?
 M: One exception is enough to turn an essence into a tendency.
@@ -189,8 +189,8 @@ Q: Which is a second arrow?
 Y: The other two are first arrows. "Should" is the usual sign of the second.
 Q: How should this teaching not be used?
 + To tell someone else that their suffering is optional
-- To examine your own reactions
-- In times of illness
+- To notice how your own reaction adds to a pain
+- To find some calm during a long physical illness
 Y: It is a tool for the first person.
 K: Take one pain from this week. Write the first arrow in one sentence. Then list the second ones.
 M: The first should be short and dull. The others are usually interesting, and that is how you can tell.
@@ -205,13 +205,13 @@ E: "I'm the reliable one" needs someone who is not. If they began to turn up on 
 O: If all claims are empty, is this one true? He answers that he has no thesis of his own to defend. Philosophers still disagree about whether that is deep or a dodge.
 Q: What does "empty" mean here?
 + Without an independent nature of its own
-- Not existing
-- Without value
+- Without any existence in the world at all
+- Without value for a person who is wise
 Y: Because things are empty, they can change. That is good news.
 Q: Why say that emptiness is itself empty?
 + So that it is not turned into a new absolute
-- To confuse his opponents
-- Because he changed his mind
+- So that his opponents have nothing to attack
+- So that we see that nothing at all exists
 Y: The method is applied to itself, which few methods survive.
 K: Which of your identities depends on someone else being its opposite?
 M: Helper, clever one, strong one, outsider. What would the other person gain if you let go of it?
@@ -231,8 +231,8 @@ Q: What does adding "in some respect" require of you?
 Y: It is a demand for precision that passes for modesty.
 Q: What is the hidden problem in the elephant story?
 + The narrator claims a view that no one inside the story has
-- Elephants are not like ropes
-- The men are unkind
+- The blind men could have agreed if they had touched the same part
+- The elephant is a symbol, and symbols cannot prove anything real
 Y: Whoever tells it is usually claiming to be the one who can see.
 K: Take your most confident opinion about a person or an institution. In what respect is the opposite true?
 M: If you can find none at all, you are holding the tail.
@@ -247,13 +247,13 @@ E: How do you know that your birthday is your birthday? You were there, but your
 O: To claim that inference is unreliable, the Carvakas had to infer. And we know them mostly through opponents who quoted them in order to refute them. Imagine being remembered only by the people who disliked you.
 Q: What was the Carvaka argument against inference?
 + No number of past cases guarantees the next
-- Smoke is not real
-- Logic is impolite
+- Perception is just as unreliable as inference
+- A single exception makes all inference useless
 Y: It is the problem of induction.
 Q: Why be careful about what we "know" of the Carvakas?
 + Most of it comes from their opponents
-- They wrote in code
-- They were invented recently
+- Most of it was written in a lost script
+- Most of it was invented by modern authors
 Y: Apply it to anyone you know only through their critics.
 K: Take one belief that matters to you. Which source does it rest on: seeing, inferring, comparing or being told?
 M: If it is "being told", describe the teller as you would to a jury.
@@ -269,13 +269,13 @@ E: "Focus on the process, not the outcome" is good advice from a coach. From som
 O: Defenders say that the Gita speaks of a person's nature, not of birth, and that Ambedkar was answering its later uses. He would answer that people live under the uses.
 Q: What does acting without the fruits mean?
 + Working fully without staking yourself on the result
-- Not caring how well you work
-- Working without pay
+- Working without caring whether it is done well
+- Giving all that you earn from the work to others
 Y: Compare Epictetus, and the lesson on contingent self-worth.
 Q: What was Ambedkar's objection?
 + It gives injustice a philosophical defense
-- It is badly written
-- It is too long
+- It asks people to give up all forms of work
+- It praises peace when a war would be just
 Y: He asked what a text does to the people at the bottom of the order it blesses.
 K: Where has "just do your duty" helped you? Where has it helped someone else at your expense?
 M: Both halves, please. The skill is telling the two apart.
@@ -292,13 +292,13 @@ E: You can explain the planning fallacy. You have just told someone "Friday". On
 O: Weakness of will seems real: we often do know better. Wang would say that we have a word for something we have not yet understood. Is that insight, or only a new definition?
 Q: What would Wang say to "I know I should rest, but I don't"?
 + Then you do not yet know it
-- Try harder
-- Knowledge is enough
+- Then your will is too weak
+- Then knowledge is not enough
 Y: Real knowing already includes the beginning of doing.
 Q: What did the bamboo episode teach him?
 + That staring at things from outside was not the way to understanding
-- That bamboo is poisonous
-- That nature has no order
+- That nature can be understood only by many people working together
+- That he should have studied the bamboo for longer than seven days
 Y: Whether he was fair to the method he was testing is another question.
 K: List three things from this course that you can explain and have not done. Which will you do before tomorrow night?
 M: By Wang's standard, only the third column counts.
@@ -314,13 +314,13 @@ E: A mended cup on your shelf. You reach for it before the new ones, and you cou
 O: Much of what is sold in English as "Japanese wisdom" was simplified for export. Kintsugi as a therapy is recent. And a taste for poverty is easiest for people who have a choice. The tea masters served warlords.
 Q: What does Kenko value in a garden of fallen petals?
 + That it lets us feel time passing
-- That it is easy to clean
-- That it is perfect
+- That it shows how nature renews itself
+- That it is more orderly than blossom
 Y: The loss belongs to the beauty.
 Q: Which claim deserves the most caution?
 + That kintsugi is an ancient philosophy of healing
-- That Kenko wrote in the 14th century
-- That some tea bowls are irregular
+- That Kenko preferred things that are incomplete
+- That irregular tea bowls were valued in Japan
 Y: The repair technique is old. The self-help lesson is mostly modern.
 K: What are you keeping perfect that would be better used?
 M: A notebook, a room, a relationship, a draft.
@@ -337,13 +337,13 @@ E: "This loss has been a challenging experience from which I have learned a grea
 O: Plainness is a style too, and he chose it with care. And his poems of protest did not stop him from holding office.
 Q: What does the second poem show about reasoning grief away?
 + It worked until one small encounter
-- It works completely
-- It is wrong to try
+- It worked, and the grief did not return
+- It failed from the very first day
 Y: Compare the lesson on intellectualization. He makes the case in a single line.
 Q: Why does the poem end with the nurse?
 + The fact carries the feeling without comment
-- The rest was lost
-- He was interrupted
+- The nurse is the person who really caused his grief
+- The nurse explains to him what the loss has meant
 Y: Restraint trusts the reader.
 K: Write about something that hurt, in three plain sentences. No reasons, and no lesson at the end.
 M: If the third sentence begins to teach, cut it.

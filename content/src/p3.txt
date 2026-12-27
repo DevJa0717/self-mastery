@@ -7,13 +7,13 @@ O: Some of what looks like bias is only a different starting point. If you alrea
 L: Uneven scrutiny is well replicated. A 2019 meta-analysis by Ditto and colleagues found partisan bias of similar size on the left and the right.
 Q: How does motivation usually bias reasoning?
 + It changes which evidence we look for and when we stop
-- It lets us believe anything we want
-- It switches reasoning off
+- It lets us believe whatever we want without any evidence
+- It switches careful reasoning off and leaves only feeling
 Y: We build a case we could defend. The bias is in how the case was assembled.
 Q: Which is the best check on yourself?
 + Would I accept this method if the result had gone the other way?
-- Do I feel biased?
-- Is the author on my side?
+- Do I feel calm and unbiased while I am judging this method?
+- Is this method used by other researchers whom I respect?
 Y: Bias is not something you can feel. Flipping the result tests the standard, not your sincerity.
 K: Take the last source you cited with pleasure. What is its weakest point? Did you know that when you cited it?
 M: A real answer names something specific: sample, comparison group, measure, date or who paid. If you have to go and look, that is the lesson.
@@ -29,8 +29,8 @@ E: The irony is useful. "Smart people are just better at fooling themselves" is 
 O: One failed replication is not the last word either. The original task was unusual, and results at the very top of the numeracy range remain debated.
 Q: What does the evidence support now?
 + Numerical skill helps only if you deliberately apply it to claims you like
-- Numerical skill makes people more biased
-- Numerical skill prevents bias
+- Numerical skill protects people from bias once they have enough training
+- Numerical skill makes people more biased on every topic they care about
 Y: Neither strong claim survived. The habit matters more than the ability.
 Q: A treatment helped 223 of 298 people. Without it, 107 of 128 got better. Which did better?
 + No treatment (84 percent against 75 percent)
@@ -52,13 +52,13 @@ E: The same trap in life: "If my plan works, students will be engaged." You look
 O: Give people a social rule, "if you are drinking beer, you must be over 18", and most get it right. So the puzzle may show unfamiliarity with abstract rules more than a broken mind.
 Q: Why is turning over the 4 useless?
 + Whatever is on the back, the rule survives
-- The 4 is probably a trick
-- Even numbers are not in the rule
+- If a vowel is on the back, the rule is broken
+- An even number has already proved the rule
 Y: A vowel fits the rule and a consonant is allowed. Neither result can falsify it.
 Q: Rule: "If a program is effective, incidents go down." Which case tests it hardest?
 + An effective program where incidents did not go down
-- A place where incidents went down
-- A place with no program
+- A place where a program was effective and incidents went down
+- A place without any program where incidents also went down
 Y: Look for "P and not Q". Places where incidents fell cannot refute the rule.
 K: State a rule you live by as "if P then Q". What would the 7 card be?
 M: The 7 card is a case where Q failed. Then ask whether P was present. "If I work hard enough, it will be recognized" has a 7 card worth turning.
@@ -74,8 +74,8 @@ E: The same arithmetic governs any screening for something rare: fraud flags, th
 O: The base rate describes the group, and you may not be typical of it. Symptoms, history and why you were tested all move the starting number.
 Q: Why are most alarms false when a condition is rare?
 + The healthy group is so large that even a small error rate produces many alarms
-- The tests are badly made
-- People panic
+- Tests for rare conditions are built less carefully, so their error rates are much higher
+- People with the condition are often missed, and each missed case counts as an alarm
 Y: Ten percent of a very large group outnumbers eighty percent of a tiny one.
 N: In 1,000 people, 10 have the condition and 8 of them test positive. 95 healthy people also test positive. What percent of positives are real? | 7.8 | 0.3 | percent
 Y: 8 / (8 + 95) is about 7.8 percent.
@@ -97,8 +97,8 @@ E: Studying only conflicts that ended in peace agreements selects on a collider.
 O: Drawing the causal diagram is often the very thing in dispute. The method makes assumptions visible. It does not make them true.
 Q: "After the policy passed, incidents fell 12 percent." What has been shown?
 + The two coincided
-- The policy reduced incidents
-- The policy and incidents are correlated
+- The policy caused it
+- The two correlate
 Y: One before-and-after pair is a coincidence in time. A correlation needs many cases, and causation needs a comparison.
 Q: When does adjusting for a variable create bias?
 + When both things you are studying affect it
@@ -133,8 +133,8 @@ Q: Of ten things you called 90 percent sure, seven happened. You are:
 Y: Seven in ten earned a 70, not a 90. With only ten cases, though, treat it as a hint.
 Q: What makes a good practice forecast?
 + It will clearly be true or false by a set date
-- It is about something important
-- It is about something unpredictable
+- It is about something that matters a great deal
+- It is about something nobody could predict
 Y: Without a clear resolution there is no feedback, and without feedback there is no learning.
 K: Make a forecast now about your own week. What exactly would make it false?
 M: "I will finish the draft by Thursday at 6 pm: 65 percent" can be graded. "This week will go better" cannot.
@@ -151,13 +151,13 @@ E: Weak: "People who oppose this just do not care about the vulnerable." Stronge
 O: It can become a performance, or lend polish to a view that does not deserve it. And people under direct threat do not owe anyone a charitable paraphrase.
 Q: Who gets to judge whether your steel man passed?
 + People who actually hold the view
-- You
-- People who agree with you
+- People who are neutral on the question
+- People who share your own view
 Y: Your own side will accept a weaker version than the holders would.
 Q: What does failing the test show?
 + You do not yet understand the position well enough to reject it
-- The position is incoherent
-- You are a bad person
+- The position is too confused for anyone to state it in a fair way
+- You should give up your own view until you are able to pass the test
 Y: You may still be right. You just have not shown it yet.
 K: Write a paragraph for a policy you oppose that its supporters would sign.
 M: Check three things: no scare quotes, no motive attributed that they would deny, and at least one real cost of your own side admitted.
@@ -171,8 +171,8 @@ E: Take something you are certain of and would be embarrassed to defend in publi
 O: Mill assumes good faith and a fair hearing. Where voices are unequal, or lies are cheap to produce, more speech may not sort itself out.
 Q: Why protect an opinion that is entirely false?
 + Without challenge, the true belief loses its meaning and its force
-- Because all opinions are equally valid
-- Because we can never know anything
+- A false opinion always turns out to contain some part of the truth
+- Every opinion has the same value, so none should be silenced
 Y: Mill is no relativist. He thinks truth exists and that it needs exercise.
 Q: Which is a "dead dogma"?
 + A true belief you cannot give reasons for
@@ -193,13 +193,13 @@ E: When Uranus strayed from its predicted path, astronomers did not throw out Ne
 O: Lakatos has a problem too. How long may a programme patch before you should leave? He gave no deadline.
 Q: Why does one failed prediction not refute a theory?
 + The fault may lie in one of the supporting assumptions
-- Theories can never be tested
-- Scientists protect each other
+- One observation can never be as certain as a theory that explains many
+- Scientists should wait until a majority of them accept the failure
 Y: That is the Duhem-Quine point. The test hits the whole bundle.
 Q: Which sign suggests a degenerating programme?
 + Every failure gets a new excuse and nothing new is predicted
-- It has made one wrong prediction
-- It is unpopular
+- It has made one clear prediction, and that prediction turned out wrong
+- It is supported by a small group and rejected by most of its field
 Y: Lakatos looks at the direction over time, not at any single result.
 K: What would you accept as evidence against your main idea about yourself?
 M: If nothing would count, it is not a finding about you. It is a position you are defending.
@@ -214,13 +214,13 @@ E: "I failed" and "my map was wrong here" can describe the same event. The secon
 O: This is a well-made synthesis, not a tested program. And there are times to be a soldier. An advocate, a union negotiator or a friend in court should not begin with the other side's best points.
 Q: What is the scout's test for a piece of evidence?
 + Would I find this convincing if it pointed the other way?
-- Does this help my side?
-- Is this from a respected source?
+- Would the people whom I respect find this convincing?
+- Does this come from a source that is usually reliable?
 Y: It is the same question as in the first lesson, turned into a habit.
 Q: What makes updating easier?
 + Admitting small errors often, so being wrong costs less
-- Having no opinions
-- Waiting for certainty
+- Waiting until you are certain, so that you change once
+- Keeping your opinions private, so nobody sees a change
 Y: The cost is mostly social and emotional. Practice brings it down.
 K: When did you last change your mind about something that mattered? What did it?
 M: If nothing comes up from the past year, that is a finding in itself.
@@ -235,13 +235,13 @@ E: A new manager cuts a "pointless" weekly meeting. Three months later two teams
 O: Some fences were built to keep people out. Asking the excluded to prove that they understand the fence before it comes down puts the burden on the wrong side. Slavery, too, was an old institution.
 Q: What is Chesterton's rule?
 + Find out why the fence exists before deciding whether to remove it
-- Never remove a fence
-- Keep fences that are old
+- Leave the fence where it is, since old things have proved their worth
+- Remove the fence at once if nobody can tell you what its use is
 Y: You may well remove it. You only have to know what it was doing.
 Q: What kind of claim is at the heart of this tradition?
 + That inherited practice can hold knowledge no one can fully state
-- That the past was morally better
-- That change is always harmful
+- That people in the past were morally better than people are today
+- That any change to an institution does more harm than good
 Y: Read as a claim about knowledge, it deserves an answer even from people who want change.
 K: Name an institution or rule you would abolish. What might it be doing that nobody mentions?
 M: Give the best function you can think of, then say who could tell you whether it is real.
@@ -258,8 +258,8 @@ E: A central office assigns treatment beds by formula. The formula cannot see th
 O: Prices miss harms to third parties, and they count dollars, not needs. Someone with nothing to spend sends no signal at all. And many officials plainly do act from public spirit.
 Q: What is Hayek's knowledge problem?
 + Relevant knowledge is scattered and partly unspoken, so no center can hold it
-- Officials are not educated enough
-- People do not know what they want
+- Officials are less well educated than the people whose lives they are planning
+- People do not know what they want until a market has offered it to them
 Y: Smarter planners would not solve it. It concerns where knowledge lives.
 Q: What does public choice ask us to compare?
 + Imperfect markets with imperfect governments
@@ -280,8 +280,8 @@ E: "It harms no one" ends the argument if care is your only foundation. For some
 O: The questionnaire does not measure the same thing in every culture. A newer version splits fairness into equality and proportionality. Some researchers argue that perceived harm lies under all of it. And describing a moral intuition does not justify it.
 Q: What does the theory describe?
 + Which considerations people treat as moral
-- Which moral views are correct
-- Which party is more ethical
+- Which moral views have the best reasons
+- Which political side is more moral
 Y: It is descriptive. That loyalty feels moral to someone does not settle what loyalty requires.
 Q: "There are no solutions, only tradeoffs" expresses which vision?
 + Constrained

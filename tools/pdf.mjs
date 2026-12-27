@@ -42,7 +42,7 @@ a{color:#1b5a72;text-decoration:none}
 .toc li{display:flex;break-inside:avoid;justify-content:space-between;gap:1em;padding:.055in 0;border-bottom:1px solid #cdd6de}
 .toc a{color:inherit}
 .how{display:grid;gap:.07in;background:#eef1f8;padding:.18in .22in;border-radius:6px;margin-top:.2in}
-.attempt{break-before:page;height:9.5in;display:flex;flex-direction:column}
+.attempt{break-before:page;width:7in;height:9.5in;display:flex;flex-direction:column}
 .attempt header{display:flex;justify-content:space-between;gap:1em;margin-bottom:.14in}
 .attempt h1,.text>h1,.back>h1,.look h1{font-size:23pt;letter-spacing:-.01em}
 .goal{color:#4b6069;font-size:11.5pt;margin-top:.06in}
@@ -65,7 +65,7 @@ a{color:#1b5a72;text-decoration:none}
 .text .body p{white-space:pre-line;margin-bottom:.11in;orphans:3;widows:3}
 .text .body .ch{font-weight:600;margin-top:.2in;break-after:avoid}
 .text .body.verse p{break-inside:avoid}
-.look{break-before:page;height:9.5in;display:flex;flex-direction:column;gap:.1in}
+.look{break-before:page;width:7in;height:9.5in;display:flex;flex-direction:column;gap:.1in}
 .look img{max-width:100%;max-height:5.6in;object-fit:contain;align-self:center;margin:.08in 0}
 .back{break-before:page}
 .back h2{font-size:12pt;margin:.17in 0 .04in;break-after:avoid}
@@ -106,6 +106,8 @@ async function make(book) {
   const print = async pages => {
     await page.setContent(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(book.title)}</title><link rel="stylesheet" href="${fonts}"><style>${css}</style></head><body>${book.html(pages)}</body></html>`, {waitUntil: 'load'});
     if (!await page.evaluate(async () => { await document.fonts.ready; return document.fonts.check('12px Literata'); })) throw Error('The fonts did not load');
+    // Keep only the ruled lines that fit. Hidden overflow would still be printed, on the next page.
+    await page.evaluate(() => { for (const e of document.querySelectorAll('.lines')) { const n = Math.floor(e.clientHeight / (.32 * 96) + .02); [...e.children].slice(n).forEach(x => x.remove()); } });
     // Set each lesson as large as will fit on one side of the sheet.
     await page.evaluate(() => { for (const e of document.querySelectorAll('.lesson')) for (let pt = 11.8; pt >= 9; pt -= .2) { e.style.fontSize = pt + 'pt'; if (e.offsetHeight <= 9.45 * 96) break; } });
     await page.pdf({path: file, preferCSSPageSize: true, printBackground: true, outline: true, tagged: true, displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: `<div style="width:100%;padding:0 .75in;font:8px sans-serif;color:#4b6069;display:flex;justify-content:space-between"><span>${esc(book.title)}</span><span class="pageNumber"></span></div>`});
