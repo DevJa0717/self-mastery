@@ -287,3 +287,4 @@ M: A strong answer picks a story you like telling. It says what one of the backg
 T: Tell the story again with that line in it.
 S: Heart of Darkness, by Joseph Conrad | https://www.gutenberg.org/ebooks/219
 S: Colonialism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/colonialism/
+C: achebe-things

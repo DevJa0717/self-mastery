@@ -4,7 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import assert from 'node
 import {DOCS} from '../mcp/lib/tools.mjs'; import {INSTRUCTIONS} from '../mcp/lib/mcp.mjs';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), out = path.join(root, 'site'), base = 'https://devja0717.github.io/self-mastery/';
 fs.rmSync(out, {recursive: true, force: true}); fs.mkdirSync(out + '/content', {recursive: true}); fs.mkdirSync(out + '/read');
-for (const f of ['app.js', 'app.css', 'widgets.js', 'img', 'content/readings', 'content/course.json', 'content/library.json', 'content/challenges.json']) fs.cpSync(path.join(root, f), path.join(out, f), {recursive: true});
+for (const f of ['app.js', 'app.css', 'widgets.js', 'img', 'content/readings', 'content/course.json', 'content/library.json', 'content/guides.json', 'content/challenges.json']) fs.cpSync(path.join(root, f), path.join(out, f), {recursive: true});
 fs.writeFileSync(out + '/index.html', fs.readFileSync(root + '/index.html', 'utf8').replace(/<meta name="claude:search"[^>]*>/, '<meta name="robots" content="noindex">'));
 const mirror = JSON.parse(fs.readFileSync(root + '/content/mirror.json'));
 fs.writeFileSync(out + '/content/mirror.json', JSON.stringify({basis: '', habits: [], views: mirror.views, gap: mirror.gap}));

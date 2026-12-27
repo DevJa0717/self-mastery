@@ -65,6 +65,7 @@ T: Replace one trait word today ("lazy", "arrogant") with a description of what 
 S: Jones & Harris (1967), The attribution of attitudes. J. Experimental Social Psychology, 3(1), 1-24
 S: Malle (2006), The actor-observer asymmetry. Psychological Bulletin, 132(6), 895-919
 S: Choi, Nisbett & Norenzayan (1999), Causal attribution across cultures. Psychological Bulletin, 125(1), 47-63
+C: tagore-postmaster
 
 ## perspective-getting | Do not imagine, ask | well
 G: Swap your best skill, imagining, for a humbler one.
@@ -87,7 +88,7 @@ K: Whose view are you currently acting on without having asked?
 M: Name the person and the exact question you would ask. If you feel sure of the answer, write down your guess first.
 T: Use the "Ask one person" tool in the logbook. Write your guess, ask, then record how close you were.
 S: Eyal, Steffel & Epley (2018), Perspective mistaking. JPSP, 114(4), 547-571 | https://doi.org/10.1037/pspa0000115
-C: chekhov-misery melville-bartleby
+C: chekhov-misery melville-bartleby baldwin
 
 ## horizons | Gadamer's fusion of horizons | philosophical
 G: Use your prejudices as a starting point, not a hiding place.
@@ -130,6 +131,7 @@ K: What do you see from your position that the people above you usually miss? Wh
 M: Answer both halves. The second is the harder one.
 T: Find a form, rule or email you wrote. Ask someone it applies to what it is like to receive it.
 S: Feminist Standpoint Theory, Internet Encyclopedia of Philosophy | https://iep.utm.edu/fem-stan/
+C: akutagawa
 
 ## thick-description | Thick description | philosophical
 G: Write what an act meant, not only what happened.
@@ -216,6 +218,7 @@ T: Ask someone you often misread: "How do you like to be told things?"
 S: Milton (2012), On the ontological status of autism. Disability & Society, 27(6), 883-887
 S: Crompton et al. (2020), Autistic peer-to-peer information transfer is highly effective. Autism, 24(7), 1704-1712
 S: Crompton et al. (2025), registered report. Nature Human Behaviour, 9, 1488-1500 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12283400/
+C: baldwin
 
 ## involuntary-voices | Voices from the other side of the door | philosophical
 G: Hear about involuntary care from people who received it.
@@ -238,7 +241,7 @@ M: Name them, and name one place it could be recorded in their own words.
 T: Read ten pages of a first-person account. Note one claim that persuades you and one you would question.
 S: Chamberlin (1978), On Our Own. Hawthorn
 S: Perske (1972), The dignity of risk. Mental Retardation, 10(1), 24-27
-C: gilman-wallpaper dickinson-madness
+C: gilman-wallpaper dickinson-madness packard luxun
 
 ## coercion-debate | Autonomy and protection | philosophical
 G: Hold two good arguments at full strength at the same time.
@@ -264,3 +267,4 @@ T: Write down what evidence, five years from now, would change your mind about t
 S: Los Angeles County Department of Mental Health, SB 43 | https://dmh.lacounty.gov/sb-43/
 S: UN Committee on the Rights of Persons with Disabilities (2014), General Comment No. 1
 S: Appelbaum (2019), Saving the UN Convention from itself. World Psychiatry, 18(1), 1-2
+C: packard

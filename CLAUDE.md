@@ -5,6 +5,7 @@ Purpose: push one learner out of an intellectual rut with rigor, and without sco
 ## Content rules
 - Lesson format in `content/src/p*.txt`: `# n | title | question | cover image`, then `## id | title | label` (well, mixed, failed, philosophical). Keys: G goal, I idea, E example, O strongest objection, L evidence note, W widget, Q question with `+` right and `-` wrong options, N number question (`prompt | answer | tolerance | unit`), Y why, K opening question, M what a strong answer does, T task, S source (`name | url`), C library ids.
 - Every lesson: attempt first, one honest objection, an evidence label, a source you have opened. Never state a figure you did not check. Say so in L if you could not.
+- Every library text (kinds `read` and `out`) has a guide in `content/src/guides*.txt`: `@ id`, then B before reading, W how it works, P `exact quotation || comment` (` / ` marks a verse line break), D where readers disagree, A what came of it, R question for a second reading, S `name | url`. The learner asked for real depth here: several paragraphs, not one. The build fails if a quotation is not in the text word for word. Texts in copyright get no long quotations.
 - Wrong options must be tempting. Keep all options similar in length: the build fails if the right one stands out. When you change options, check that the Y line still fits them.
 - Secular framing. Religious texts are read as philosophy, ethics and literature.
 - Balance: Jewish, Islamic, South and East Asian thought carry full weight, alongside European.

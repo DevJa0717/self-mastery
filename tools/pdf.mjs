@@ -5,7 +5,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), [out
 if (!out) { console.error('Give an output folder.'); process.exit(1); }
 const {chromium} = createRequire(process.env.PW || root + '/')('playwright');
 const json = f => JSON.parse(fs.readFileSync(path.join(root, 'content', f), 'utf8'));
-const course = json('course.json'), library = Object.fromEntries(json('library.json').map(x => [x.id, x])), lessons = Object.fromEntries(course.lessons.map(l => [l.id, l]));
+const course = json('course.json'), library = Object.fromEntries(json('library.json').map(x => [x.id, x])), guides = json('guides.json'), lessons = Object.fromEntries(course.lessons.map(l => [l.id, l]));
 const LONG = 2600;
 const LABEL = {well: 'Well supported', mixed: 'Mixed evidence', failed: 'Did not hold up', philosophical: 'An argument, not a finding'};
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -65,6 +65,12 @@ a{color:#1b5a72;text-decoration:none}
 .text .body p{white-space:pre-line;margin-bottom:.11in;orphans:3;widows:3}
 .text .body .ch{font-weight:600;margin-top:.2in;break-after:avoid}
 .text .body.verse p{break-inside:avoid}
+.guide{margin-top:.2in}
+.body+.guide{border-top:1px solid #b9c5cd;margin-top:.3in}
+.guide h2{font-size:13pt;margin:.2in 0 .06in;break-after:avoid}
+.guide p{margin-bottom:.08in;orphans:3;widows:3}
+.guide blockquote{margin:.1in 0 .05in;padding:.1in .16in;background:#eef1f8;border-radius:6px;white-space:pre-line;break-inside:avoid;break-after:avoid}
+.guide li{margin-bottom:.05in}
 .look{break-before:page;width:7in;height:9.5in;display:flex;flex-direction:column;gap:.1in}
 .look img{max-width:100%;max-height:5.6in;object-fit:contain;align-self:center;margin:.08in 0}
 .back{break-before:page}
@@ -75,12 +81,18 @@ const fonts = 'https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;
 const isHead = p => /^(CHAPTER|[IVX]+\.?$)/.test(p) || p.length < 60 && /^[A-Z][A-Z ,'-]{3,}(, by .+)?$/.test(p);
 const cover = (image, title, about) => `<section class="cover"><img src="${img(image)}" alt=""><div><h1>${esc(title)}</h1><p>${esc(about)}</p><p class="sans">Self-mastery course, printed companion. Picture: ${esc(library[image].title)}, ${esc(library[image].by)}.</p></div></section>`;
 const mark = (key, pages) => `<span class="sans">${pages[key] || ''}</span>`;
-const text = (id, key) => { const x = library[id], r = json(`readings/${id}.json`); return `<section class="text" id="${key}"><h1>${esc(x.title)}</h1><p class="sans">${esc(r.author || x.by)}. ${esc(r.credit)}.</p><p class="ask">${esc(x.ask)}</p><div class="body${r.verse ? ' verse' : ''}">${r.paras.map(p => `<p dir="auto"${isHead(p) ? ' class="ch"' : ''}>${esc(p.replace(/_/g, ''))}</p>`).join('')}</div></section>`; };
+const paras = a => a.map(t => `<p>${esc(t)}</p>`).join('');
+const text = (id, key) => {
+  const x = library[id], g = guides[id], r = x.kind === 'read' ? json(`readings/${id}.json`) : null;
+  const body = r ? `<div class="body${r.verse ? ' verse' : ''}">${r.paras.map(p => `<p dir="auto"${isHead(p) ? ' class="ch"' : ''}>${esc(p.replace(/_/g, ''))}</p>`).join('')}</div>` : '';
+  const after = `<div class="guide"><h2>How it works</h2>${paras(g.works)}${g.passages.length ? '<h2>Passages to look at again</h2>' + g.passages.map(p => `<blockquote>${esc(p.q)}</blockquote><p>${esc(p.c)}</p>`).join('') : ''}<h2>Where readers disagree</h2>${paras(g.debate)}<h2>What came of it</h2>${paras(g.after)}<h2>On a second reading</h2><ul>${g.again.map(q => `<li>${esc(q)}</li>`).join('')}</ul><p class="sans">Sources for this guide: ${g.src.map(s => `<a href="${esc(s.u)}">${esc(s.t)}</a>`).join('; ')}.</p></div>`;
+  return `<section class="text" id="${key}"><h1>${esc(x.title)}</h1><p class="sans">${r ? `${esc(r.author || x.by)}. ${esc(r.credit)}.` : `${esc(x.by)}. The text is under copyright or too long to print here, so this is a guide to read beside it.${x.link ? ` <a href="${esc(x.link)}">Find the text</a>.` : ''}`}</p><div class="guide"><h2>Before you read</h2>${paras(g.before)}</div><p class="ask">${esc(x.ask)}</p>${body}${after}</section>`;
+};
 const look = (id, key) => { const x = library[id]; return `<section class="look" id="${key}"><h1>${esc(x.title)}</h1><p class="sans">${esc(x.by)}. Look for ${x.min} minutes before you write. Notes on the work are at the back.</p><img src="${img(id)}" alt=""><p class="ask">${esc(x.ask)}</p><div class="lines">${RULES}</div></section>`; };
 
 function pathBook(p) {
   const ls = p.lessons.map(id => lessons[id]), see = [...new Set(ls.flatMap(l => l.see || []))].map(id => library[id]);
-  const reads = see.filter(x => x.kind === 'read'), short = reads.filter(x => x.words <= LONG), long = reads.filter(x => x.words > LONG), looks = see.filter(x => x.kind === 'look'), quiz = ls.map(l => l.q.map(q => q.o ? mix(q) : null));
+  const reads = see.filter(x => x.kind === 'read' || x.kind === 'out'), short = reads.filter(x => !(x.words > LONG)), long = reads.filter(x => x.words > LONG), looks = see.filter(x => x.kind === 'look'), quiz = ls.map(l => l.q.map(q => q.o ? mix(q) : null));
   const entries = [...ls.map((l, i) => ['L' + i, `${i + 1}. ${l.title}`]), ...short.map(x => ['R' + x.id, x.title]), ...looks.map(x => ['P' + x.id, x.title]), ['KEY', 'Answers, notes and sources']];
   const html = pages => cover(p.img, p.title, p.about)
     + `<section class="page"><h1 style="font-size:20pt">Contents</h1><ol class="toc">${entries.map(([k, t]) => `<li><a href="#${k}">${esc(t)}</a>${mark(k, pages)}</li>`).join('')}</ol>

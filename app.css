@@ -133,6 +133,10 @@ input[type=range]{padding:0;accent-color:var(--act)}
 .reading{max-width:38rem;margin:0 auto;font-family:var(--serif);font-size:1.16rem;line-height:1.75;display:grid;gap:1.15rem}
 .reading p{white-space:pre-line}
 .reading .ch{font-weight:600;padding-top:1rem}
+.guide{max-width:41rem;margin:0 auto;width:100%}
+.guide h2:not(:first-child){padding-top:1.1rem}
+.passage{display:grid;gap:.6rem;padding:.4rem 0}
+.passage blockquote{margin:0;padding:.85rem 1.1rem;background:var(--panel);border-radius:8px;font-family:var(--serif);font-size:1.1rem;line-height:1.6;white-space:pre-line}
 .look img{width:100%;height:auto;max-height:84vh;object-fit:contain;display:block;margin:0 auto}
 
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}

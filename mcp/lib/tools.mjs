@@ -15,8 +15,11 @@ function lessonText(l) {
     l.see.length ? `## Alongside this\n${l.see.map((i) => `- library/${i}`).join("\n")}` : ""].filter(Boolean).join("\n\n");
 }
 function libraryText(x) {
-  const r = D.readings[x.id];
-  return [`# ${x.title}`, `${x.by}. About ${x.min} minutes.`, x.about, `Question: ${x.ask}`, x.credit || "", x.link ? `Link: ${x.link}` : "", r ? `## Text\n${r.paras.join("\n\n")}\n\n${r.credit}` : ""].filter(Boolean).join("\n\n");
+  const r = D.readings[x.id], g = D.guides[x.id];
+  return [`# ${x.title}`, `${x.by}. About ${x.min} minutes.`, x.about, `Question: ${x.ask}`, x.credit || "", x.link ? `Link: ${x.link}` : "", g ? `## Before reading\n${g.before.join("\n\n")}` : "", r ? `## Text\n${r.paras.join("\n\n")}\n\n${r.credit}` : "",
+    g ? [`## How it works\n${g.works.join("\n\n")}`, g.passages.length ? `## Passages to look at again\n${g.passages.map((p) => `"${p.q}"\n${p.c}`).join("\n\n")}` : "",
+      `## Where readers disagree\n${g.debate.join("\n\n")}`, `## What came of it\n${g.after.join("\n\n")}`, `## On a second reading\n${g.again.map((q) => `- ${q}`).join("\n")}`,
+      `## Sources for this guide\n${g.src.map((s) => `- ${s.t} ${s.u}`).join("\n")}`].filter(Boolean).join("\n\n") : ""].filter(Boolean).join("\n\n");
 }
 const problemText = (c, answer) => [`# ${c.title}`, `${c.area}. Difficulty ${c.level} of 3.`, c.ask, `Hint, only if the learner asks: ${c.hint}`,
   answer ? (c.solution ? `## For the tutor: solution\n${c.solution}` : `## For the tutor: judge against\n${c.criteria.map((x) => `- ${x}`).join("\n")}`) : ""].filter(Boolean).join("\n\n");

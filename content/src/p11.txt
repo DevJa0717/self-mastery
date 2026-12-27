@@ -266,6 +266,7 @@ K: Which of your repeated tasks is most like the rock? What do you do on the way
 M: A strong answer chooses a real chore or duty and pays attention to the pause in it. Avoid turning it into a lesson about results.
 T: Do one task that will be undone by tomorrow as well as you can do it. Take no picture.
 S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+C: camus-myth
 
 ## fanon | When the look decides who you are | philosophical
 G: Say what existentialism missed about freedom and power.
@@ -309,6 +310,7 @@ M: A strong answer describes the quarrel's two sides in their own words. It resi
 T: Once today, watch an unpleasant feeling for sixty seconds without naming a cause, a lesson or a fix. Write only what it did.
 S: The life of Krishnamurti: 1925 to 1934 | https://thelifeofkrishnamurti.kfa.org/timelines/timeline-1925-1934/
 S: Krishnamurti Foundation Trust | https://kfoundation.org/
+C: krishnamurti-known
 
 ## alan-watts | The more you grab the water | philosophical
 G: Recognize problems that grow with the effort to solve them.
@@ -331,6 +333,7 @@ M: A strong answer gives evidence: what happened on occasions when you cared les
 T: List three current struggles. Beside each write "more effort helps" or "more effort hurts", with one past example.
 S: Alan Watts, an overview | https://en.wikipedia.org/wiki/Alan_Watts
 S: Chan Buddhism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/buddhism-chan/
+C: watts-insecurity
 
 ## chomsky-language | How can a child know so much? | mixed
 G: Follow an argument from what is learned to what must already be there.
@@ -375,6 +378,7 @@ M: A strong answer names a source you like and a gap in it, and describes how yo
 T: Follow one event today through a source you trust and one you do not. List what each leaves out.
 S: Manufacturing Consent, an overview | https://en.wikipedia.org/wiki/Manufacturing_Consent
 S: Noam Chomsky's archive | https://chomsky.info/
+C: ibsen
 
 ## chomsky-responsibility | What do you owe for being educated? | philosophical
 G: Decide what your training obliges you to do.
@@ -396,3 +400,4 @@ K: What do you know, because of your education, that people affected by it do no
 M: A strong answer identifies real knowledge with real consequences. It says why it has stayed private: caution, modesty, comfort or fear, and which of these is honest.
 T: Correct one misleading thing this week on your own side, politely and with a source.
 S: The Responsibility of Intellectuals (1967) | https://chomsky.info/19670223/
+C: chomsky-resp

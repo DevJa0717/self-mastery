@@ -358,10 +358,18 @@ function Item(id) {
     about.hidden = !d.done;
     return [h('div', {class: 'stack wide'}, head, h('figure', {class: 'look', style: 'margin:0'}, h('img', {src: imgOf(id), alt: x.title + ', ' + x.by})), h('div', {class: 'row prose', style: 'margin:0 auto;width:100%'}, t, go, h('span', {class: 'small'}, 'Notes about the work appear after you save yours.')), ask, about)];
   }
+  const before = h('section', {class: 'guide stack'}), after = h('section', {class: 'guide stack'}), many = a => a.map(t => h('p', {}, t));
+  if (x.kind === 'read' || x.kind === 'out') load('guides.json').then(all => { const g = all[id]; if (!g) return;
+    before.append(h('h2', {}, 'Before you read'), ...many(g.before), x.kind === 'read' ? h('p', {class: 'small'}, 'After the text and your answer comes a guide: how it works, passages to look at again, and where readers disagree.') : '');
+    after.append(h('h2', {}, 'How it works'), ...many(g.works),
+      ...(g.passages.length ? [h('h2', {}, 'Passages to look at again'), ...g.passages.map(p => h('div', {class: 'passage'}, h('blockquote', {}, p.q), h('p', {}, p.c)))] : []),
+      h('h2', {}, 'Where readers disagree'), ...many(g.debate), h('h2', {}, 'What came of it'), ...many(g.after),
+      h('h2', {}, 'On a second reading'), h('ul', {class: 'dots'}, g.again.map(t => h('li', {}, t))),
+      h('p', {class: 'small'}, 'Sources: ', g.src.flatMap((s, i) => [i ? '; ' : '', outLink(s.t, s.u)]), '.')); }).catch(() => before.append(h('p', {class: 'small'}, 'The guide to this text did not load. Open the page again to try once more.')));
   const text = h('div', {class: 'reading'});
   if (x.kind === 'read') { text.append(h('p', {class: 'loading'}, 'Opening the text…')); load('readings/' + id + '.json').then(r => text.replaceChildren(...r.paras.map(p => h('p', /^(CHAPTER|[IVX]+\.?$)/.test(p) || p.length < 60 && /^[A-Z][A-Z ,'-]{3,}(, by .+)?$/.test(p) ? {class: 'ch'} : {dir: 'auto'}, p.replace(/_/g, ''))), h('p', {class: 'small'}, r.credit + '. ', outLink('Source', r.source)))).catch(() => text.replaceChildren(h('p', {}, 'The text did not load. ', outLink('Read it at the source', x.link), '.'))); }
   else if (x.link) text.append(h('p', {}, outLink('Find the text', x.link)));
-  return [h('div', {class: 'stack wide'}, head, text, ask)];
+  return [h('div', {class: 'stack wide'}, head, before, ...(x.kind === 'out' ? [after, text, ask] : [text, ask, after]))];
 }
 
 /* ---------- Mirror ---------- */

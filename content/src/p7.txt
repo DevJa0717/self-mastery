@@ -239,6 +239,7 @@ M: If you have never found out, consider whether anyone would have told you.
 T: Ask someone you support: "What do I do that helps, and what do I do that doesn't?"
 S: The Capability Approach, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/capability-approach/
 S: Noddings (1984), Caring. University of California Press
+C: tagore-postmaster
 
 ## relational | Ubuntu and Indigenous relational ethics | philosophical
 G: Try on a self that begins with "we".
@@ -263,7 +264,7 @@ S: African Ethics, Stanford Encyclopedia of Philosophy | https://plato.stanford.
 S: Metz (2007), Toward an African moral theory. Journal of Political Philosophy, 15(3), 321-341
 S: Wilson (2008), Research Is Ceremony. Fernwood; Kimmerer (2013), Braiding Sweetgrass. Milkweed
 S: Truth and Reconciliation Commission of Canada, reports | https://nctr.ca/publications-and-reports/reports/
-C: johnson-wife
+C: johnson-wife johnson-husker
 
 ## opportunity-cost | Opportunity cost and comparative advantage | philosophical
 G: Stop doing things just because you are good at them.

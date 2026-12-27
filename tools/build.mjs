@@ -27,9 +27,23 @@ for(const l of lessons){ for(const f of ['goal','objection','example','open','mo
 for(const x of library){ if(x.kind==='read'){const f=path.join(root,'content/readings',x.id+'.json'); if(!fs.existsSync(f))errs.push('no reading '+x.id); else {const r=JSON.parse(fs.readFileSync(f));x.words=r.words;x.link=r.source;x.min=Math.max(1,Math.round(r.words/220))}} if(x.kind==='look'&&!fs.existsSync(path.join(root,'img',x.id+'.jpg')))errs.push('no image '+x.id); }
 for(const h of mirror.habits)for(const g of h.go)if(!ids.has(g))errs.push('mirror '+g); for(const v of mirror.views)if(!ids.has(v[2]))errs.push('view '+v[2]); for(const g of mirror.gap)if(!ids.has(g))errs.push('gap '+g);
 if(/[—–]/.test(JSON.stringify([library,challenges,mirror])))errs.push('dash in library/challenges/mirror');
+// Reading guides. Every quoted passage must stand in the text, so a guide can not misquote.
+const guides={}, KEYS={B:'before',W:'works',P:'passages',D:'debate',A:'after',R:'again',S:'src'}, plain=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+for(const f of fs.readdirSync(src).filter(f=>/^guides\d+\.txt$/.test(f)).sort()){ let g=null;
+  for(const [i,raw] of fs.readFileSync(path.join(src,f),'utf8').split('\n').entries()){
+    const l=raw.trimEnd(), at=`${f}:${i+1}`; if(!l)continue;
+    if(l.startsWith('@ ')){const id=l.slice(2); if(guides[id])errs.push(at+' second guide for '+id); g=guides[id]={before:[],works:[],passages:[],debate:[],after:[],again:[],src:[]}; continue}
+    const key=KEYS[l[0]], v=l.slice(2).trim(); if(!g||!key||l[1]!==':'){errs.push(at+' unparsed: '+l.slice(0,40));continue}
+    if(key==='passages'){const [q,c]=v.split(' || '); if(!c)errs.push(at+' passage without a comment'); g.passages.push({q:q.replaceAll(' / ','\n'),c}); if(/[—–]/.test(c))errs.push(at+' has a dash')}
+    else { if(/[—–]/.test(v))errs.push(at+' has a dash'); if(key==='src'){const [t,u]=v.split(' | '); if(!u)errs.push(at+' source without a link'); g.src.push({t,u})} else g[key].push(v) }
+  }}
+for(const x of library)if(x.kind==='read'||x.kind==='out'){const g=guides[x.id]; if(!g){errs.push('no guide for '+x.id);continue}
+  for(const k of Object.values(KEYS))if(!g[k].length&&!(k==='passages'&&x.kind==='out'))errs.push(`guide ${x.id} has no ${k}`);
+  if(x.kind==='read'){const t=plain(JSON.parse(fs.readFileSync(path.join(root,'content/readings',x.id+'.json'))).paras.join(' ')); for(const p of g.passages)if(!t.includes(plain(p.q)))errs.push(`guide ${x.id} misquotes: ${p.q}`)}}
+for(const id in guides)if(!lib.has(id))errs.push('guide for unknown item '+id);
 const w=(f,d)=>fs.writeFileSync(path.join(root,'content',f),JSON.stringify(d));
-paths.sort((a,b)=>a.n-b.n); w('course.json',{paths,lessons}); w('library.json',library); w('challenges.json',challenges); w('mirror.json',mirror);
+paths.sort((a,b)=>a.n-b.n); w('course.json',{paths,lessons}); w('library.json',library); w('challenges.json',challenges); w('mirror.json',mirror); w('guides.json',guides);
 // The connector is public, so it gets the course and never the Mirror page.
 const readings=Object.fromEntries(library.filter(x=>x.kind==='read').map(x=>[x.id,JSON.parse(fs.readFileSync(path.join(root,'content/readings',x.id+'.json')))]));
-fs.mkdirSync(path.join(root,'mcp/generated'),{recursive:true}); fs.writeFileSync(path.join(root,'mcp/generated/content.json'),JSON.stringify({paths,lessons,library,challenges,readings}));
-console.log(`${paths.length} paths, ${lessons.length} lessons, ${lessons.reduce((n,l)=>n+l.q.length,0)} questions, ${library.length} library items, ${challenges.length} challenges`); if(errs.length){console.log(errs.join('\n'));process.exit(1)}
+fs.mkdirSync(path.join(root,'mcp/generated'),{recursive:true}); fs.writeFileSync(path.join(root,'mcp/generated/content.json'),JSON.stringify({paths,lessons,library,challenges,readings,guides}));
+console.log(`${paths.length} paths, ${lessons.length} lessons, ${lessons.reduce((n,l)=>n+l.q.length,0)} questions, ${library.length} library items, ${challenges.length} challenges, ${Object.keys(guides).length} reading guides`); if(errs.length){console.log(errs.join('\n'));process.exit(1)}

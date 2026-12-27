@@ -163,6 +163,7 @@ K: Write a paragraph for a policy you oppose that its supporters would sign.
 M: Check three things: no scare quotes, no motive attributed that they would deny, and at least one real cost of your own side admitted.
 T: Send a steel man to one person who holds the view and ask, "What did I get wrong?"
 S: Caplan (2011), The ideological Turing test (blog essay, EconLog)
+C: ibsen
 
 ## mill | Mill on silenced opinions | philosophical
 G: Know the three reasons a wrong opinion is still worth hearing.

@@ -307,3 +307,4 @@ M: A strong answer keeps the rightness: you may well be right. It says what has 
 T: Read one poem by each. Write one line that you would want to send to the other's reader.
 S: Yehuda Amichai, Poetry Foundation | https://www.poetryfoundation.org/poets/yehuda-amichai
 S: Mahmoud Darwish, Poetry Foundation | https://www.poetryfoundation.org/poets/mahmoud-darwish
+C: johnson-wife
