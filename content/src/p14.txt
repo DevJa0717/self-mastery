@@ -1,0 +1,289 @@
+# 14 | How books changed the mind | What do you think with that somebody had to invent? | aristotle
+## homer-memory | Before writing | mixed
+G: See how the way a work is made shapes what it can think.
+I: The Iliad and the Odyssey seem like the beginning of Western literature. They are also the end of something: centuries of singing without books. In the 1930s Milman Parry and Albert Lord recorded singers in Yugoslavia who could compose thousands of lines in performance from **ready-made phrases**. Suddenly "swift-footed Achilles" and "rosy-fingered dawn" made sense. They were tools for thinking in rhythm at speed.
+I: What came down to us was a whole curriculum. Greeks learned to read from Homer and quoted him in court. Arguments about anger, guests, honor and fate were arguments about Achilles and Odysseus. A shared story gave people who disagreed the same examples to disagree about.
+E: Rappers, jazz players and good speakers do the same: a stock of phrases ready to hand, so that the mind is free for the next turn.
+O: How far Homer himself used writing, and whether there was one Homer, remains disputed. Claims that writing gave people logic or individual minds, which followed in the 1960s, went much further than the evidence.
+L: Oral composition by formula is well documented. The grand theories about "the oral mind" are contested.
+Q: What did the recordings of singers in Yugoslavia help to explain?
++ How long poems can be composed in performance from stock phrases
+- How the Greeks invented an alphabet that could record their vowels
+- How stories about Troy traveled from Asia Minor to the Balkans
+Y: The repeated epithets are working parts and not padding.
+Q: What does a shared story give to people who disagree?
++ Common examples, so that they can argue about the same thing
+- Common ancestors, so that they can forgive each other sooner
+- Common enemies, so that they no longer have time to argue
+Y: Greeks who agreed on little else could all ask whether Achilles was right.
+K: Which story do the people around you all know well enough to argue with?
+M: A strong answer names one and gives a real disagreement that it carries. If you cannot find one, say what has taken its place.
+T: Learn twelve lines of anything by heart this week. Notice what your mind does differently with them.
+S: The Odyssey, translated by Samuel Butler | https://www.gutenberg.org/ebooks/1727
+
+## tyndale | The man who put words in your mouth | well
+G: Hear a translation working inside everyday English.
+I: In the 1520s William Tyndale translated the New Testament from Greek so that a boy who drives the plough could read it. It was illegal. He worked in exile, his books were smuggled into England in bales of cloth, and in 1536 he was strangled and burned. In 1611 the King James translators kept **a very large part of his wording**.
+I: So people who have never opened a Bible speak it. The salt of the earth, a law unto themselves, the powers that be, let there be light, the signs of the times. The short words and strong verbs also set a rhythm that you can hear in Lincoln, in Martin Luther King and in Toni Morrison.
+E: "And the light shineth in darkness." Every word is of native English stock, and none is longer than two syllables. Compare a sentence from any annual report.
+O: Hebrew phrases such as "vanity of vanities" came through as well, and we take them for English. Influence has costs: the dominance of one book, in one register, made other voices sound improper for a long time.
+Q: Why was Tyndale's choice of plain English so important?
++ It let ordinary people judge the text without an interpreter
+- It let scholars see at last what the Greek authors had meant
+- It let the king control which books his subjects could own
+Y: That is also why it was dangerous. An unlearned reader could now say "it doesn't say that".
+Q: What does "the powers that be" illustrate?
++ A translator's phrase can become part of a language for good
+- A biblical phrase always keeps its first religious meaning
+- A popular phrase must once have been invented by Shakespeare
+Y: Most people who say it do not know that they are quoting Romans.
+K: Which text formed your ear before you could choose? Where can you hear it when you write?
+M: A strong answer gives an example of a sentence of yours that carries it: scripture, songs, cartoons, a parent.
+T: Take a paragraph you wrote at work. Rewrite it with no word longer than two syllables. See what survives.
+S: William Tyndale, an overview | https://en.wikipedia.org/wiki/William_Tyndale
+S: King James Version | https://www.gutenberg.org/ebooks/10
+C: kohelet
+
+## dante-mother-tongue | Hell in the mother tongue | philosophical
+G: Understand what it means to choose a language.
+I: Serious books in 1300 were written in Latin. Dante wrote his great poem, about everything he knew of heaven, politics and himself, in the speech that people **learned from their mothers**. He even wrote a treatise, in Latin, to defend the choice. Along with Petrarch and Boccaccio, he helped to make Tuscan the basis of modern Italian.
+I: In the twenty-sixth canto of the Inferno he meets Ulysses inside a flame. The old hero tells how he left home again and drove his tired crew past the edge of the known world: "Ye were not made to live like unto brutes, but for pursuit of virtue and of knowledge." It is a magnificent speech. It drowns them all. **Dante puts it in hell.**
+E: Primo Levi, in Auschwitz, tried to teach a fellow prisoner Italian by reciting these lines from memory. He writes that he would have given that day's soup to recall the ones he had lost.
+O: Dante put his personal enemies in hell, along with Muhammad and Ali, and unbaptized philosophers in its first circle. The poem that widened a language also drew its borders.
+Q: What was bold about Dante's choice of language?
++ He treated everyday speech as able to carry the highest subjects
+- He was the first person who had ever written anything in Italian
+- He believed that Latin was an ugly language, unfit for poetry
+Y: Others had written in the vernacular. The claim was about what it was fit for.
+Q: Why is Ulysses' speech so unsettling?
++ It is a noble call for knowledge, used to lead men to their deaths
+- It is a confession of guilt that no one in hell will listen to
+- It is a mean speech by a man whom Homer had admired too much
+Y: Dante gives him the best lines and condemns him. The reader is left to work out why.
+K: Which fine speech have you used to take other people somewhere that they had not agreed to go?
+M: A strong answer quotes yourself. It says what was true in the speech, and what you did not mention.
+T: Read the speech aloud. Then read what happened next. Mark the exact word where admiration should stop, if it should.
+S: Dante Alighieri, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/dante/
+S: Divine Comedy, translated by Henry Wadsworth Longfellow | https://www.gutenberg.org/ebooks/1004
+C: dante-ulysses
+
+## shakespeare-words | Did Shakespeare invent your words? | failed
+G: Correct a famous statistic and find the better story under it.
+I: You may have read that Shakespeare invented 1,700 words. The number comes from the Oxford English Dictionary, which lists him as the first recorded user of many. But its early readers searched his plays more thoroughly than anybody else's. As more books became searchable, the count fell, from about 3,200 to about 1,600, and **it keeps falling**. First recorded is not first used.
+I: What he did is more interesting. He used the machinery of the language with total freedom. He turned nouns into verbs, added un- to whatever would take it, and joined words that had not met. And in his great speeches people change their minds while they talk. Hamlet does not report a thought. He has it in front of you.
+E: "Lord Angelo dukes it well." You have never heard that verb, and you understood it.
+O: Some critics have claimed that Shakespeare invented the human personality itself. This is worship. Chaucer, Montaigne, Murasaki Shikibu in Japan and al-Ghazali had inward lives on the page before him.
+L: The claim about 1,700 invented words has been corrected by dictionary research. His skill in forming new words is well documented.
+Q: Why was the old count of invented words too high?
++ Dictionary readers had searched his works more closely than others
+- Dictionary readers had confused his plays with those of a rival
+- Dictionary readers had counted every spelling as a separate word
+Y: It is a sampling error. If you look hardest in one place, you find the most there.
+N: The count of first citations fell from about 3,200 to about 1,600. By what percentage did it fall? | 50 | 1 | percent
+Y: Half of the "inventions" disappeared when people looked at other books.
+Q: What is a more accurate way to describe his contribution?
++ He showed how freely the existing parts of English could be combined
+- He gave English most of the words that it still uses for the feelings
+- He made English grammar regular, so that it could be taught at school
+Y: The parts were everyone's. The boldness was his.
+K: Which "fact" about a hero of yours have you never checked?
+M: A strong answer picks one you would be sorry to lose, and then goes and looks.
+T: Check it today. Write down where the claim first appears.
+S: Shakespeare's linguistic legacy, Oxford University Press | https://blog.oup.com/2016/04/shakespeare-linguistic-legacy/
+S: Ten words Shakespeare never invented, Merriam-Webster | https://www.merriam-webster.com/words-at-play/words-shakespeare-didnt-invent
+
+## quixote | The man who believed his books | philosophical
+G: Ask which stories you are living inside.
+I: A country gentleman reads so many romances of chivalry that he takes himself for a knight. Windmills are giants. An inn is a castle. Cervantes published the first part in 1605, and it is often called the first modern novel, because it is **a book about what books do to people**. In the second part the characters have read the first.
+I: The joke is on him for a hundred pages. Then it turns. The people who mock him begin to stage adventures for him, for fun, and they look worse than he does. His squire Sancho, who knows quite well that a basin is a basin, comes to love the world in which it is a helmet. At the end Quixote recovers his reason, and it is hard to be glad.
+E: You carry a film of your life in your head: the comeback, the late discovery, the person who will finally understand. You notice it when an ordinary Tuesday refuses to act its part.
+O: He also hurts people. He attacks strangers, frees dangerous prisoners, and Sancho pays for much of it. A charming delusion is still paid for by someone.
+Q: What makes the book feel modern?
++ It is a story about how stories shape the person who reads them
+- It is a story in which the hero wins every one of his battles
+- It is a story based on real events that the author had witnessed
+Y: Fiction looks at itself. Everything after, from Emma Bovary to the influencer, lives in that mirror.
+Q: Why does the reader's sympathy shift?
++ The sane people who trick him turn out to be crueler than he is
+- The giants that he fights turn out to have been real after all
+- The author explains that the hero had been pretending all along
+Y: Sanity by itself is no guarantee of decency.
+K: Which story have you cast yourself in? Who has been playing Sancho?
+M: A strong answer names the genre and the cost to the person beside you, and does not hurry to give up the story.
+T: Ask your Sancho what your story looks like from the donkey.
+S: Don Quixote, translated by John Ormsby | https://www.gutenberg.org/ebooks/996
+
+## essay-form | To try | philosophical
+G: Use writing to find out what you think.
+I: In 1571 Michel de Montaigne retired to a tower full of books and began to write about himself, with no plan. He called the results **essais, attempts**. He contradicts himself, adds to old pages without removing the errors, and asks "What do I know?" Before him there were treatises, sermons and letters. Here was a form for a mind that has not finished.
+I: The English word for a school assignment comes from him, which is a sad joke. The school essay has a thesis in its first paragraph and defends it to the end. Montaigne's starts from a question and is willing to be led away. One displays a conclusion. The other is a way of getting to one.
+E: Start a page with "I used to think that..." and do not stop for ten minutes. Around the sixth minute you may write something you did not know.
+O: The freedom of an essay can hide laziness. Someone who says "I am only exploring" cannot be caught. And Montaigne had an estate, servants and a wife who ran it, which helps with exploring.
+Q: How does Montaigne's essay differ from the usual school essay?
++ It uses writing to discover a view and not to defend one
+- It avoids the author's own life in order to remain objective
+- It is much shorter, so that a reader can finish it at once
+Y: He is on every page, and he can go on for a hundred of them.
+Q: What is a fair objection to the form?
++ It lets a writer avoid being held to any definite claim
+- It forces a writer to prove each step before moving on
+- It prevents a writer from quoting any older authors
+Y: He quotes them constantly. The danger is slipperiness.
+K: What do you think about your own ambition? Write for five minutes without deciding first.
+M: A strong answer contains at least one sentence that disagrees with an earlier one.
+T: Keep one page this week that nobody will see, with only attempts on it.
+S: Michel de Montaigne, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/montaigne/
+S: Essays, translated by Charles Cotton | https://www.gutenberg.org/ebooks/3600
+C: montaigne-cannibals
+
+## austen-voice | Inside someone else's mistake | philosophical
+G: Notice a technique that trained readers to see through their own eyes.
+I: Read this from Emma: "The hair was curled, and the maid sent away, and Emma sat down to think and be miserable. It was a wretched business indeed!" Who says "wretched business"? Not the narrator, and it is not in quotation marks. It is Emma's voice **inside the narrator's sentence**. Critics call it free indirect style, and Jane Austen was one of its first masters.
+I: Its effect is strange. You see the world as Emma sees it and, a little to the side, you see Emma. She is certain about everyone's heart and wrong each time, and so are you, since you were given only her certainty. The second reading of Emma is a different book.
+E: "Of course he had forgotten. He always forgot. It was perfectly fine." Nobody has told you that she is furious.
+O: Austen did not invent it alone. Goethe used it at about the same time, and later critics found it in many places. Whether such novels made people more understanding of each other is a hopeful claim, and the evidence for it is weak.
+Q: What does free indirect style let a reader do?
++ Share a character's view and see its limits in the same sentence
+- Know exactly what the author thinks about each of the characters
+- Follow several plots at once without becoming confused by them
+Y: Inside and outside at the same time. No other art does this as easily.
+Q: Why is the reader of Emma so often wrong?
++ We are given her confident judgments without a warning label
+- We are told lies by a narrator who wants the plot to be a secret
+- We are not told that several of the characters are related
+Y: The clues are there. We pass over them for the same reason that she does.
+K: Write three sentences about your last disagreement in this style, from the other person's side.
+M: A strong answer lets their voice color the sentences without mockery. If they sound foolish, you have written yourself again.
+T: Read one chapter of Emma. Underline every sentence that is really hers.
+S: Emma, by Jane Austen | https://www.gutenberg.org/ebooks/158
+
+## frankenstein | The maker who looked away | philosophical
+G: Read a modern myth in its first form.
+I: Mary Shelley began the story at eighteen. In the popular version a mad scientist makes a monster. In the book, a clever student makes a creature, sees it open its eyes, and **runs out of the room**. The creature is gentle, teaches itself to read, and reads Milton. It becomes violent after everyone, its maker first, has refused to look at it.
+I: The novel gave the modern world its story about technology. It is usually told as a warning not to make things. The text supports something else. The crime is less the making than the abandoning: he is asked again and again to take responsibility for what he has made, and says that he feels ill.
+E: A team releases a system and moves to the next project. When it does harm, they are sincerely shocked, and no longer in charge.
+O: The creature murders a child and frames an innocent woman. An unhappy past explains it, and it may not excuse it. The novel is told by three people, and each is defending himself.
+Q: What is Victor Frankenstein's central failure in the book?
++ He refuses responsibility for the creature once it is alive
+- He makes a mistake in the experiment that damages its brain
+- He sells his discovery to people who want to use it for war
+Y: The damaged brain comes from the films. In the book it has an excellent mind.
+Q: What does the popular version lose?
++ The creature's own voice, which argues its case at length
+- The creature's great size, which is never mentioned by Shelley
+- The creature's name, which was given to it by its inventor
+Y: It never has a name. It has six chapters of eloquence.
+K: What have you made or begun, and then left for somebody else to deal with?
+M: A strong answer names the thing and the person who has it now. It says what looking at it again would involve.
+T: Send that person one message that begins "How is it going with".
+S: Frankenstein, by Mary Shelley | https://www.gutenberg.org/ebooks/84
+
+## book-change-world | Can a book start a war? | mixed
+G: Judge claims about the influence of literature.
+I: Harriet Beecher Stowe's Uncle Tom's Cabin (1852) was the great bestseller of its century in America. Lincoln is said to have greeted her as "the little woman who wrote the book that started this great war." It is a wonderful line, and there is **no record of it from the time**. It appears decades later, in the memories of her family.
+I: What can be shown is smaller and still impressive. The book sold in enormous numbers, was read aloud and staged everywhere, and was answered by a wave of proslavery novels. It gave Northern readers people to feel for. Seven years earlier Frederick Douglass had published his own Narrative, which needed no invented character to make the case.
+E: A film "changed how the country thinks about prisons". Ask: compared with what? Was opinion already moving? Who watched it, and what had they believed before?
+O: Being hard to measure is not the same as being weak. A law has a date and a novel does not. It would be strange if stories that millions wept over had left no trace. But Uncle Tom's name also became an insult, which its author did not plan.
+L: The sales are well documented. The Lincoln quotation is apocryphal, and the book's causal role in the war cannot be measured directly.
+Q: What is the problem with the Lincoln anecdote?
++ It first appears long after the meeting, and in family memory
+- It was invented by Southern newspapers to insult the author
+- It was recorded by Lincoln himself in a private diary entry
+Y: It is repeated because it says what admirers of literature want to be true.
+Q: What would be the best evidence that a book changed opinions?
++ Opinion moved more among readers than among similar nonreaders
+- Many readers wrote to tell the author how moved they had been
+- The book sold well in the regions that already agreed with it
+Y: Without a comparison, a popular book may be a symptom and not a cause.
+K: Which book do you say changed your life? What did you do differently within a year of reading it?
+M: A strong answer finds a behavior. If there was none, it is more honest to say that the book changed how you describe your life.
+T: Reread ten pages of it. Write to the person you were then.
+S: Narrative of the Life of Frederick Douglass | https://www.gutenberg.org/ebooks/23
+S: Uncle Tom's Cabin, by Harriet Beecher Stowe | https://www.gutenberg.org/ebooks/203
+
+## nights | The West was made in the East, too | well
+G: Follow a "Western classic" back to where it came from.
+I: You know Aladdin. No Arabic manuscript of the Thousand and One Nights older than the French version contains him. In Paris in 1709 the translator Antoine Galland, who had run out of stories, met **Hanna Diyab, a young Syrian from Aleppo**. Diyab told him the story of Aladdin, and of Ali Baba. Galland wrote in his diary that he had them from Diyab. He did not say so in print.
+I: The Nights then flowed into Voltaire, Goethe, Poe, Dickens, Proust and Borges. Diyab's own memoir lay in the Vatican library, and was identified in 1993. In it a young man from Aleppo stares at the palace of Versailles. The palace in Aladdin may be an Arab traveler's view of France, sent back to France as the East.
+E: Numerals, chess, the lute, coffee, algebra, the frame story. Pull a thread of "Western civilization" and see which port it came through.
+O: Correcting the record can overshoot. Galland was a serious scholar and a gifted writer, and the Aladdin we have is partly his. A work can have two makers. The wrong was in naming one.
+Q: What does the case of Aladdin show about "Western" and "Eastern" literature?
++ The two have been made together, and the credit was not shared
+- The two have nothing in common except for a few plots and names
+- The two were the same until the time of the European empires
+Y: The tale passed between an Aleppan storyteller and a French scholar. Asking which side it belongs to is the wrong question.
+Q: How do we know of Diyab's part?
++ From Galland's diary and from Diyab's own memoir
+- From the title page of the first French edition
+- From an Arabic manuscript older than the translation
+Y: Two independent private sources agree. The public one was silent.
+K: Whose contribution have you left in your diary and out of print?
+M: A strong answer names the person, the contribution and the moment when you could have said it.
+T: Say it now, where others can hear.
+S: The true history behind Aladdin, Time | https://time.com/5592303/aladdin-true-history/
+S: Hanna Diyab, an overview | https://en.wikipedia.org/wiki/Hanna_Diyab
+
+## language-thought | Does language shape what you can think? | mixed
+G: Separate a strong claim from a weak one that survives.
+I: In Orwell's Nineteen Eighty-Four the state shrinks the language so that disloyal thoughts will have no words. It is a frightening idea. As a theory it is called linguistic determinism, and **in that strong form it is wrong**. People think about things that they have no word for. Babies and animals reason. New words are coined because someone had the thought first.
+I: The weaker claim has held up in places. Languages that must mark a distinction train their speakers to notice it. Russian has two basic words for blue, and speakers tell those shades apart slightly faster. The effects are real, small, and easily exaggerated.
+E: Orwell's better point is in his essay on politics. "Collateral damage" does not make it impossible to think of dead children. It makes it easier not to.
+O: Even the small effects are disputed, and several famous studies on color, time and gender have not always been repeated successfully. The stories about languages with no word for time, or a hundred for snow, are mostly folklore.
+L: The strong claim is rejected by nearly all linguists. Modest effects on attention and memory have support, with mixed replications.
+Q: Which version of the claim is best supported?
++ A language can train habits of attention, with small effects
+- A language decides which thoughts its speakers are able to have
+- A language has no effect of any kind on what speakers notice
+Y: Both extremes are easier to remember and less accurate.
+Q: What does a phrase like "collateral damage" actually do?
++ It lets us pass over something that we could think about
+- It removes the thing it refers to from human understanding
+- It gives a neutral and precise name to a technical event
+Y: Euphemism works on attention and comfort, not on ability.
+K: Which soft phrase do you use about your own life? What is the hard one?
+M: A strong answer gives both and keeps the hard one accurate. The opposite of a euphemism is not an insult.
+T: For one day, use the hard one.
+S: Philosophy of Linguistics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/linguistics/
+
+## woolf | An ordinary mind on an ordinary day | philosophical
+G: Practice describing a mind as it is and not as a plot.
+I: In 1919 Virginia Woolf asked readers to examine **an ordinary mind on an ordinary day**. It receives, she wrote, a myriad impressions, trivial, fantastic, evanescent. Life is not a series of lamps arranged in a row. If a novelist wrote from feeling and not from habit, there might be no plot at all in the accepted sense.
+I: Mrs Dalloway takes place in one day in London. A woman buys flowers for a party. A man she never meets, damaged by war, kills himself. Between the strokes of Big Ben, decades pass inside people on a pavement. Joyce, Proust and Dorothy Richardson were trying similar things, and film, therapy and the way you describe your own thoughts have all taken something from them.
+E: You are listening to someone. You are also remembering a kitchen, planning lunch, and noticing their sleeve. A transcript would contain one sentence.
+O: A mind described this way is a mind with leisure. Woolf herself wrote that a woman needs money and a room of her own. She noticed servants more than most of her friends did, and still less than she noticed flowers.
+Q: What did Woolf object to in the novels of her time?
++ They followed the habits of plot and missed how life is felt
+- They paid too much attention to how their characters felt
+- They were too difficult for an ordinary person to enjoy
+Y: She thought that the accepted form let the essential thing escape.
+Q: What stands against the inner time of Mrs Dalloway?
++ The public time of the clock that strikes over everyone
+- The natural time of the seasons that pass in the novel
+- The sacred time of the festivals that the family keeps
+Y: One day by the clock contains thirty years. The bells keep reminding us.
+K: Write down what passed through your mind in the last sixty seconds, in order, without arranging it.
+M: A strong answer is embarrassing in its triviality. If it makes sense, you have edited it.
+T: On your next walk, notice five impressions that you would never mention to anyone.
+S: Mrs Dalloway, by Virginia Woolf | https://www.gutenberg.org/ebooks/71865
+
+## achebe | When the classic looks at you | philosophical
+G: Read a great book and its best accuser.
+I: Joseph Conrad's Heart of Darkness (1899) attacks the greed of the Belgian Congo and was long taught as the great novel against empire. In 1975 the Nigerian novelist Chinua Achebe gave a lecture in Massachusetts and called Conrad a thoroughgoing racist. Africa, he said, is used as **a backdrop that removes the African as a human factor**. The Africans in the book have limbs and rolling eyes, and almost no words.
+I: Achebe had already given another kind of answer. Things Fall Apart (1958) tells of an Igbo village before and during the arrival of the missionaries, in an English bent to carry Igbo proverbs. It has a whole society with its own arguments, cruelties and jokes. On the last page a British official plans to give its hero a paragraph in his book.
+E: Take any story about your group told by outsiders. You do not first notice the lies. You notice who gets to speak.
+O: Conrad's defenders reply that the narrator, Marlow, is not Conrad, that the book undermines him, and that it did harm to a real regime. Achebe thought this too easy. You can read the book as a great and compromised work, and you have to do the reading to say that.
+Q: What is Achebe's main charge against the book?
++ It uses Africans as scenery for a European's inner crisis
+- It gives false information about the geography of the Congo
+- It defends the trading company that was robbing the country
+Y: The book attacks the company. The charge is about who counts as a person in it.
+Q: What does Achebe's own novel add that the lecture could not?
++ A full world in which the scenery turns out to be people
+- A full list of the historical errors that Conrad had made
+- A full account of the good that the missionaries had done
+Y: The best reply to a missing voice is the voice.
+K: In which story that you tell are other people scenery?
+M: A strong answer picks a story you like telling. It says what one of the background figures would say if they were given a line.
+T: Tell the story again with that line in it.
+S: Heart of Darkness, by Joseph Conrad | https://www.gutenberg.org/ebooks/219
+S: Colonialism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/colonialism/

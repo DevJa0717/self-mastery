@@ -1,0 +1,29 @@
+{
+"id": "tang-poems",
+"title": "Six poems of the Tang",
+"author": "Chen Zi'ang, Li Bai, Du Fu and Liu Zongyuan, 7th to 9th century",
+"credit": "Translated for this course from the original, which is given above each poem",
+"source": "https://zh.wikisource.org/",
+"verse": true,
+"words": 464,
+"paras": [
+"ON THE TOWER AT YOUZHOU, by Chen Zi'ang",
+"前不見古人，後不見來者。\n念天地之悠悠，獨愴然而涕下。",
+"Ahead, I cannot see the ones who came before.\nBehind, I cannot see the ones to come.\nI think of heaven and earth, on and on without end,\nand alone, in grief, my tears come down.",
+"NIGHT THOUGHT, by Li Bai",
+"牀前看月光，疑是地上霜。\n舉頭望山月，低頭思故鄉。",
+"By the bed I see moonlight\nand take it for frost on the ground.\nI lift my head and watch the mountain moon.\nI lower it and think of home.",
+"RIVER SNOW, by Liu Zongyuan",
+"千山鳥飛絕，萬徑人蹤滅。\n孤舟簑笠翁，獨釣寒江雪。",
+"A thousand hills: no bird in flight.\nTen thousand paths: no human track.\nOne boat, one old man, straw cape and hat,\nfishing alone, cold river, snow.",
+"SPRING VIEW, by Du Fu",
+"國破山河在，城春草木深。\n感時花濺淚，恨別鳥驚心。\n烽火連三月，家書抵萬金。\n白頭搔更短，渾欲不勝簪。",
+"The state is broken. Mountains and rivers remain.\nSpring in the city: grass and trees grow deep.\nMoved by the times, flowers draw tears.\nHating separation, birds startle the heart.\nThe beacon fires have burned three months on end.\nA letter from home is worth ten thousand in gold.\nI scratch my white hair and it gets thinner:\nsoon it will not even hold a pin.",
+"FOR WEI THE EIGHTH, WHO HOLDS NO OFFICE, by Du Fu",
+"人生不相見，動如參與商。\n今夕復何夕，共此燈燭光。\n少壯能幾時，鬢髮各已蒼。\n訪舊半爲鬼，驚呼熱中腸。\n焉知二十載，重上君子堂。\n昔別君未婚，兒女忽成行。\n怡然敬父執，問我來何方。\n問答乃未已，驅兒羅酒漿。\n夜雨翦春韭，新炊間黃粱。\n主稱會面難，一舉累十觴。\n十觴亦不醉，感子故意長。\n明日隔山岳，世事兩茫茫。",
+"People go through life without meeting,\nlike two stars that are never up together.\nWhat evening is this, then,\nthat we should share the light of one lamp?\nHow long do youth and strength last?\nThe hair at our temples is already gray.\nWe ask after old friends. Half of them are ghosts.\nWe cry out, and it burns inside.\nHow could I know that it would be twenty years\nbefore I came into your house again?\nWhen we parted you were not married.\nNow, all at once, a row of sons and daughters.\nGladly they honor their father's friend\nand ask me where I have come from.\nBefore the questions and answers are done\nyou have sent them to bring the wine.\nIn night rain they cut spring chives.\nThe fresh rice is steamed with yellow millet.\nYou say it is hard for us to meet,\nand we raise ten cups in a row.\nTen cups, and I am still not drunk.\nWhat moves me is how long your kindness lasts.\nTomorrow the mountains will stand between us,\nand for both of us the world is a blur.",
+"DRINKING ALONE UNDER THE MOON, the last lines, by Li Bai",
+"我歌月徘徊，我舞影零亂。\n醒時同交歡，醉後各分散。\n永結無情遊，相期邈雲漢。",
+"I sing, and the moon wavers.\nI dance, and my shadow breaks into pieces.\nSober, we enjoy one another.\nDrunk, we each go our way.\nLet us be bound for good in a friendship without feeling,\nand meet again far off in the river of stars."
+]
+}

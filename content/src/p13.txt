@@ -1,0 +1,309 @@
+# 13 | Poetry from four traditions | What can a poem know that a sentence cannot? | dervishes
+## poem-slowly | How to read a poem | philosophical
+G: Read a poem without rushing to what it means.
+I: Most of us were taught to treat a poem as a sentence in disguise: find the hidden message, write it down, throw the poem away. But if the message were the point, the poet would have sent the message. A poem is **something that happens in time**, in an order, with a sound, and the order is part of what it says.
+I: Three readings work well. Read it aloud once for the voice. Read again and mark only where something turns: a "but", a change of tense, a line that is suddenly short. Then ask what would be lost if you changed one word. Only after that ask what it is about.
+E: "I lift my head and watch the mountain moon. I lower it and think of home." Li Bai needs no word for sadness. The movement of a head does it. Rewrite it as "I was homesick" and see what has gone.
+O: Refusing to say what a poem means can become its own snobbery. Some poems do argue, and paraphrase is a good servant. The mistake is to think that the paraphrase has replaced the poem.
+Q: Why read for turns before you read for meaning?
++ The order in which a poem moves is part of what it is saying
+- The meaning of a poem is always hidden in its final line
+- The turns show you which lines are weak and may be skipped
+Y: The meaning may lie nowhere in particular. It lies in the movement.
+Q: What is the best test of a single word in a poem?
++ Replace it with a near synonym and notice what the line loses
+- Look up its history and find the oldest meaning that it had
+- Count how often the poet used the word in all of the poems
+Y: Substitution shows the work that the word is doing in that place.
+K: Which poem or song lyric do you know by heart? What does it do that a summary would not?
+M: A strong answer stays with one or two lines and points to something in the words: a sound, an order, an omission.
+T: Copy one short poem by hand today. Your hand will slow down where the poem is difficult.
+S: A Hundred and Seventy Chinese Poems, translated by Arthur Waley | https://www.gutenberg.org/ebooks/42290
+C: tang-poems
+
+## translation | What crosses over | philosophical
+G: Use a translation without forgetting that it is one.
+I: Liu Zongyuan's "River Snow" is twenty characters long. Every character is one syllable. There is no "I", no tense and no word for "the". English has to choose: is the old man fishing for fish in the snow, or **fishing for the snow** itself? The Chinese says both. A translator must lose one or explain, and explaining kills it.
+I: So the reader of a translation should ask what kind of loss was chosen. Some translators keep the images and let the music go. Some rebuild the music and change the images. FitzGerald's Khayyam did the second so freely that it became a new English poem.
+E: The famous line in Bialik asks "mah zot ahavah?", "what is love?", but zot is the little word "this", and it leans toward the thing with impatience: what is this, this love? English has no polite place to put it.
+O: The saying that poetry is what gets lost in translation is too gloomy. Most people know the Psalms, Homer and Rumi only in translation, and those have changed lives and languages. Something crosses.
+Q: Why does "River Snow" resist English?
++ Chinese can leave open relations that English grammar must decide
+- Chinese has more words for snow and silence than English has
+- Chinese poems of that time were not intended to be understood
+Y: Subject, tense and number may be left unsaid. English insists on them.
+Q: What is the most useful question to ask about a translated poem?
++ What did this translator decide to keep, and what was let go?
+- Is this the one that experts agree is the only correct version?
+- Would the poet have liked living in the translator's country?
+Y: There is no version without loss. A good reader knows which loss they are holding.
+K: Which word in a language you know has no good English equivalent? What do English speakers miss by not having it?
+M: A strong answer gives a scene in which the word is used, and not only a definition.
+T: Read two translations of one short poem. Mark the first place where they disagree. That is where the poem is.
+S: River Snow, Chinese text | https://zh.wikisource.org/wiki/%E6%B1%9F%E9%9B%AA
+C: tang-poems hebrew-two khayyam
+
+## ruins | Standing at the ruins | philosophical
+G: Hear how a form lets a feeling begin.
+I: The old Arabic ode, the qasida, often opens at an abandoned campsite. The poet stops his companions: here is where her tents stood. Imru al-Qays, in the 6th century, begins with two words in the dual, addressed to two friends: **qifa nabki, "stop, you two, let us weep"**. From there the poem travels, across desert, hunt and storm.
+I: Later poets kept the ruins even when they lived in cities and had never owned a camel. This was not a lack of imagination. A shared opening tells the audience where they are, and then every small change can be heard. Abu Nuwas, in Baghdad, made fun of it: he would rather ask after the tavern.
+E: The blues begins with "woke up this morning". Nobody complains that it was used before. You listen for what this singer does next.
+O: Conventions can go dead. A thousand poets wept at camps they never saw, and critics at the time said so. A form is alive only as long as someone can still surprise us inside it.
+Q: What does the ruined campsite do for the poem?
++ It gives grief a place, and gives the listener a known point of departure
+- It gives the history of a tribe, so that its lands can be claimed again
+- It gives moral advice about the danger of loving someone who travels
+Y: Starting from a shared scene makes the poet's own path audible.
+Q: Why did a city poet's mockery of the ruins make sense?
++ His audience knew the convention so well that refusing it was a statement
+- His audience had never heard of the convention and wanted it explained
+- His audience believed that the desert was more beautiful than the city
+Y: You can only play against a form that people already have in their ears.
+K: What is your own ruined campsite, a place you cannot pass without the past arriving?
+M: A strong answer describes what is there now, exactly, and lets the past show through. It should contain no word for the feeling.
+T: Go there, or look at it on a map. Write four lines that begin "Stop here."
+S: The ode of Imru al-Qays, Arabic text | https://ar.wikisource.org/wiki/%D9%85%D8%B9%D9%84%D9%82%D8%A9_%D8%A7%D9%85%D8%B1%D8%A6_%D8%A7%D9%84%D9%82%D9%8A%D8%B3
+S: Abu Nuwas, an overview | https://en.wikipedia.org/wiki/Abu_Nuwas
+
+## mutanabbi-scale | Small eyes, small things | philosophical
+G: Weigh a true sentence that was written for pay.
+I: Al-Mutanabbi, in the 10th century, may be the most quoted poet in Arabic. One ode opens: "Resolutions come according to the measure of the resolute." And then: "In the eye of the small, small things are great. In the eye of the great, great things are small." The Arabic folds in the middle like a sheet of paper: **the same words come back in reverse order**.
+I: The lines are a tribute to his patron, Sayf al-Dawla, after a battle. He was paid to praise. He was also proud beyond measure, and most readers suspect that he meant himself. The line survived the prince, the battle and the fee.
+E: You have spent three days on the wording of an email to someone who will read it in nine seconds. Which eye were you looking with?
+O: The couplet flatters ambition. Great men have found it easy to see other people's lives as small things. Caring about something small, such as whether a guest is comfortable, may be the larger soul.
+Q: What does the reversal in the second line achieve?
++ The form acts out the claim that size depends on who is looking
+- The form hides the fact that the poet had only one idea to offer
+- The form makes the line easier to translate into other languages
+Y: Small and great change places in the words just as they do in the eye.
+Q: Does the payment make the line untrue?
++ No, but it is a reason to test it instead of simply admiring it
+- Yes, since praise that has been bought cannot contain a truth
+- No, since great poets are never influenced by their patrons
+Y: Where a sentence comes from tells you how to check it. It does not decide the result.
+K: What small thing are you seeing as large? What large thing are you treating as small?
+M: A strong answer gives both, with evidence from how you spent the last week and not from what you believe is important.
+T: Shrink the first and enlarge the second by one hour this week.
+S: Al-Mutanabbi's ode, Arabic text | https://ar.wikisource.org/wiki/%D8%B9%D9%84%D9%89_%D9%82%D8%AF%D8%B1_%D8%A3%D9%87%D9%84_%D8%A7%D9%84%D8%B9%D8%B2%D9%85_%D8%AA%D8%A3%D8%AA%D9%8A_%D8%A7%D9%84%D8%B9%D8%B2%D8%A7%D8%A6%D9%85
+C: mutanabbi
+
+## ghazal | Beads on a thread | philosophical
+G: Enjoy a poem that does not develop.
+I: A ghazal is made of couplets that can each stand alone. They share a meter, a rhyme and often a repeated word, and hardly anything else. Readers from the novel onward ask where it is going. It is not going. It **circles** a longing from different sides, and in the last couplet the poet usually calls himself by name.
+I: The form moved from Arabic into Persian, where Hafiz perfected it, and on into Turkish, Urdu and English. Its beloved is cruel, absent and undefined. Persian pronouns have no gender. So a line can be about a person, a prince or God, and the best ones will not let you choose.
+E: Think about someone you miss. You do not think in chapters. You see the coat, then hear a sentence, then a street. Each is complete. The person is what they have in common.
+O: Beauty without progress can become a comfortable room. Some modern poets in Persian and Urdu broke the form because they had things to say that did not rhyme with roses and wine.
+Q: How do the couplets of a ghazal hold together?
++ By shared sound and a shared longing, and not by a developing story
+- By a plot that begins in the first couplet and is resolved in the last
+- By an argument in which each couplet proves the one that follows it
+Y: The unity is musical. You could change the order of the middle and lose little.
+Q: What does the absence of gender in Persian pronouns allow?
++ The beloved can remain a person, a ruler or God at the same time
+- The poet can hide from the censor every reference to drinking wine
+- The reader can be certain that the poem has only a sacred meaning
+Y: The openness is the achievement. Fixing it in either direction makes the poem smaller.
+K: Can you describe something you long for in three separate pictures, with no story?
+M: A strong answer gives three pictures that do not explain each other. The longing itself stays unnamed.
+T: Write three couplets that end with the same word. In the last, use your own name.
+S: Poems from the Divan of Hafiz, translated by Gertrude Bell | https://www.gutenberg.org/ebooks/74883
+C: hafiz dervishes m-nusrat
+
+## khayyam-who | Whose poem is it? | philosophical
+G: Think clearly about influence, theft and gift.
+I: Omar Khayyam was known in his lifetime as a mathematician and astronomer. Hundreds of quatrains were later put under his name, and scholars cannot say how many are his. In 1859 Edward FitzGerald, a shy Englishman, printed a version that joined pieces of several into one, invented lines, and arranged a day from dawn to moonrise. **It became one of the best-known poems in English.**
+I: What did the West receive? A Persian skeptic, some said. A Victorian who had lost his faith and found a mask, said others. Both can be true. The East was used as a costume, and through the costume something was said that could not be said in plain dress.
+E: "A Book of Verses underneath the Bough, a Jug of Wine, a Loaf of Bread, and Thou." The picture is lovely, and it is largely FitzGerald's composition.
+O: It is easy to be severe about this today. But traditions have always lived by free borrowing: Hafiz from Arabic poets, Halevi from Arabic meters. The fault may lie less in the taking than in not saying so.
+Q: What is the most accurate description of FitzGerald's Rubaiyat?
++ An English poem made freely from Persian material of uncertain authorship
+- An exact translation of the poems that Omar Khayyam is known to have written
+- An invention by a Victorian poet that has no source in Persian literature
+Y: Both extremes are wrong, and both have been believed.
+Q: What does the example show about "Eastern wisdom" in the West?
++ It often tells us about the wishes of the people who imported it
+- It is always false, because no idea is able to survive a translation
+- It is always better than what people had believed at home before it
+Y: Ask what need the import was serving. That question is useful for this course as well.
+K: Which idea from another culture do you like? What does it let you say that you would not say in your own words?
+M: A strong answer is honest about the costume. It says what the idea does for you, and how little you may know about its home.
+T: Find out one fact about that idea in its original setting that does not suit you.
+S: Rubaiyat of Omar Khayyam, translated by Edward FitzGerald | https://www.gutenberg.org/ebooks/246
+S: Umar Khayyam, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/umar-khayyam/
+C: khayyam
+
+## east-west | A heart in the wrong place | philosophical
+G: Read six lines on belonging without making them simple.
+I: Judah Halevi was a physician and a celebrated poet in Spain, in the time when Christian and Muslim kingdoms fought over it. He wrote in Hebrew with the meters of Arabic. One poem begins: **"My heart is in the East, and I am at the edge of the West."** Food has no taste. The good things of Spain weigh nothing against the dust of a ruin.
+I: Everything in it is measured: East and West, light and precious, the rope of one empire and the chain of another. Late in life he set out. Letters found in Cairo show that he reached Egypt and was made much of there. A later legend has him killed at the gates of Jerusalem. What happened at the end is not known.
+E: Many people carry this in a secular form: the language of a grandmother, a town whose name has been changed, a city left at nineteen. They are doing well where they are, and something has no taste.
+O: Longing can make the place you live in invisible, along with the people who already live in the place you long for. A poem may be perfect and still not be a map.
+Q: What does the opening do with its two directions?
++ It separates where the speaker lives from where the speaker belongs
+- It explains which of the two regions has the better way of life
+- It describes the route by which the speaker intends to travel home
+Y: The whole poem lives in that gap. No journey is planned in it.
+Q: Why does it matter that he used Arabic meters?
++ The longing to leave is spoken in the music of the culture he lived in
+- The Hebrew language had no words of its own for describing exile
+- The poem was meant to be read by the Muslim rulers of the country
+Y: He belonged to Spain even in the form of the sentence that rejects it.
+K: Where is your heart, when it is not where you are? What does it cost the people around you?
+M: A strong answer may name a place, a time or a person. It includes the second question.
+T: If you read Hebrew, learn the first line by heart. If not, learn it in English and say it once in the wrong place.
+S: My heart is in the East, Hebrew text | https://he.wikisource.org/wiki/%D7%9C%D7%91%D7%99_%D7%91%D7%9E%D7%96%D7%A8%D7%97
+C: hebrew-two lazarus-spain
+
+## bialik | They say there is love in the world | philosophical
+G: Notice what a famous poet admits.
+I: By 1905 Hayim Nahman Bialik was already treated as the voice of a people. That year he wrote a poem in which he asks to be taken under someone's wing, as if he were small: "Be mother and sister to me." And then the confession: **they say there is youth in the world. Where is my youth? They say there is love in the world. What is love?**
+I: The Hebrew carries old weight. The wing is where the Divine Presence shelters the soul in the prayer for the dead, and where Ruth asks Boaz to take her in. Bialik uses holy words for a private loneliness. The last verse repeats the first, word for word. Nothing has been solved.
+E: A person whom everyone consults says to a friend at the end of an evening, "I don't actually know how people do this." It is the first true sentence for months.
+O: To ask one woman to be mother and sister and shelter is to ask a great deal, and she does not speak in the poem. Its tenderness and its demand cannot be separated.
+Q: What is the force of the phrase "they say"?
++ It places youth and love among things he knows only by report
+- It tells us that he does not trust what other poets have written
+- It suggests that he is repeating a rumor about somebody else
+Y: Others speak of them as facts. He has to ask.
+Q: What does the repeated verse at the end do?
++ It shows that the confession has not changed his situation
+- It shows that his request has at last been answered by her
+- It shows that the poem was made to be sung by a large crowd
+Y: The same words return heavier. The poem comes back to where it began.
+K: What do people assume that you know, which you have only heard about?
+M: A strong answer is one sentence that you would find hard to say aloud. It does not need an explanation.
+T: Say that sentence to one person whom you trust.
+S: Take me under your wing, Hebrew text | https://he.wikisource.org/wiki/%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%99%D7%A0%D7%99_%D7%AA%D7%97%D7%AA_%D7%9B%D7%A0%D7%A4%D7%9A
+C: hebrew-two
+
+## hevel | A breath, and another breath | philosophical
+G: Recover the force of a sentence worn smooth by quotation.
+I: "Vanity of vanities, all is vanity." The Hebrew word is hevel. It means **breath, vapor**, what you see in cold air and cannot hold. The translators of 1611 chose "vanity", which sounds like a scolding. Kohelet is not scolding. He is reporting an experiment: I tried wisdom, pleasure, work and wealth, and each time I closed my hand there was nothing in it.
+I: His famous list of times, "a time to be born and a time to die", is usually read at weddings and funerals as comfort. Read what follows: what profit has anyone from it? We do not know which time it is. Again and again he arrives at the same modest place: eat your bread, drink your wine, enjoy life with someone you love, do your work with all your strength.
+E: You reach the goal you have been working toward for four years. It is good. It is good for about nine days.
+O: He had everything, and could afford to find it empty. To someone without bread, bread is not vapor. And he sees the tears of the oppressed, says that they have no comforter, and moves on.
+Q: What does hevel mean, literally?
++ Breath or vapor, something real that cannot be held
+- Pride, a high opinion of yourself that is not deserved
+- Emptiness, a state in which nothing at all exists
+Y: Breath exists. You live on it. It just does not stay.
+Q: What does Kohelet recommend at the end of his experiments?
++ To enjoy bread, company and work while they are there
+- To give up pleasure, since pleasure has no lasting value
+- To study harder, since only wisdom does not pass away
+Y: He tried wisdom too. What remains is the present, taken with both hands.
+K: What did you reach that turned out to be breath? Would you do it again?
+M: A strong answer does not despise the thing. It says what it was like to hold it, and for how long.
+T: Read chapter 9, verses 7 to 10. Do what it says this evening, without irony.
+S: King James Version, Ecclesiastes | https://www.gutenberg.org/ebooks/10
+C: kohelet m-cohen
+
+## drinking-moon | Three friends, one of them real | philosophical
+G: See how a poem can be playful and desolate at once.
+I: Li Bai has wine and flowers and no one to drink with. So he lifts his cup and invites the moon. With his shadow that makes three. The moon does not know how to drink, and the shadow only follows. For now they will do. He sings and the moon sways, he dances and the shadow falls to pieces. **"Sober, we enjoy one another. Drunk, we each go our way."**
+I: The poem never says that he is lonely. It is cheerful all the way, and you feel the loneliness by its shape, as you feel furniture in the dark. He ends by proposing a friendship "without feeling", wuqing, with things that cannot leave because they were never quite there. They will meet again in the river of stars.
+E: A person living alone says good night to the radio. It is a joke. They would miss it.
+O: Li Bai's drinking has been charming readers for over a thousand years. A daughter or a wife might tell it differently. The legend that he drowned reaching for the moon in the water is a legend.
+Q: How does the poem convey loneliness?
++ By cheerful inventions that show how much company is missing
+- By a direct complaint about friends who did not come to visit
+- By describing the garden as cold, dark and without flowers
+Y: There are flowers and jokes. The effort is what gives it away.
+Q: What is a friendship "without feeling"?
++ One with things that cannot hurt or leave, as they do not care
+- One between people who respect but do not like one another
+- One that has ended, and that both sides would like to forget
+Y: Whether this is wisdom or defeat is left open.
+K: What do you talk to when nobody is there? What does it give you?
+M: A strong answer treats the thing with respect. It also says what it cannot do.
+T: Invite one real person for something small this week. The moon will still be there.
+S: Drinking alone under the moon, Chinese text | https://zh.wikisource.org/wiki/%E6%9C%88%E4%B8%8B%E7%8D%A8%E9%85%8C%E5%9B%9B%E9%A6%96
+C: tang-poems
+
+## du-fu | The state is broken, the grass grows | philosophical
+G: Hold public disaster and private life in one frame.
+I: In 755 a general rebelled, and the Tang empire came apart. Du Fu was caught in the occupied capital, away from his family. "Spring View" begins with two facts: **the state is broken, mountains and rivers remain.** Spring comes to the ruined city as if nothing had happened. A letter from home would be worth ten thousand in gold.
+I: Watch the scale. It opens on an empire, narrows to a city, to flowers and birds, to a letter, and ends on a man scratching his thin white hair, which will not hold a pin. An official wore his hat with that pin. The empire and the career and the body fail in one gesture.
+E: You read the news on a bright morning. The neighbor's roses are out. You do not know what to do with both of them, and nobody has explained how to.
+O: Chinese grammar leaves it open whether the poet weeps on the flowers or the flowers themselves shed tears. Critics have argued for centuries. The translation in our library chose one for you.
+Q: What is the relation between the first two facts of the poem?
++ Nature's indifference makes the human ruin sharper
+- Nature's recovery promises that the state will recover too
+- Nature's beauty helps the poet forget what has happened
+Y: The green is not a comfort. It grows deep because no one is there to cut it.
+Q: Why does the poem end with a hairpin?
++ It brings the fall of an empire down to one aging body
+- It shows that the poet cared mainly about how he looked
+- It gives a touch of humor to help the reader feel better
+Y: The smallest object carries the largest loss. It may be funny as well, and that does not lighten it.
+K: What is happening in the world that you cannot connect to your ordinary day? What object on your table might connect them?
+M: A strong answer finds the object. It avoids opinions about the event.
+T: Write four lines: one about a country, one about a street, one about a plant, one about your hands.
+S: Spring View, Chinese text | https://zh.wikisource.org/wiki/%E6%98%A5%E6%9C%9B
+C: tang-poems
+
+## li-qingzhao | Look again at the garden | philosophical
+G: Learn accuracy of feeling from a thirty-three character poem.
+I: Li Qingzhao, in the 12th century, is among the greatest poets in Chinese. In a tiny song she wakes after wind and rain with the wine still in her. She asks the maid, who is raising the blind, about the garden. The maid says that the crabapple is the same as ever. "Do you know? Do you know? **It must be that the green is fat and the red is thin.**"
+I: One person looks and sees "the same". The other has not even looked, and knows that something is over. "Fat green, thin red" is not a description of sadness. It is an exact observation, leaves swollen with rain and blossoms fallen, and it is unbearable because it is exact.
+E: "How was she?" "Fine." "Did she finish her tea?" "No, actually." "Then she was not fine."
+O: The maid may be right in her own way. She has blinds to raise, and an employer with a hangover asking about flowers. Refined attention has often rested on somebody else's work.
+Q: What is the difference between the two people in the poem?
++ One reports that nothing changed, and the other insists on the change
+- One loves the garden, and the other thinks it is a waste of time
+- One has been outside, and the other blames her for the damage
+Y: The poem is a lesson in the word "same".
+Q: Why is "the green is fat and the red is thin" better than "I felt sad"?
++ It gives the reader the thing that caused the feeling
+- It gives the reader a more difficult puzzle to work out
+- It gives the reader information about Chinese gardens
+Y: Precision in the object produces the feeling in us. Naming the feeling only tells us about hers.
+K: What has changed around you that everyone calls the same?
+M: A strong answer gives two exact details, a before and an after, and stops.
+T: Ask one person today a second question after they say "fine".
+S: Li Qingzhao, an overview | https://en.wikipedia.org/wiki/Li_Qingzhao
+
+## haiku | This world of dew, and yet | philosophical
+G: Hear what three short lines leave out.
+I: Kobayashi Issa lost several children. After the death of his small daughter he wrote, in Japanese: tsuyu no yo wa tsuyu no yo nagara sari nagara. **"This world of dew is a world of dew, and yet, and yet."** Buddhism had told him that life is dew, gone by noon. He agrees. And then two words that the doctrine cannot absorb.
+I: A haiku usually places two things next to each other and leaves a gap, marked in Japanese by a cutting word. Basho's frog jumps into an old pond, and there is the sound of water. No comparison is made. The mind of the reader goes back and forth across the gap, and that movement is the poem.
+E: You can explain to yourself completely why something had to end. The explanation is correct. And yet.
+O: In English, haiku have become a syllable game for schools, with wise frogs. The Japanese form grew from comic linked verse written in company, had rules about seasons, and could be rude.
+Q: What does "and yet" do to the first part of Issa's poem?
++ It leaves the teaching true and shows that it is not enough
+- It proves that the teaching about impermanence was mistaken
+- It explains why the teaching will comfort him in the future
+Y: He does not deny that the world is dew. The grief does not deny it either. It stays.
+Q: What is the reader's part in a haiku?
++ To cross the gap between two things that nobody has explained
+- To work out which abstract idea each object is standing for
+- To check that each line has the correct number of syllables
+Y: If the link were stated, there would be nothing left to do.
+K: What do you fully understand and still not accept?
+M: A strong answer states the understanding fairly and does not argue with it. Then it lets the "and yet" stand.
+T: Put two things you saw today side by side in three lines. Do not explain.
+S: Kobayashi Issa, an overview | https://en.wikipedia.org/wiki/Kobayashi_Issa
+S: Japanese Aesthetics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/japanese-aesthetics/
+C: zentime
+
+## two-poets | One land, two poets | philosophical
+G: Hold two griefs without making them cancel out.
+I: Yehuda Amichai came to Palestine from Germany as a boy, fought in wars, and wrote Hebrew poems in the language of buses and laundry. Mahmoud Darwish was seven when his family fled their village in Galilee in 1948; it was destroyed, and he became the poet of Palestinian exile. Each is loved by his people. Each wrote about **love in a place where history keeps interrupting**.
+I: One of Amichai's best-known poems says that from the place where we are right, flowers will never grow in spring. Darwish wrote of an enemy soldier with whom he had been friends, and of a woman, Rita, between whom and his eyes there was a rifle. Neither was neutral. Both refused to let the other side be only an outline.
+E: You can read Amichai's hard, trampled ground of being right beside Darwish's list of what an exile carries, and notice your own wish to choose the one that asks less of you.
+O: Placing two poets side by side can suggest that the two situations are equal in power, and many readers on each side reject that. A poem is not a verdict, and reading both is not a substitute for knowing the history.
+Q: What is the purpose of reading the two together?
++ To see each grief fully, without using one to dismiss the other
+- To prove that both sides have behaved in the same way as each other
+- To find out which of the two was the better poet in his language
+Y: Comparison here is an exercise in attention. The political judgment still has to be made, and with other evidence.
+Q: What does Amichai's image of the hard ground suggest?
++ Certainty of being right can make a place where nothing grows
+- Certainty is needed, since nothing can be built on soft ground
+- Certainty belongs to farmers, and poets should leave it alone
+Y: In the poem it is doubts and loves that dig up the world like a mole or a plough.
+K: Where are you right, in a way that lets nothing grow?
+M: A strong answer keeps the rightness: you may well be right. It says what has stopped growing.
+T: Read one poem by each. Write one line that you would want to send to the other's reader.
+S: Yehuda Amichai, Poetry Foundation | https://www.poetryfoundation.org/poets/yehuda-amichai
+S: Mahmoud Darwish, Poetry Foundation | https://www.poetryfoundation.org/poets/mahmoud-darwish

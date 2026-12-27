@@ -1,6 +1,6 @@
 # Self-mastery
 
-A daily self-study course: nine paths, hard problems, a library, a Mirror page and a logbook. Private.
+A daily self-study course: fourteen paths, hard problems, a library, a Mirror page and a logbook. Private.
 
 - **App:** plain HTML, CSS and JavaScript. It is published as a private Claude artifact, where it saves progress per person. Opened anywhere else, it saves on that device only.
 - **Connector:** `mcp/`, a read-only MCP server with the course content.
@@ -30,3 +30,6 @@ The site is public, so it leaves out the personal part of the Mirror page. It sa
 
 ## Credits
 Images: The Metropolitan Museum of Art (Open Access, CC0) and the Art Institute of Chicago (CC0). Texts: public domain, mostly Project Gutenberg. Each has its source in the app.
+
+## PDF companions
+`PW=/ node tools/pdf.mjs <output folder> [path numbers or "reader"]` makes one printable PDF for each path, and a reader with the longer texts. Each lesson is one sheet: write on the front, read the back.

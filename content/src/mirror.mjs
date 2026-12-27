@@ -20,6 +20,11 @@ views:[
 ['That "do your duty and let go of the result" can serve the people above you','Ambedkar','gita-ambedkar'],
 ['That you do not know what you do not do','Wang Yangming','knowing-doing'],
 ['That this course describes other traditions from a distance, with borrowed translations','Edward Said','orientalism'],
+['That your freedom may be worth nothing without the freedom of others','Simone de Beauvoir','beauvoir'],
+['That trying to improve yourself may be the thing that divides you','Krishnamurti','krishnamurti'],
+['That a free press can be narrow with nobody giving orders','Herman and Chomsky','chomsky-consent'],
+['That most people may not want to be free','Dostoevsky\'s Inquisitor','inquisitor'],
+['That the Western canon was partly made in Aleppo','Hanna Diyab','nights'],
 ],
-gap:['base-rates','causal-ladder','logic','monty-hall','regression','berkson','queueing','planning-fallacy','calibration','perspective-getting','fiction-tom','perfectionism','spinoza','averroes','ibn-khaldun','nagarjuna','mencius-xunzi','second-arrow','deliberate-practice','ethics-lenses','hayek','nussbaum']
+gap:['base-rates','causal-ladder','logic','monty-hall','regression','berkson','queueing','planning-fallacy','calibration','perspective-getting','fiction-tom','perfectionism','spinoza','averroes','ibn-khaldun','nagarjuna','mencius-xunzi','second-arrow','deliberate-practice','ethics-lenses','hayek','nussbaum','bad-faith','chomsky-language','frontier-horse','elephant','khayyam-who','hevel','shakespeare-words','language-thought','goya-lesson','screen']
 };
