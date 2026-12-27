@@ -123,7 +123,7 @@ input[type=range]{padding:0;accent-color:var(--act)}
 .seg button[aria-pressed=true]{background:var(--wall);border-color:var(--wall);color:#fff}
 
 /* Library */
-.tabs{display:flex;gap:.4rem;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -1.1rem;padding:.2rem 1.1rem}
+.tabs{display:flex;gap:.4rem;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:1.1rem;scrollbar-width:none;margin:0 -1.1rem;padding:.2rem 1.1rem}
 .tabs button{flex:none;scroll-snap-align:start}
 .tabs button[aria-pressed=true]{background:var(--wall);border-color:var(--wall);color:#fff}
 .gallery{columns:2 9.5rem;column-gap:1rem}
@@ -149,8 +149,8 @@ details[open]{padding-bottom:1.2rem}
 /* Widgets */
 .widget{background:var(--lav);border-radius:12px;padding:1.25rem;display:grid;gap:1rem}
 .widget>*{min-width:0}
-.cards{display:flex;flex-wrap:wrap;gap:.7rem}
-.cards button{width:4.4rem;height:5.6rem;font:500 1.7rem/1 var(--serif);padding:0}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,4.4rem));gap:.6rem}
+.cards button{width:100%;min-width:0;height:5.6rem;font:500 1.7rem/1 var(--serif);padding:0}
 .cards button[aria-pressed=true]{background:var(--wall);border-color:var(--wall);color:#fff}
 .big{font:500 2.2rem/1.15 var(--serif);font-variant-numeric:tabular-nums}
 .people{display:grid;grid-template-columns:repeat(50,1fr);gap:2px}
