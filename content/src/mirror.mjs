@@ -1,5 +1,6 @@
 // Personal page. Never copied into the connector.
 export default {
+lede:'You asked what the biggest defects in your thinking are, where your knowledge has gaps, and what perspectives you may not know exist. Here is a first answer, for you to test.',
 basis:'I have never met you, and I have not read your other conversations. These hypotheses come from three things: the examples that the earlier chat built into your curriculum document, the way you asked for this course, and what you said while it was being made. The earlier chat may have known you better than I do. Your answers will outrank all of it.',
 habits:[
 {id:'scope',title:'You make things bigger to make them safe',seen:'The document\'s examples are a 43-page paper that needed 15 pages and a script that must "include every relevant point". You asked me to spend the maximum possible on this course, every day.',other:'Some of your work may really be graded on thoroughness, and asking for a lot from a machine costs you nothing.',test:'In your next two assignments, write the stopping rule first. If you stop at it without distress, this one is wrong.',go:['marginal-returns','satisficing','golden-mean']},

@@ -20,13 +20,13 @@ Edit `content/src/`, then run `node tools/build.mjs`. It checks every lesson and
 - `node tools/build.mjs && node mcp/test.mjs`
 - `CHROME=/path/to/chrome node test/app.test.mjs [screenshot folder]` (needs `playwright`)
 
-## Put the connector online
-1. At vercel.com choose Add New, Project, and import this repository.
-2. Set **Root Directory** to `mcp` and the framework to **Other**. Deploy.
-3. In Claude: Settings, Connectors, Add custom connector. Paste `https://<your-project>.vercel.app/mcp`.
+## GitHub Pages
+Every push to `main` builds `site/` with `tools/pages.mjs` and deploys it to https://devja0717.github.io/self-mastery/.
+The site is public, so it leaves out the personal part of the Mirror page. It saves progress on one device only. The private app keeps one record across devices.
 
-The address is public to anyone who has it. It serves course content only.
-Vercel redeploys whenever `main` changes.
+**Use it with Claude on any device:** say "Teach me today's session from https://devja0717.github.io/self-mastery/llms.txt". That page lists every lesson, problem and text as plain text, with teaching instructions.
+
+`mcp/` holds the same content as a full MCP connector. It is not deployed, because GitHub Pages cannot run a server. If it is ever wanted, import the repository at Vercel with Root Directory `mcp`.
 
 ## Credits
 Images: The Metropolitan Museum of Art (Open Access, CC0) and the Art Institute of Chicago (CC0). Texts: public domain, mostly Project Gutenberg. Each has its source in the app.

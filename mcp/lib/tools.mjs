@@ -21,7 +21,7 @@ function libraryText(x) {
 const problemText = (c, answer) => [`# ${c.title}`, `${c.area}. Difficulty ${c.level} of 3.`, c.ask, `Hint, only if the learner asks: ${c.hint}`,
   answer ? (c.solution ? `## For the tutor: solution\n${c.solution}` : `## For the tutor: judge against\n${c.criteria.map((x) => `- ${x}`).join("\n")}`) : ""].filter(Boolean).join("\n\n");
 
-const DOCS = [
+export const DOCS = [
   ...D.lessons.map((l) => ({ id: `lesson/${l.id}`, kind: "lesson", title: l.title, sub: l.goal, text: () => lessonText(l) })),
   ...D.library.map((x) => ({ id: `library/${x.id}`, kind: "library", title: x.title, sub: `${x.by}. ${x.about}`, text: () => libraryText(x) })),
   ...D.challenges.map((c) => ({ id: `problem/${c.id}`, kind: "problem", title: c.title, sub: c.area, text: () => problemText(c, true) })),
