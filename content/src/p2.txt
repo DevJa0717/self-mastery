@@ -1,0 +1,202 @@
+# 2 | Time and load | Why "after this" never comes, and what to do instead | wave
+## planning-fallacy | The planning fallacy | well
+G: Stop asking how long it should take. Ask how long it took.
+I: People underestimate how long their own projects will take, even when they know that similar projects ran late. Kahneman and Tversky called this the planning fallacy. We forecast from the **inside**, imagining the steps, and leave out the interruptions we cannot picture.
+I: In 1994, 37 honors students predicted finishing their theses in 33.9 days on average. They took **55.5**. Even their "if everything went as poorly as it possibly could" estimate, 48.6 days, was too short. About 30 percent finished by the date they predicted.
+E: "After this deadline I will have time to catch up." Look at the last five times you said that. How many of those windows produced any catching up? That fraction is your forecast for the sixth.
+O: Very short tasks are often overestimated. And one rival account says the problem is memory: we misremember how long past tasks took, so the next forecast begins with bad data. Both accounts recommend the same cure, a written log.
+L: Well replicated for multi-step personal projects.
+Q: Why does asking for a worst case not fix the bias?
++ The worst case is still imagined from the inside, so it misses the same unknowns
+- People refuse to imagine bad outcomes
+- Worst cases never happen
+Y: The students' worst case was 48.6 days. The average reality was 55.5.
+Q: What is the best single input for a new time estimate?
++ How long your last few similar tasks actually took
+- A careful list of the steps
+- How motivated you feel
+Y: A step list feels rigorous but can contain only the delays you can already imagine.
+N: Students predicted 33.9 days and took 55.5. What was the overrun ratio (actual divided by predicted)? | 1.64 | 0.05 | times
+Y: 55.5 / 33.9 is about 1.64. A two-week plan at that ratio takes just over three weeks.
+K: What happened in your last five "after this, I'll catch up" windows?
+M: A count out of five, with what filled each window. If you cannot remember, that is the finding, and the log starts today.
+T: In today's log, write a planned time for one task before you start it. Tomorrow, add what it really took.
+S: Buehler, Griffin & Ross (1994), Exploring the planning fallacy. JPSP, 67(3), 366-381
+S: Roy, Christenfeld & McKenzie (2005), the memory account. Psychological Bulletin, 131(5), 738-756
+
+## reference-class | Reference class forecasting | well
+G: Build a forecast from your own record in five minutes.
+I: Take the **outside view**. Find a group of past projects like this one, look at how they turned out, and start from there. Only then adjust for what is special about this case, and adjust less than you want to.
+I: A personal version: log planned and actual hours by type of task. For a new task, take your last 5 to 10 of the same kind. Multiply your gut estimate by your **median overrun ratio**. That is your forecast. For a promise to someone else, use the ratio you beat 80 percent of the time.
+E: Your last five seminar papers ran 1.3, 1.5, 1.6, 1.9 and 2.4 times over plan. The median is 1.6. A 10-hour gut estimate becomes a 16-hour forecast, and about 19 hours or a little more if you are promising a date.
+O: Which class? Every task belongs to many. Truly new tasks have no class at all. Choosing the class that gives the answer you like is the inside view in disguise.
+L: Well supported for large projects. The evidence for individuals is thinner, but the method is cheap and corrects itself.
+Q: Why use a higher ratio for promises than for private plans?
++ Missing a promise costs more than finishing early
+- Other people work more slowly
+- It makes you look busy
+Y: The median means late about half the time. That is acceptable in a private plan and expensive in a promise.
+Q: "This one is different because I am more organized now" is:
++ An inside-view adjustment that needs evidence before it changes the number
+- A good reason to ignore the ratio
+- Always false
+Y: It may be true. If so, the next few entries in your log will show it, and the ratio will fall by itself.
+N: Your overrun ratios are 1.3, 1.5, 1.6, 1.9 and 2.4. Your gut says 8 hours. What is the median-based forecast? | 12.8 | 0.3 | hours
+Y: The median ratio is 1.6, and 8 times 1.6 is 12.8.
+K: What is your overrun ratio for the kind of task you do most?
+M: A number with at least three past cases behind it. "About double, I think" is a hypothesis to test in the logbook.
+T: Reconstruct planned and actual hours for your last three similar assignments. Enter them in the logbook, and let the app do the ratio.
+S: Flyvbjerg (2013), Quality control and due diligence in project management | https://arxiv.org/abs/1302.2544
+S: Flyvbjerg & Gardner (2023), How Big Things Get Done. Currency
+
+## hofstadter | Hofstadter's law | philosophical
+G: Know when to stop correcting your estimate and go get data.
+I: "It always takes longer than you expect, even when you take into account Hofstadter's Law." The joke has a point. If you correct an inside-view guess by thinking harder, you have made another inside-view guess.
+I: The way out of the loop is not a third correction. It is a number from **outside** your head: a log, a colleague's record, a published base rate.
+E: You guess 4 hours, remember you are optimistic and say 6. It takes 9. Next time you say 9 and it takes 12, because knowing you had longer let the work grow. Only a log separates "the task is big" from "the task grows to fill the room".
+O: It is an aphorism, not a finding. Taken literally it licenses endless padding, and padding invites the work to expand.
+Q: What breaks the recursion?
++ Data from outside your own estimate
+- Doubling every estimate
+- Being more pessimistic
+Y: Pessimism is still a guess. A record is not.
+Q: What is the risk of padding every estimate?
++ The work can grow to fill the padding
+- Projects always finish early
+- Nobody will believe you
+Y: That is Parkinson's law. Pair a longer forecast with a fixed stopping rule.
+K: When did you last correct for optimism and still run over? What was missing from the correction?
+M: Usually it is something from outside the task itself: another person's delay, an illness, a second obligation. It is worth naming, because the same kind will come back.
+T: For one estimate today, write your gut number, your corrected number and later the actual. Keep all three.
+S: Hofstadter (1979), Gödel, Escher, Bach. Basic Books
+
+## discounting | Present bias | well
+G: See why next week's version of you keeps getting the bill.
+I: We overweight what is near. A cost today looms larger than the same cost next week, so we defer, and when next week comes it is today again. George Ainslie showed that preferences can **reverse** as a choice gets close.
+I: David Laibson's simple model multiplies everything in the future by an extra factor, beta, below 1. With beta at 0.7, a task costing 10 now against 12 next week looks like 10 against 8.4. Waiting seems cheaper, though it costs more. Next week, the same arithmetic repeats.
+E: "I will steamroll it later" is not a character flaw. It is this sum, performed honestly by someone who does not know about beta. The fix is to change the prices, by making starting cheaper or delay visible, not to demand more virtue.
+O: Present bias looks weaker and less stable for money than for effort. And not every delay is a mistake: sometimes waiting really is cheaper.
+L: Preference reversals are well replicated. The size of beta varies widely between studies.
+Q: Why can steady (exponential) discounting not produce reversals?
++ It shrinks both options by the same proportion as time passes, so their order never flips
+- It ignores the future
+- It applies only to money
+Y: If a week always costs the same percentage, whatever you preferred from far away you still prefer up close.
+N: With beta at 0.7, how heavy does a task costing 15 next week feel today? | 10.5 | 0.1 |
+Y: 15 times 0.7 is 10.5. It costs 15 and feels like 10.5, so putting it off looks like a bargain.
+Q: Which response fits the model best?
++ Set up a small first step that is easy to do now
+- Tell yourself to care more
+- Wait until the deadline makes it urgent
+Y: Lower the cost of starting today, since today's cost is the one that is magnified.
+K: Which of your tasks has been "next week" for more than a month? What would the first ten minutes of it look like?
+M: The first ten minutes should be physical and specific: open the file, write the heading, send the one-line email.
+T: Do those ten minutes now, then stop. Stopping is part of the exercise.
+S: Ainslie (1975), Specious reward. Psychological Bulletin, 82(4), 463-496
+S: Laibson (1997), Golden eggs and hyperbolic discounting. QJE, 112(2), 443-477
+
+## queueing | Why a full schedule is a slow one | philosophical
+W: queue
+G: See what 95 percent busy does to everything you are waiting to finish.
+I: Think of yourself as a server with a line. Utilization is work arriving divided by the work you can do. As it nears 100 percent, waiting does not rise steadily. It **explodes**. In the simplest model, waiting is utilization divided by what is left over, times the length of a typical job.
+I: At 50 percent busy, a new task waits about 1 job-length. At 80 percent it waits 4, at 90 percent 9, at 95 percent 19. Variety makes it worse: the more irregular your arrivals and tasks, the bigger the multiplier.
+E: Going from 85 to 95 percent committed looks like "one more small thing". In the model, the wait for everything goes from about 5.7 job-lengths to 19. Nothing went wrong and you did not get slower. The slack that absorbed surprises is gone.
+O: You are not a machine. You can work late, batch, or drop things. But overtime is borrowed capacity, and it comes back as slower work later.
+L: The mathematics is exact for the model. A person is only roughly like the model, but the shape of the curve is the lesson.
+Q: Why does the last 10 percent of your schedule matter more than the first 10?
++ Waiting grows without limit as spare capacity goes to zero
+- People are more tired at the end
+- The last tasks are harder
+Y: The formula divides by leftover capacity. Halve what is left and waiting roughly doubles.
+N: At 85 percent utilization, with ordinary randomness, how many job-lengths does a new task wait? (utilization / (1 - utilization)) | 5.67 | 0.1 | job-lengths
+Y: 0.85 / 0.15 is about 5.7.
+Q: You are at 95 percent and everything is late. What helps most?
++ Remove one commitment
+- Prioritize more carefully
+- Take on one more thing to feel momentum
+Y: Reordering a line changes who waits. Only less arriving, or more capacity, makes the line shorter.
+K: Estimate your weekly committed hours and your realistic available hours. What is your utilization, and what does the formula say?
+M: Count sleep, meals, commuting and recovery as unavailable. If the result is over 0.9, the honest next question is what leaves, not how to optimize.
+T: Before you add anything to your week, including this course, remove something of the same size. Write down what it was.
+S: Kingman (1961), The single server queue in heavy traffic. Math. Proc. Cambridge Phil. Soc., 57(4), 902-904
+S: Little (1961), A proof for the queuing formula L = λW. Operations Research, 9(3), 383-387
+
+## scarcity | Scarcity: what held up and what did not | failed
+G: Practice revising a belief about a finding you may like.
+I: Mullainathan and Shafir proposed that scarcity makes us **tunnel**: we focus hard on what is short and neglect the rest. A stronger claim followed, that worrying about money lowers cognitive performance itself. A well-known 2013 paper in Science reported exactly that.
+I: Then came the checks. O'Donnell and colleagues (2021) reran 20 scarcity studies. **Four of the 20** came out significant again, and the authors concluded that scarcity primes have "a minimal influence on cognitive ability, product attitudes, or well being". Other researchers dispute how the audit was done.
+E: You may find "scarcity taxes the mind" compelling because it is kind to people under pressure, perhaps including you. That is a reason to check it harder. Poverty is hard on people whether or not this particular mechanism is real.
+O: Reminding people of scarcity for a few minutes is not the same as living in it. A failed priming study does not show that real poverty has no mental cost.
+L: Failed to replicate for lowered cognitive function. Mixed for attention and tunneling.
+Q: Which claim is in worse shape?
++ That scarcity primes lower cognitive ability
+- That people under scarcity focus on what is scarce
+- That poverty is stressful
+Y: The attention findings have mixed support. The loss-of-capacity claim did not hold up in the audit.
+Q: What does a failed priming replication not show?
++ That living in poverty has no mental cost
+- That the priming effect is weaker than claimed
+- That the original result needs caution
+Y: A brief reminder in a lab and years of hardship are different causes.
+Q: Finding a theory humane is:
++ A reason to check it more carefully
+- Evidence that it is true
+- Evidence that it is false
+Y: A welcome conclusion tends to get an easier exam. Path 3 is about this.
+K: Name a finding you have repeated because it felt right. When did you last check it?
+M: Any honest example will do. The habit is to look for the replication, not only the original paper.
+T: Look up one claim you often cite. Search its title with the word "replication".
+S: Mani et al. (2013), Poverty impedes cognitive function. Science, 341(6149), 976-980
+S: O'Donnell et al. (2021), Empirical audit and review of scarcity. PNAS, 118(44) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8612349
+S: de Bruijn & Antonides (2022), review of scarcity theory | https://link.springer.com/article/10.1007/s11238-021-09802-7
+
+## if-then | If-then plans | well
+G: Give a good intention a time, a place and a trigger.
+I: "I will exercise more" leaves the hard part for later: noticing the moment. An implementation intention hands that job to a cue. **If** it is 7 and I have closed my laptop, **then** I put on my shoes. Peter Gollwitzer and colleagues have studied this for about thirty years.
+I: How big is the effect? A 2006 review of 94 tests found d = 0.65, medium to large. A much larger review in 2024 reported d = 0.36 on average and about 0.15 after correcting for publication bias. The direction held up. The size shrank.
+E: Weak: "I will stop overcommitting." Strong: "If someone asks me to take something on, then I say 'Let me check and tell you tomorrow.'" The second can be done while tired.
+O: Plans do not create motivation. They only help with goals you already hold. And a rigid plan can fire when circumstances have changed.
+L: Direction well replicated. Size uncertain. The 2024 figures come from a secondary summary; we could not open the publisher's page to confirm them.
+Q: Why can d = 0.65 and d = 0.15 both be "true"?
++ They summarize different sets of studies and correct differently for unpublished ones
+- One team made an arithmetic error
+- The effect faded because people got worse at planning
+Y: Early published studies tend to show larger effects. Bigger samples and bias correction pull the estimate down.
+Q: Which is a real if-then plan?
++ If I think "I will catch up after this", then I open the log and check the last five times
+- If possible, I will be more careful
+- I will try to start early
+Y: It has a cue you will actually notice and one specific action.
+Q: Self-imposed deadlines, compared with evenly spaced external ones, tend to help:
++ Somewhat, but less
+- More
+- Not at all
+Y: In Ariely and Wertenbroch's study (2002), people's own deadlines helped, but were not placed as well.
+K: Write one if-then plan for the habit you most want to change. Is the "if" something you will notice?
+M: Good cues are events: a time, a place, a sentence you say, a feeling in your body. "If I am overwhelmed" is hard to notice until it is too late.
+T: Put the plan where the cue happens: on the laptop lid, in the calendar entry, beside the door.
+S: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology, 38, 69-119
+S: Sheeran, Listrom & Gollwitzer (2024), The when and how of planning. European Review of Social Psychology, 36(1), 162-194 | https://doi.org/10.1080/10463283.2024.2334563
+S: Ariely & Wertenbroch (2002), Procrastination, deadlines, and performance. Psychological Science, 13(3), 219-224
+
+## seneca | Seneca on the shortness of life | philosophical
+G: Ask who is spending your time.
+I: "Life is long enough", Seneca argues, if you do not give it away. We guard money and hand out hours to anyone who asks. His sharpest target is **postponement**: people who plan to begin living at fifty or sixty, as though those years were promised.
+I: He is not praising productivity. The busy man is his main example of wasted life. What he recommends is owning your time: having some of it that answers to nobody.
+E: Look at last week and mark each block "chosen", "owed" or "leaked". Seneca's question is not how to fit more into the leaks. It is why the chosen column is so short.
+O: Seneca was one of the richest men in Rome and controlled his own calendar. Advice to own your time sounds different to someone working two jobs or caring for a parent.
+Q: Whom does Seneca hold up as the main example of wasted life?
++ The perpetually busy
+- The lazy
+- The young
+Y: The preoccupied person has the least life, because none of it is their own.
+Q: What is the fairest criticism?
++ He had power over his time that most people lack
+- He did not follow Stoicism closely enough to be quoted
+- Life is in fact too short
+Y: The advice may still be right, but the obstacles are not only personal.
+K: What are you postponing until after the next obligation? What makes you believe the one after that will be different?
+M: Compare the answer with the first lesson of this path. If past "afters" were empty, this is a forecast, and you have the base rate.
+T: Block 30 minutes this week that answers to nobody. Do not put self-improvement in it.
+S: Seneca, Of the Shortness of Life, trans. Stewart (free text) | https://www.gutenberg.org/ebooks/64576
+C: seneca-shortness

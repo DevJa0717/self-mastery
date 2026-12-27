@@ -1,0 +1,295 @@
+# 3 | Evidence when the conclusion is welcome | How do you check a claim you already like? | socrates
+## motivated-reasoning | Motivated reasoning | well
+G: Notice which claims you wave through and which you cross-examine.
+I: Ziva Kunda showed that wanting a conclusion does not let us believe just anything. We still need a plausible case. What changes is the **search**: which memories come up, which rules seem relevant and when we stop looking. A welcome claim is asked "can I believe this?" An unwelcome one is asked "must I believe this?"
+E: You find a study that supports your paper's argument and read the abstract. You find one against it and read the methods section, looking for flaws. Each reading was reasonable. The difference between them is the bias.
+O: Some of what looks like bias is only a different starting point. If you already have good reason to doubt a claim, asking more of it is rational. Telling the two apart is hard, even in a laboratory.
+L: Uneven scrutiny is well replicated. A 2019 meta-analysis by Ditto and colleagues found partisan bias of similar size on the left and the right.
+Q: How does motivation usually bias reasoning?
++ It changes which evidence we look for and when we stop
+- It lets us believe anything we want
+- It switches reasoning off
+Y: We build a case we could defend. The bias is in how the case was assembled.
+Q: Which is the best check on yourself?
++ Would I accept this method if the result had gone the other way?
+- Do I feel biased?
+- Is the author on my side?
+Y: Bias is not something you can feel. Flipping the result tests the standard, not your sincerity.
+K: Take the last source you cited with pleasure. What is its weakest point? Did you know that when you cited it?
+M: A real answer names something specific: sample, comparison group, measure, date or who paid. If you have to go and look, that is the lesson.
+T: For one welcome source today, read the limitations section before the conclusion.
+S: Kunda (1990), The case for motivated reasoning. Psychological Bulletin, 108(3), 480-498
+S: Ditto et al. (2019), At least bias is bipartisan. Perspectives on Psychological Science, 14(2), 273-291
+
+## numeracy | Does being good with numbers protect you? | failed
+G: Learn from a famous finding about bias that did not hold up.
+I: In a 2017 paper, Dan Kahan and colleagues reported something striking: people who were better with numbers were **more** polarized when reading a table about gun control. Skill seemed to serve the tribe.
+I: A large preregistered replication by Persson and colleagues (2021) "did not find good evidence for motivated numeracy". Other attempts also failed. The safest lesson left is modest: skill neither reliably protects you nor reliably makes you worse. It has to be **aimed** at the claims you like.
+E: The irony is useful. "Smart people are just better at fooling themselves" is a satisfying line. If you have repeated it, you accepted a claim about motivated reasoning because it was welcome.
+O: One failed replication is not the last word either. The original task was unusual, and results at the very top of the numeracy range remain debated.
+Q: What does the evidence support now?
++ Numerical skill helps only if you deliberately apply it to claims you like
+- Numerical skill makes people more biased
+- Numerical skill prevents bias
+Y: Neither strong claim survived. The habit matters more than the ability.
+Q: A treatment helped 223 of 298 people. Without it, 107 of 128 got better. Which did better?
++ No treatment (84 percent against 75 percent)
+- Treatment (223 is far more than 107)
+- They were equal
+Y: Compare rates, not counts. This is the classic form of the task, and most people miss it, whatever their politics.
+K: Which finding about bias do you most enjoy quoting about other people?
+M: Name it, then say whether you have seen a replication. Enjoyment is the warning light.
+T: Find one statistic in your current work that you like. Recalculate it from the raw numbers.
+S: Kahan et al. (2017), Motivated numeracy and enlightened self-government. Behavioural Public Policy, 1(1), 54-86
+S: Persson et al. (2021), a preregistered replication. Cognition, 214, 104768 | https://doi.org/10.1016/j.cognition.2021.104768
+
+## wason | The four-card problem | well
+W: wason
+G: Feel the pull toward confirming a rule when you should be testing it.
+I: Four cards show A, K, 4 and 7. Each has a letter on one side and a number on the other. The rule: **if a card has a vowel on one side, it has an even number on the other.** Which cards must you turn over to find out whether the rule is false?
+I: Most people pick A and 4. The answer is **A and 7**. Turning 4 cannot break the rule, since nothing says that consonants cannot have even numbers. Only a vowel behind the 7 would break it.
+E: The same trap in life: "If my plan works, students will be engaged." You look at the engaged students (the 4). You should also look at the disengaged ones (the 7) and check whether they got the plan.
+O: Give people a social rule, "if you are drinking beer, you must be over 18", and most get it right. So the puzzle may show unfamiliarity with abstract rules more than a broken mind.
+Q: Why is turning over the 4 useless?
++ Whatever is on the back, the rule survives
+- The 4 is probably a trick
+- Even numbers are not in the rule
+Y: A vowel fits the rule and a consonant is allowed. Neither result can falsify it.
+Q: Rule: "If a program is effective, incidents go down." Which case tests it hardest?
++ An effective program where incidents did not go down
+- A place where incidents went down
+- A place with no program
+Y: Look for "P and not Q". Places where incidents fell cannot refute the rule.
+K: State a rule you live by as "if P then Q". What would the 7 card be?
+M: The 7 card is a case where Q failed. Then ask whether P was present. "If I work hard enough, it will be recognized" has a 7 card worth turning.
+T: For one belief about how your work succeeds, find a case where the result did not happen. Check whether the cause was there.
+S: Wason (1968), Reasoning about a rule. Quarterly Journal of Experimental Psychology, 20(3), 273-281
+
+## base-rates | Base rates | well
+W: baserate
+G: Turn a scary percentage into people you can count.
+I: A test catches 80 percent of cases and wrongly flags about 10 percent of healthy people. Yours is positive. How worried should you be? It depends on something the test does not tell you: how common the condition is.
+I: Count people. Of 1,000, **10** have the condition and the test catches 8. Of the 990 who do not, about 95 are flagged anyway. So 103 positives, of which 8 are real: about **8 percent**. Written in counts, most people get this right. Written in percentages, most, including many doctors, do not.
+E: The same arithmetic governs any screening for something rare: fraud flags, threat assessments, plagiarism detectors. When the thing is rare, most alarms are false, even when the test is good.
+O: The base rate describes the group, and you may not be typical of it. Symptoms, history and why you were tested all move the starting number.
+Q: Why are most alarms false when a condition is rare?
++ The healthy group is so large that even a small error rate produces many alarms
+- The tests are badly made
+- People panic
+Y: Ten percent of a very large group outnumbers eighty percent of a tiny one.
+N: In 1,000 people, 10 have the condition and 8 of them test positive. 95 healthy people also test positive. What percent of positives are real? | 7.8 | 0.3 | percent
+Y: 8 / (8 + 95) is about 7.8 percent.
+Q: What is the first thing to ask about any alarm?
++ How common is the thing it detects?
+- How confident is the person who raised it?
+- How modern is the system?
+Y: Without the base rate, accuracy figures cannot be interpreted.
+K: Name one judgment you make about people in which you act on a signal. What is the base rate?
+M: Examples: a missed reply means anger, a short email means disapproval. How often is it actually true, out of the last twenty?
+T: Take one alarm at work or in your own head. Write out the 1,000-person version.
+S: Gigerenzer & Hoffrage (1995), How to improve Bayesian reasoning without instruction. Psychological Review, 102(4), 684-704
+
+## causal-ladder | Coincided, correlated, caused | philosophical
+G: Choose the verb your evidence can afford.
+I: Three verbs, three prices. **Coincided**: they happened together. **Correlated**: they vary together across many cases. **Caused**: if you changed one, the other would change. Each step up needs a different kind of evidence, not merely more of the same.
+I: Two traps on the way up. A **confounder** causes both things, so you should adjust for it. A **collider** is caused by both, so adjusting for it, or selecting on it, creates a link that is not there.
+E: Studying only conflicts that ended in peace agreements selects on a collider. Judging a program only in the counties that chose it mixes up the program with the capacity to choose it. In both cases the sample was biased before the analysis began.
+O: Drawing the causal diagram is often the very thing in dispute. The method makes assumptions visible. It does not make them true.
+Q: "After the policy passed, incidents fell 12 percent." What has been shown?
++ The two coincided
+- The policy reduced incidents
+- The policy and incidents are correlated
+Y: One before-and-after pair is a coincidence in time. A correlation needs many cases, and causation needs a comparison.
+Q: When does adjusting for a variable create bias?
++ When both things you are studying affect it
+- When it affects both things you are studying
+- Never: more controls are safer
+Y: That is a collider. "Controlling for everything" is not a safe default.
+Q: Which verb fits "best placed to reach this group"?
++ It claims suitability, not demonstrated effect
+- It means the same as "most effective"
+- It claims causation
+Y: "Most effective" needs outcomes compared with alternatives. "Best placed" needs an argument about access and fit.
+K: Pull three sentences from a recent draft. Which rung is each on? Which rung does the evidence support?
+M: Look for quiet causal verbs: led to, drove, improved, reduced, shaped, resulted in. Downgrade any that rest on a single before-and-after.
+T: Change one verb in something you are writing now. Log the old one and the new one.
+S: Hernán & Robins, Causal Inference: What If (free book) | https://miguelhernan.org/whatifbook
+S: Pearl & Mackenzie (2018), The Book of Why. Basic Books
+S: Hill (1965), The environment and disease: association or causation? Proc. Royal Society of Medicine, 58(5), 295-300
+S: Elwert & Winship (2014), Endogenous selection bias. Annual Review of Sociology, 40, 31-53
+
+## calibration | Calibration and the Brier score | well
+G: Find out whether your 80 percent means 80 percent.
+I: To be calibrated is for things you call 70 percent likely to happen about 70 percent of the time. The **Brier score** grades it: take the gap between your forecast and what happened (1 or 0), square it, and average. Zero is perfect. Always saying 50 percent scores 0.25.
+I: In Philip Tetlock's forecasting tournaments, short training improved accuracy, and the best forecasters stayed good year after year. This is a skill, and it responds to feedback.
+E: You forecast 0.9, 0.6 and 0.2. The first happens, the others do not. The squared gaps are 0.01, 0.36 and 0.04, with an average of 0.137. Almost all the damage came from the 0.6.
+O: Tournaments use short, clearly settled questions. Many of the things that matter most in life never resolve so neatly.
+N: You said 0.8 and it did not happen. What does this one forecast add, before averaging? | 0.64 | 0.005 |
+Y: (0.8 - 0) squared is 0.64. Confident misses are expensive by design.
+Q: Of ten things you called 90 percent sure, seven happened. You are:
++ Overconfident
+- Underconfident
+- Well calibrated
+Y: Seven in ten earned a 70, not a 90. With only ten cases, though, treat it as a hint.
+Q: What makes a good practice forecast?
++ It will clearly be true or false by a set date
+- It is about something important
+- It is about something unpredictable
+Y: Without a clear resolution there is no feedback, and without feedback there is no learning.
+K: Make a forecast now about your own week. What exactly would make it false?
+M: "I will finish the draft by Thursday at 6 pm: 65 percent" can be graded. "This week will go better" cannot.
+T: Add one forecast to your logbook that resolves within seven days.
+S: Brier (1950), Monthly Weather Review, 78(1), 1-3
+S: Mellers et al. (2014), Psychological strategies for winning a geopolitical forecasting tournament. Psychological Science, 25(5), 1106-1115
+S: Tetlock & Gardner (2015), Superforecasting. Crown
+
+## steelman | Steelmanning | philosophical
+G: State a view you reject so well that its holders would sign it.
+I: A straw man is the weakest form of a view. A **steel man** is the strongest. Bryan Caplan's version is a test: could you write as a supporter of the other side and pass, in the eyes of people who really hold it?
+I: It is more than manners. If you cannot pass, you do not yet know what you are disagreeing with, and your own view has not been tested against anything solid.
+E: Weak: "People who oppose this just do not care about the vulnerable." Stronger: "They think that a program run from far away cannot see what it breaks, and that the people harmed will have no way to say so." You can disagree with the second. The first only lets you feel good.
+O: It can become a performance, or lend polish to a view that does not deserve it. And people under direct threat do not owe anyone a charitable paraphrase.
+Q: Who gets to judge whether your steel man passed?
++ People who actually hold the view
+- You
+- People who agree with you
+Y: Your own side will accept a weaker version than the holders would.
+Q: What does failing the test show?
++ You do not yet understand the position well enough to reject it
+- The position is incoherent
+- You are a bad person
+Y: You may still be right. You just have not shown it yet.
+K: Write a paragraph for a policy you oppose that its supporters would sign.
+M: Check three things: no scare quotes, no motive attributed that they would deny, and at least one real cost of your own side admitted.
+T: Send a steel man to one person who holds the view and ask, "What did I get wrong?"
+S: Caplan (2011), The ideological Turing test (blog essay, EconLog)
+
+## mill | Mill on silenced opinions | philosophical
+G: Know the three reasons a wrong opinion is still worth hearing.
+I: In On Liberty, John Stuart Mill argues against silencing an opinion, whatever it is. It may be **true**, and we lose the truth. It may be **partly true**, and hold the piece ours lacks. Or it may be **false**, and we still need it, because a belief nobody challenges turns into a "dead dogma" that we repeat without knowing why.
+E: Take something you are certain of and would be embarrassed to defend in public, because you have never had to. That is the third case. You hold it the way you hold a phone number.
+O: Mill assumes good faith and a fair hearing. Where voices are unequal, or lies are cheap to produce, more speech may not sort itself out.
+Q: Why protect an opinion that is entirely false?
++ Without challenge, the true belief loses its meaning and its force
+- Because all opinions are equally valid
+- Because we can never know anything
+Y: Mill is no relativist. He thinks truth exists and that it needs exercise.
+Q: Which is a "dead dogma"?
++ A true belief you cannot give reasons for
+- A false belief held by many people
+- An old religious rule
+Y: It can be entirely true. What has died is your grasp of why.
+K: Which of your firm beliefs could you not defend for five minutes against a smart opponent?
+M: Pick one that matters. Then find the best opponent, not the loudest.
+T: Read the end of Mill's second chapter in the library. It takes about five minutes.
+S: Mill (1859), On Liberty, chapter II (free text) | https://www.gutenberg.org/ebooks/34901
+C: mill-dissent
+
+## popper | Popper and his critics | philosophical
+G: See why one failed prediction does not sink a theory, and what should.
+I: Karl Popper said that a scientific theory sticks its neck out: it **forbids** things. If nothing could count against it, it is not saying anything about the world.
+I: The critics made it harder. Duhem and Quine: a prediction rests on many assumptions, so a failure tells you that something is wrong, not what. Kuhn: scientists work inside paradigms and do not abandon them at the first anomaly. Lakatos: judge a programme over time. Is it predicting new things, or only patching old holes?
+E: When Uranus strayed from its predicted path, astronomers did not throw out Newton. They supposed there was another planet, and found Neptune. When Mercury strayed, they supposed another planet again, and there was none. That time the theory had to change.
+O: Lakatos has a problem too. How long may a programme patch before you should leave? He gave no deadline.
+Q: Why does one failed prediction not refute a theory?
++ The fault may lie in one of the supporting assumptions
+- Theories can never be tested
+- Scientists protect each other
+Y: That is the Duhem-Quine point. The test hits the whole bundle.
+Q: Which sign suggests a degenerating programme?
++ Every failure gets a new excuse and nothing new is predicted
+- It has made one wrong prediction
+- It is unpopular
+Y: Lakatos looks at the direction over time, not at any single result.
+K: What would you accept as evidence against your main idea about yourself?
+M: If nothing would count, it is not a finding about you. It is a position you are defending.
+T: Write one sentence beginning: "I would give up this belief if..."
+S: Thornton, Karl Popper. Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/popper/
+
+## scout | The scout mindset | philosophical
+G: Make being wrong cheap enough that you can notice it.
+I: Julia Galef contrasts two attitudes. A **soldier** defends a position, and evidence is a weapon or a threat. A **scout** draws a map, and a mistake on the map is something you would like to know about.
+I: Her most useful point is about identity. It is hard to see what you would be ashamed to find. So lower the stakes in advance: say "I was wrong" about small things often, and it becomes possible to say about large ones.
+E: "I failed" and "my map was wrong here" can describe the same event. The second comes with an instruction: redraw this part.
+O: This is a well-made synthesis, not a tested program. And there are times to be a soldier. An advocate, a union negotiator or a friend in court should not begin with the other side's best points.
+Q: What is the scout's test for a piece of evidence?
++ Would I find this convincing if it pointed the other way?
+- Does this help my side?
+- Is this from a respected source?
+Y: It is the same question as in the first lesson, turned into a habit.
+Q: What makes updating easier?
++ Admitting small errors often, so being wrong costs less
+- Having no opinions
+- Waiting for certainty
+Y: The cost is mostly social and emotional. Practice brings it down.
+K: When did you last change your mind about something that mattered? What did it?
+M: If nothing comes up from the past year, that is a finding in itself.
+T: Say "I was wrong about that" once this week, about something small, to a person.
+S: Galef (2021), The Scout Mindset. Portfolio
+
+## conservatives | Burke, Oakeshott and Chesterton | philosophical
+G: Meet the case for slowness at its strongest.
+I: **Burke**: society is a partnership between the dead, the living and the not yet born. Old institutions can hold knowledge that nobody can put into words. **Oakeshott**: politics is a craft learned by practice, not a technique applied from a book. **Chesterton**: before you remove a fence across a road, find out why it was put there.
+I: Notice what they share. It is not love of the past for its own sake. It is a claim about **knowledge**: a working arrangement may contain answers to problems you have not noticed.
+E: A new manager cuts a "pointless" weekly meeting. Three months later two teams collide on the same project. The meeting's stated purpose was pointless. Its real one was that people found out what the others were doing.
+O: Some fences were built to keep people out. Asking the excluded to prove that they understand the fence before it comes down puts the burden on the wrong side. Slavery, too, was an old institution.
+Q: What is Chesterton's rule?
++ Find out why the fence exists before deciding whether to remove it
+- Never remove a fence
+- Keep fences that are old
+Y: You may well remove it. You only have to know what it was doing.
+Q: What kind of claim is at the heart of this tradition?
++ That inherited practice can hold knowledge no one can fully state
+- That the past was morally better
+- That change is always harmful
+Y: Read as a claim about knowledge, it deserves an answer even from people who want change.
+K: Name an institution or rule you would abolish. What might it be doing that nobody mentions?
+M: Give the best function you can think of, then say who could tell you whether it is real.
+T: Ask someone who has been in your organization longest: "Why do we do it this way?" Write down the answer without arguing.
+S: Burke, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/burke/
+S: Oakeshott, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/oakeshott/
+S: Chesterton (1929), The Thing
+
+## hayek | Hayek and public choice | philosophical
+G: Ask who knows, and who pays, before asking who should decide.
+I: Friedrich Hayek's question: how can a planner use knowledge that no single person has? What people want, what a shopkeeper has noticed, which road floods: it is scattered and often unspoken. Prices, he argued, gather it without anyone understanding the whole.
+I: **Public choice** adds a second question. If we assume that businesses follow incentives, why assume that officials do not? Government failure is as real as market failure, so compare real with real, not a real market with an ideal state.
+E: A central office assigns treatment beds by formula. The formula cannot see that one clinic has a nurse everybody trusts and another has a door nobody can find. The staff know. The question is whether their knowledge can reach the decision.
+O: Prices miss harms to third parties, and they count dollars, not needs. Someone with nothing to spend sends no signal at all. And many officials plainly do act from public spirit.
+Q: What is Hayek's knowledge problem?
++ Relevant knowledge is scattered and partly unspoken, so no center can hold it
+- Officials are not educated enough
+- People do not know what they want
+Y: Smarter planners would not solve it. It concerns where knowledge lives.
+Q: What does public choice ask us to compare?
++ Imperfect markets with imperfect governments
+- Real markets with ideal governments
+- Selfish business with selfless officials
+Y: The same assumption about human motives applies on both sides.
+K: Pick a public program you support. What do the people it serves know that its designers do not? How would it travel upward?
+M: Name a specific piece of knowledge and a specific channel. "Feedback surveys" is a weak channel unless someone must act on them.
+T: Write 150 words in Hayek's voice about a policy you favor. Do not refute it.
+S: Hayek (1945), The use of knowledge in society (free text) | https://www.econlib.org/library/Essays/hykKnw.html
+S: Buchanan & Tullock (1962), The Calculus of Consent
+
+## moral-foundations | Visions and moral foundations | mixed
+G: Hear a moral reason you do not share as a reason.
+I: Thomas Sowell describes two visions. In the **constrained** one, human nature is limited and there are only tradeoffs. In the **unconstrained** one, people and institutions can be made much better and there are solutions. Many arguments about policy are really about this.
+I: Jonathan Haidt and colleagues propose that morality draws on several foundations: care, fairness, loyalty, authority and sanctity, with liberty added later. In their surveys, liberals lean mostly on the first two and conservatives use all of them more evenly.
+E: "It harms no one" ends the argument if care is your only foundation. For someone who also weighs loyalty or sanctity, you have not yet addressed what they said.
+O: The questionnaire does not measure the same thing in every culture. A newer version splits fairness into equality and proportionality. Some researchers argue that perceived harm lies under all of it. And describing a moral intuition does not justify it.
+Q: What does the theory describe?
++ Which considerations people treat as moral
+- Which moral views are correct
+- Which party is more ethical
+Y: It is descriptive. That loyalty feels moral to someone does not settle what loyalty requires.
+Q: "There are no solutions, only tradeoffs" expresses which vision?
++ Constrained
+- Unconstrained
+- Neither
+Y: Sowell's point is that the disagreement comes before the details of any policy.
+K: Think of someone whose politics baffle you. Which of their reasons have you been translating into "they do not care"?
+M: Restate one of their positions using loyalty, authority, sanctity or proportionality, in words they would accept.
+T: Listen to ten minutes of someone you disagree with. Write down only which foundations they appeal to.
+S: Graham, Haidt & Nosek (2009), JPSP, 96(5), 1029-1046
+S: Sowell (1987), A Conflict of Visions. Morrow

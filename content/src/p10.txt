@@ -1,0 +1,264 @@
+# 10 | Discipline and mastery | How do you become someone who can rely on themselves? | nataraja
+## self-efficacy | Confidence is a record | well
+G: Build confidence out of evidence instead of encouragement.
+I: Albert Bandura studied **self-efficacy**: your belief that you can do a particular thing. The strongest source, he found, is not praise. It is **mastery experience**: having done something hard. After that come seeing someone like you do it, being persuaded, and reading your own body's signals.
+I: This explains why reassurance fades by morning. It is the weakest material. A list of things you said you would do, and did, is much stronger.
+E: Two people want to feel like writers. One reads encouraging quotations. The other writes 200 words a day for a month, badly. On day 30, only one of them has evidence.
+O: Most studies measure belief and performance together, and success causes belief as well as the other way round. Confidence far ahead of ability is dangerous in medicine, driving and money.
+L: The link between self-efficacy and performance is one of the better supported in psychology. How much belief causes performance, over and above past performance, is debated.
+Q: Which is the strongest source of self-efficacy?
++ Having done a hard version of the thing
+- Being told you can do it
+- Feeling calm
+Y: Bandura put mastery experience first, provided the task was hard enough to mean something.
+Q: Why do easy wins do little for confidence?
++ They are not evidence that you can handle difficulty
+- They make you lazy
+- They are unpleasant
+Y: You discount them, and you are right to.
+K: List five hard things you have done that you once doubted you could do. What did you do on the worst day of each?
+M: The second question is the important one. It shows the method, which is what you can reuse.
+T: Choose one promise so small that you cannot fail, and keep it for seven days. Log each one.
+S: Bandura (1977), Self-efficacy: toward a unifying theory of behavioral change. Psychological Review, 84(2), 191-215
+
+## deliberate-practice | Deliberate practice | mixed
+G: Find the edge of what you can do and work there on purpose.
+I: Anders Ericsson studied experts and argued that what matters is not hours but **a kind of hour**: a specific weakness, a task just beyond reach, full attention, immediate feedback, and doing it again. Most of what we call practice is repetition of what we can already do.
+I: The famous "10,000 hours" was an average from one group of violinists and was never a rule. A 2014 meta-analysis found that practice explained about a quarter of the differences in performance in games, around a fifth in music and sport, and very little in education and the professions.
+E: Writing another paper is not practice. Rewriting one paragraph six times to make the claim fit the evidence, with someone marking each version, is.
+O: Practice matters less than Ericsson claimed. Starting age, teaching, opportunity and ability matter too. And some fields do not give clear feedback.
+L: That focused practice improves skill is well supported. How much of the difference between people it explains is contested.
+Q: Which is deliberate practice?
++ Drilling your weakest transition ten times with a recording to check
+- Giving the same talk to a new audience
+- Reading about public speaking
+Y: Specific, difficult, with feedback, repeated.
+Q: What is "10,000 hours"?
++ An average from one study, not a threshold
+- The amount needed for mastery
+- A complete invention
+Y: Some of those violinists had far fewer hours. Nothing happens at 10,000.
+K: What is the single weakest component of the skill you most want? How would you know, within a minute, whether an attempt was better?
+M: If you cannot get feedback within a minute, design it: a recording, a checklist, a partner.
+T: Twenty minutes on that one component. Write down what changed between the first try and the last.
+S: Ericsson, Krampe & Tesch-Römer (1993), The role of deliberate practice. Psychological Review, 100(3), 363-406
+S: Macnamara, Hambrick & Oswald (2014), Deliberate practice and performance: a meta-analysis. Psychological Science, 25(8), 1608-1618
+
+## habit | Making it automatic | mixed
+G: Spend willpower on setting things up, so that you need less of it later.
+I: A habit is a behavior that a **context** sets off without a decision. In one study, people repeated a simple action daily after the same cue. Automaticity rose quickly and then leveled off. The median time was **66 days**, and the range was estimated at 18 to 254. Missing one day made no measurable difference.
+I: People who score high on self-control seem to spend less effort resisting temptation, not more. They have arranged to meet less of it.
+E: The phone in another room beats the phone face down and a firm intention.
+O: That study had 96 volunteers and simple habits such as drinking water. Complex work like writing may never become automatic. What can is the **start**: sitting down, opening the file.
+Q: You miss a day on day 20. The evidence suggests:
++ Carry on, since one miss does little harm
+- Start the count again
+- Your habit has failed
+Y: The rule worth keeping is not to miss twice, and that one is advice, not a finding.
+Q: What do people high in self-control mostly do?
++ Arrange their lives to need less of it
+- Resist more temptations each day
+- Enjoy discomfort
+Y: Structure works better than struggle.
+K: Which behavior do you keep trying to win by force? What would you move, remove or schedule so that it is no longer a contest?
+M: The answer should be a change to a room, a calendar or a device.
+T: Make that change today. It should take less than ten minutes.
+S: Lally et al. (2010), How are habits formed. European Journal of Social Psychology, 40(6), 998-1009
+S: Hofmann et al. (2012), Everyday temptations. JPSP, 102(6), 1318-1335
+
+## motivation | What keeps people going | well
+G: Build on wanting to, before you need to.
+I: Edward Deci and Richard Ryan argue that lasting motivation rests on three needs: **autonomy** (this is mine), **competence** (I am getting better) and **relatedness** (it connects me with someone). Pressure works too, but it burns more and lasts less.
+I: The useful line is not between inner and outer. It is between "I have to, or I will feel like a failure" and "I choose to, because it serves something I care about". Both can get you up at six. Only one is still there in March.
+E: "I must finish this degree" and "I want to be useful to people nobody listens to, and this is the way in" describe the same reading list.
+O: Rewards do not always spoil interest. That happens mainly with expected, tangible rewards for things people already enjoyed. For dull tasks a reward does little harm.
+Q: "I'd feel like a failure if I stopped" is:
++ Pressure from inside, which is still pressure
+- True autonomy
+- A lack of motivation
+Y: It comes from within you but does not feel chosen. Researchers call it introjected.
+Q: Which change supports autonomy?
++ Choosing the order and the topic of your own work
+- A larger penalty for missing a day
+- Someone else setting better goals for you
+Y: Choice that matters, even in small amounts.
+K: Finish both sentences about your main project: "I have to because..." and "I want to because..."
+M: If the second is hard to finish, that is worth more attention than any schedule.
+T: Rewrite today's hardest task as something you are choosing, in a sentence that is true. If you cannot, consider whether to do it.
+S: Ryan & Deci (2000), Self-determination theory. American Psychologist, 55(1), 68-78
+S: Deci, Koestner & Ryan (1999), rewards and intrinsic motivation. Psychological Bulletin, 125(6), 627-668
+
+## feedback | Taking criticism well | mixed
+G: Get something useful out of criticism even when it is unfair.
+I: A review of over 600 effects found that feedback improved performance on average, but in more than **a third** of cases it made things worse. One pattern: feedback that pulls attention to the **self** ("am I any good?") does less than feedback that keeps it on the **task** ("what should change?").
+I: You cannot control how feedback is given. You can control which question you hear it as an answer to.
+E: "This section is unclear." Self: "They think I cannot write." Task: "Which sentence did you have to reread?" The second question also makes the critic do some work.
+O: Some criticism is prejudice or power, and the right response is to refuse it. Judge the content apart from the source, and then judge the source too.
+Q: Which response keeps attention on the task?
++ "Which part lost you first?"
+- "I'm sorry, I'm terrible at this"
+- "You misunderstood me"
+Y: It turns a verdict into a location.
+Q: What did the review find?
++ Feedback helps on average but often backfires
+- Feedback always helps
+- Praise works best
+Y: Kluger and DeNisi (1996). The average hides a great deal.
+K: What is the truest criticism you have ever dismissed? Who said it?
+M: You may still reject how it was said. Write down only the part that was right.
+T: Ask one person this week: "What is one thing I could do better?" Say only "thank you". Write it down.
+S: Kluger & DeNisi (1996), The effects of feedback interventions on performance. Psychological Bulletin, 119(2), 254-284
+
+## self-compassion | High standards without cruelty | mixed
+G: Speak to yourself in a way that gets the work done.
+I: Kristin Neff describes self-compassion as three things: kindness toward yourself in failure, remembering that failure is human, and seeing the pain without drowning in it. The common fear is that it makes people soft. In a set of experiments, people led to respond to a failure with self-compassion spent **more** time studying for the next test, not less.
+I: The logic is simple. If every mistake brings a beating, you will learn to avoid looking at your mistakes.
+E: A coach who screams gets players who hide injuries.
+O: Critics say the usual questionnaire partly measures the absence of self-criticism and low mood, so its links with well-being are inflated. The experiments are few and short.
+Q: What is self-compassion not?
++ Deciding that the failure did not matter
+- Admitting the failure clearly
+- Remembering that others fail too
+Y: It takes the failure seriously, and that is why it can lead to work.
+Q: Why might harsh self-criticism slow learning?
++ It makes errors painful to look at
+- It uses up time
+- It is always inaccurate
+Y: You cannot fix what you cannot bear to see.
+K: Write what you said to yourself after your last mistake. Would you say it to a student you wanted to improve?
+M: Rewrite it as you would for that student: the same facts, the same standard, a next step.
+T: Use that version the next time. Notice whether you return to the work sooner.
+S: Breines & Chen (2012), Self-compassion increases self-improvement motivation. Personality and Social Psychology Bulletin, 38(9), 1133-1143
+S: Neff (2003), Self-compassion. Self and Identity, 2(2), 85-101
+
+## saying-no | Saying no | philosophical
+G: Make refusal an ordinary act.
+I: Every yes is a no to something that is not in the room. People who are capable and kind are asked more, and each request is reasonable by itself. The problem is the sum, and only you can see the sum.
+I: Studies of asking show that we underestimate how likely others are to agree. One reason is that we do not see how **awkward** it is for them to refuse. When you are the one being asked, that awkwardness is what you are paying to escape. It lasts about a minute. The commitment lasts months.
+E: "Thank you for asking me. I can't take this on." There is no reason given. A reason opens a negotiation.
+O: Saying no is safer for some people than for others. A junior employee, or someone with a visa tied to a job, may not be free to refuse. Solidarity sometimes means yes when it is inconvenient.
+Q: Why give no reason?
++ A reason invites the other person to solve it
+- Reasons are rude
+- To seem mysterious
+Y: "I'm busy Thursday" gets "how about Friday?"
+Q: What is the best default when you feel pulled to agree?
++ "Let me check and tell you tomorrow"
+- "Yes, probably"
+- "No, never"
+Y: It moves the decision away from the minute of pressure.
+K: What did you last agree to in order to end an uncomfortable minute? What has it cost?
+M: Add up the hours.
+T: Decline one thing this week in two sentences. Do not apologize twice.
+S: Flynn & Lake (2008), If you need help, just ask. JPSP, 95(1), 128-143
+
+## finishing | Finishing | philosophical
+G: Practice the skill that starting does not teach.
+I: Starting is full of possibility. Finishing kills all the versions the work might have been and leaves one, with your name on it. That is why the last tenth is so often delayed by people who are not lazy at all.
+I: Voltaire quoted an Italian proverb: the better is the enemy of the good. A finished thing can be read, criticized and improved by others. An unfinished one can only be admired by its owner.
+E: Decide what "done" is on the first day, when you are clear-headed. By the last day you will be bargaining with yourself.
+O: Not everything should be finished. Quitting well, early and on purpose is also a skill. The failure is in neither finishing nor quitting.
+Q: Why define "done" at the start?
++ Near the end you are likely to move the line
+- It impresses supervisors
+- So the work goes faster
+Y: The person who wrote the standard was not yet afraid of the result.
+Q: What is the third option besides finishing and continuing?
++ Quitting on purpose
+- Waiting for inspiration
+- Starting something else as well
+Y: Say it, write down what you learned and close the file.
+K: What do you have at 90 percent? What are you protecting by keeping it there?
+M: Usually it is an idea of yourself that a finished version would test.
+T: Finish or formally quit one thing this week. Tell someone which.
+S: This lesson is practical philosophy and draws on paths 1 and 2; it makes no empirical claim
+
+## courage | Doing it afraid | philosophical
+G: Stop waiting for the fear to leave.
+I: Aristotle's brave person is not fearless. They fear the right things, in the right amount, and act well **anyway**, for the sake of something fine. We become brave, he says, by doing brave things, just as we become builders by building.
+I: Clinical work on anxiety points the same way. Approaching what you fear, in steps and without escaping, is one of the best supported treatments there is. Avoidance brings relief, and the relief teaches you to avoid.
+E: You do not send the email because you feel anxious. You feel better at once. Your nervous system has just learned that not sending emails works.
+O: Fear is sometimes right. Not every avoided thing should be approached, and trauma is not a matter of willpower. If fear is running your life, a trained therapist is worth more than any course.
+L: Exposure as a treatment for anxiety is well supported. This lesson is not a treatment.
+Q: Why does avoidance strengthen fear?
++ The relief rewards it
+- It uses up courage
+- Other people notice
+Y: The relief is real and immediate, which is just what makes it a good teacher of the wrong lesson.
+Q: For Aristotle, a person who fears nothing is:
++ Not brave, but rash or unfeeling
+- The bravest of all
+- Lucky
+Y: Courage needs something to be afraid of.
+K: What are you calling "not the right time" that is really fear?
+M: Say what you are afraid will happen, how likely it is, and what you would do if it did.
+T: Do the smallest version today, while still afraid. Log how it felt before, and one hour later.
+S: Aristotle, Nicomachean Ethics, books II and III | https://classics.mit.edu/Aristotle/nicomachaen.html
+S: Craske et al. (2014), Maximizing exposure therapy. Behaviour Research and Therapy, 58, 10-23
+
+## rest | Rest is part of the work | well
+G: Schedule recovery with the same seriousness as effort.
+I: In one laboratory study, people limited to six hours of sleep a night for two weeks ended up as impaired on attention tests as people kept awake for a full night or more. What matters most: they **did not feel** much worse. Their own sense of how they were doing had stopped tracking how they were doing.
+I: So "I'm fine on six hours" is a claim that the affected person is badly placed to judge. It belongs in the calibration lesson.
+E: In Bruegel's Harvesters, a man lies asleep under the pear tree at noon. The field behind him is half cut. Nobody is waking him.
+O: People differ in how much sleep they need, and caregivers and shift workers do not choose their hours. "Rest more" can be an insult if you do not say who will do the work.
+L: That chronic short sleep impairs attention is well replicated. The particular study had 48 participants.
+Q: What was the most worrying finding?
++ People did not notice how impaired they were
+- People fell asleep
+- They became ill
+Y: Without that signal, you need a rule instead of a feeling.
+Q: Which plan takes rest seriously?
++ Decide the stopping time before the day begins
+- Rest when the work is finished
+- Rest when you feel you have earned it
+Y: Work is never finished. Rest that has to be earned will be postponed.
+K: When did you last rest without having earned it? How did it feel?
+M: If the answer is guilty, go back to the lesson on contingent self-worth.
+T: Set a stopping time for tonight. Keep it, whatever is left.
+S: Van Dongen et al. (2003), The cumulative cost of additional wakefulness. Sleep, 26(2), 117-126
+C: harvesters
+
+## values | What is it for? | philosophical
+G: Point the discipline at something you chose.
+I: Discipline is a tool, and it will serve whatever it is given. Bernard Williams spoke of **ground projects**: the commitments that give you a reason to go on at all. Someone can be admirably disciplined in the service of a life they do not want.
+I: Authenticity is not finding a true self that was hidden inside, like a coin. Existentialists such as Simone de Beauvoir thought we **make** ourselves through what we do, and that we cannot will our own freedom without also willing other people's.
+E: Look at last month's calendar and bank statement. An honest stranger could write down your values from those two pages. Would you recognize them?
+O: "Choose your values" can sound as if we stood outside our history. Families, religions and places gave us most of what we care about, and there is nothing false about keeping it.
+Q: What is a ground project?
++ A commitment that gives your life its reasons
+- The first step of a plan
+- A hobby
+Y: Williams argued that morality asks too much if it demands that you treat these like any other preference.
+Q: For Beauvoir, my freedom:
++ Is bound up with the freedom of others
+- Ends where another person begins
+- Is a private feeling
+Y: That is the central argument of The Ethics of Ambiguity.
+K: What would you want said about you by the three people who know you best? What did you do about it last week?
+M: Keep both answers to one line. The distance between them is your syllabus.
+T: Put one hour on next week's calendar for the thing you said matters most. Move something else.
+S: Beauvoir (1947), The Ethics of Ambiguity
+S: Williams (1981), Moral Luck. Cambridge University Press
+
+## sunset | Reviewing your own program | philosophical
+G: Hold this course to the standard it asks of you.
+I: A program for improving yourself can turn into a refined way of not living. You study courage and do not make the call. You log your overcommitment and add the log to your commitments. This course is not immune.
+I: So it has an end date. After **eight weeks**, look at behavior, not at lessons completed. Is your overrun ratio nearer to 1? Is your Brier score lower? Have you removed anything? Did you ask anyone a real question? If nothing has moved, stop or change it.
+E: "I have finished 60 lessons" measures the course. "I left at five on eleven days out of twenty" measures the life.
+O: Some goods do not show up in eight weeks or on any scale. If you kept reading because it was beautiful, that is a sufficient reason. But then call it that.
+Q: Which is evidence that the course is working?
++ Tasks now take about as long as you planned
+- You have a long streak
+- You know more terms
+Y: Streaks and vocabulary are inputs.
+Q: What should you do if nothing has changed after eight weeks?
++ Stop or change the program
+- Double the time
+- Blame your discipline
+Y: You would say the same of any other intervention.
+K: What single behavior, visible to someone else, should be different eight weeks from now?
+M: Someone else must be able to see it. Write down who you will ask.
+T: Write that behavior and that name in your logbook, with today's date.
+S: Trapnell & Campbell (1999), rumination and reflection. JPSP, 76(2), 284-304
+S: Steel (2007), The nature of procrastination. Psychological Bulletin, 133(1), 65-94

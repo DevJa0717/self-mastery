@@ -1,0 +1,261 @@
+# 5 | Feeling as a way of knowing | What does this feeling know that you have not said? | wheat
+## affect-labeling | Putting feelings into words | mixed
+G: Name it in one plain word before you explain it.
+I: In a 2007 brain-imaging study of 30 people, putting an emotion word to an angry or frightened face went along with less activity in the amygdala than matching the face with a name did. Later work suggests that labeling a feeling can take a little of the edge off it.
+E: "I am fine, it is just that the process was poorly designed." Compare: "I am hurt." The first is an analysis and the second is a label. The second is shorter and usually harder to say.
+O: The samples are small, amygdala activity is not the same as how you feel, and I know of no large preregistered replication of the original. Treat it as a cheap habit with modest support.
+Q: Which is a label, not an explanation?
++ "I'm envious"
+- "I feel like they never listen"
+- "I feel that this was unfair"
+Y: "I feel like" and "I feel that" usually introduce a thought.
+Q: What does lower amygdala activity show?
++ A change in brain response, which is not the same as less distress
+- The person feels better
+- The emotion is gone
+Y: Inferring a feeling from a brain region is a leap.
+K: What are you feeling right now, in one word? What is the second word, underneath?
+M: There is no wrong answer, except a sentence that begins with "that".
+T: Three times today, stop and name a feeling and where in your body it sits.
+S: Lieberman et al. (2007), Putting feelings into words. Psychological Science, 18(5), 421-428
+S: Torre & Lieberman (2018), Putting feelings into words: affect labeling as implicit emotion regulation. Emotion Review, 10(2), 116-124
+
+## granularity | Emotional granularity | mixed
+G: Trade "stressed" for a word that tells you what to do.
+I: Some people say "bad". Others distinguish disappointed, ashamed, lonely and bored. Researchers call this **granularity**, and people who have more of it tend to cope better.
+I: There is a practical reason it might help. "Stressed" suggests nothing. "Overcommitted" suggests cutting something. "Afraid of being judged" suggests asking someone. A finer word comes with an instruction.
+E: Four words hiding under "tired": sleepy, discouraged, resentful, finished. Only one is cured by sleep.
+O: The evidence is correlational. People who cope well may simply have more room to notice detail. The measures may also reflect how people use rating scales.
+Q: Why might a finer word help?
++ It points to a more specific action
+- Longer words are more accurate
+- It impresses other people
+Y: The value is in what it lets you do next.
+Q: What do we not know?
++ Whether granularity causes better coping
+- Whether people differ in it
+- Whether the two go together
+Y: Correlated, not shown to cause. You know this ladder.
+K: Take the last time you said "stressed". Which of these was it: overloaded, afraid, resentful, uncertain, lonely?
+M: Pick one and say what it would have asked you to do.
+T: In tonight's log, do not use good, bad, fine, stressed or tired.
+S: Kashdan, Barrett & McKnight (2015), Unpacking emotion differentiation. Current Directions in Psychological Science, 24(1), 10-16
+
+## alexithymia | When the word does not come | mixed
+G: Know that not knowing what you feel is common and workable.
+I: **Alexithymia** means difficulty identifying and describing feelings. It is a trait that varies from person to person. It is not a diagnosis. A common questionnaire separates trouble identifying feelings, trouble describing them, and a habit of attending to outside facts.
+E: Asked "how did that feel?", a person describes what happened, in order, accurately. They are not dodging. The question arrived at a room with no light switch. "Where in your body did you notice it?" is sometimes an easier door.
+O: Scores rise with general distress, so the scale may partly measure being unhappy.
+Q: Alexithymia is best described as:
++ A trait dimension
+- A mental illness
+- A refusal to share
+Y: People differ by degree.
+Q: Which question may be easier for someone who cannot name a feeling?
++ What did you notice in your body?
+- Why did you feel that way?
+- How intense was it from 1 to 10?
+Y: Sensation can come before the word. "Why" asks for a theory.
+K: When you are asked how you feel, what do you usually give instead?
+M: Common substitutes: the facts, a joke, a plan, how other people feel.
+T: Once today, answer "how are you?" with a body sensation, at least in your head.
+S: Bagby, Parker & Taylor (1994), The twenty-item Toronto Alexithymia Scale. Journal of Psychosomatic Research, 38(1), 23-32
+
+## intellectualization | Turning feeling into theory | philosophical
+G: Notice when understanding is standing in for feeling.
+I: In the psychoanalytic tradition, **intellectualization** means handling a painful feeling by making it abstract. George Vaillant ranked such defenses from immature to mature and placed this one in the middle. It is far better than denial, but less good than humor or turning the pain into work or art.
+I: It is an elegant defense, because everything it says may be true. This course is a very good place to do it.
+E: After a loss, someone reads five books on grief and can explain the research on stages and why they are a myth. A friend asks how they are. They explain the research.
+O: Ratings of defenses are only moderately reliable, and there is little evidence that the ranking causes anything. Thinking about pain is also sometimes exactly what helps.
+Q: What makes intellectualization hard to spot?
++ What it says is often correct
+- It is always unconscious
+- It only happens to academics
+Y: Accuracy is the disguise. The sign is what is missing, not what is wrong.
+Q: Where does Vaillant place it?
++ In the middle: better than denial, less mature than humor
+- Among the most harmful
+- Among the most mature
+Y: It is a decent tool that turns costly when it is the only one.
+K: Which subject do you explain most fluently that you have never cried about?
+M: You do not have to write the answer here. Notice whether you began to explain.
+T: Take one thing you can explain well about yourself. Write what happened, with no terms and no causes.
+S: Vaillant (1992), Ego Mechanisms of Defense. American Psychiatric Press
+
+## interoception | Listening to the body | mixed
+G: Separate three things people mean by being in touch with your body.
+I: Sarah Garfinkel and colleagues distinguish **accuracy** (can you detect your heartbeat?), **sensibility** (do you believe that you are good at it?) and **awareness** (does your confidence match your accuracy?). The three do not always go together. It is calibration again, applied inward.
+E: "I always know when I am overdoing it," says a person who has been ill at the end of each of the last four terms. High sensibility, unknown accuracy.
+O: Heartbeat-counting tests may measure what people believe about heart rates more than what they feel.
+Q: Confidence matching accuracy is called:
++ Awareness
+- Sensibility
+- Accuracy
+Y: It is the inner version of a good Brier score.
+Q: What is the problem with heartbeat counting?
++ People can score well by guessing a normal heart rate
+- Hearts beat irregularly
+- It is painful
+Y: A test you can pass with general knowledge does not show perception.
+K: What are your body's first three signs of overload? How early do you notice each?
+M: Put them in the order they arrive. The earliest is the most useful and the easiest to ignore.
+T: Before each meal today, take ten seconds and name one sensation that is not hunger.
+S: Garfinkel et al. (2015), Knowing your own heart. Biological Psychology, 104, 65-74
+
+## nussbaum | Emotions as judgments | philosophical
+G: Read a feeling as a claim about what matters.
+I: For Martha Nussbaum, emotions are not surges that interrupt thinking. They are **judgments of importance**: this thing, which I do not control, matters to my life. Grief says that something of great value is gone. Fear says that it is at risk.
+I: So an emotion can be examined. Is the thing really at risk? Does it really matter this much? And it can be **right**. A person who feels nothing at a loss may be missing a fact.
+E: Anger at a rejected draft. The claim underneath might be "my work was treated carelessly", which could be true, or "I am worthless unless this is accepted", which is not. Same heat, two different judgments.
+O: Babies and animals have emotions without propositions. And sometimes you know that the spider is harmless and are afraid anyway.
+Q: On Nussbaum's view, what can you ask of an emotion?
++ Whether what it says is true
+- How to get rid of it
+- Which chemical causes it
+Y: Judgments can be correct, mistaken or out of proportion.
+Q: What is a strong objection?
++ Fear can persist when you fully believe there is no danger
+- Emotions are unpleasant
+- Women are more emotional
+Y: If the emotion were the judgment, changing the judgment should end it.
+K: Take a strong feeling from this week. Finish the sentence: "This says that ... matters, and that ... is happening to it."
+M: Then ask which half you would check first.
+T: Do that sentence for one feeling each day for three days.
+S: Nussbaum (2001), Upheavals of Thought. Cambridge University Press
+
+## tragedy | Catharsis and practical wisdom | philosophical
+G: Use a story to practice seeing what a situation asks.
+I: Aristotle says tragedy arouses pity and fear and brings about their **catharsis**: a purging, a purification or a clarification. Scholars still disagree about which.
+I: His other word is **phronesis**, practical wisdom: seeing what this particular case requires. Rules cannot give it to you, because seeing which rule applies is the skill itself. Stories train it because they are made of particulars.
+E: In Sophocles, Antigone buries her brother against the law and Creon defends the order of the city. Both have a principle. What each lacks is the ability to see the other's.
+O: The whole theory of catharsis rests on one disputed sentence in the Poetics.
+Q: Why can rules not replace practical wisdom?
++ Knowing which rule fits this case is itself the skill
+- Rules are usually unjust
+- Aristotle disliked laws
+Y: You would need another rule for applying the rule, and so on.
+Q: How firm is our knowledge of what "catharsis" means?
++ Not very: it depends on one contested sentence
+- Settled: it means release
+- Settled: it means moral lesson
+Y: Beware of anyone who explains it to you with great confidence.
+K: Think of a time when you followed the rule and it was wrong. What did you fail to see?
+M: Name the particular: a face, a pause, a detail in the file.
+T: Read one short story from the library. Afterward, write what the main character failed to notice.
+S: Aristotle, Poetics 6 and Nicomachean Ethics VI | https://classics.mit.edu/Aristotle/nicomachaen.html
+C: tolstoy-land
+
+## negative-capability | Negative capability | philosophical
+G: Stay with a question ten minutes longer than is comfortable.
+I: In December 1817 John Keats, aged 22, wrote to his brothers about a quality he saw in Shakespeare: being "capable of being in uncertainties, mysteries, doubts, without any irritable reaching after fact and reason."
+I: The important word is **irritable**. He is not against facts. He is describing the itch to have an answer, any answer, so that the discomfort will stop.
+E: A friend tells you about a hard decision. You have a solution within forty seconds. It may even be a good one. Whose discomfort did it relieve?
+O: It can be an excuse for vagueness. A surgeon or an engineer should reach after fact, promptly. The skill is knowing which kind of question you are in.
+Q: What is Keats warning against?
++ Grabbing an answer to end the discomfort of not knowing
+- Using reason
+- Studying facts
+Y: The reaching is a problem when irritation drives it.
+Q: When is negative capability the wrong tool?
++ When the question has an answer and people are waiting for it
+- When reading poetry
+- When a friend is grieving
+Y: Bridges and dosages need answers.
+K: Which question in your life are you trying to close too soon?
+M: State it as a question. Leave it there.
+T: Sit for ten minutes with an unresolved question. Write only observations and more questions.
+S: Keats, letter of 21 to 27 December 1817 | https://keatslettersproject.com/category/correspondence/to-george-and-tom-keats-21-27-dec-1817/
+C: keats-letter
+
+## attention | Murdoch and Weil on attention | philosophical
+G: Treat looking again as moral work.
+I: Iris Murdoch imagines a woman, M, who thinks her son's wife, D, is common and childish. M behaves perfectly, so nothing outward will change. But she says to herself, "I am old-fashioned and conventional... let me look again." Slowly she sees D as spontaneous, not undignified, and as youthful, not childish.
+I: Nothing happened, and yet Murdoch insists that M has **done** something. Much of moral life is in how we see, long before we choose. Simone Weil describes this attention as suspending your own thought so that the other person can enter.
+E: "Difficult client." Look again: someone who has repeated the story to nine people and has learned that volume helps.
+O: Attention is not enough. You can see a person with perfect justice and still not help. And sometimes a second look confirms the first.
+Q: What does Murdoch's example show?
++ Moral work can happen without any change in behavior
+- Mothers-in-law are unfair
+- Politeness is what matters
+Y: M's conduct was correct all along. What changed was the truth of her picture.
+Q: What makes M's second look attention, not wishful thinking?
++ She is trying to see justly, and could have been wrong
+- She decides to be nice
+- She ignores D's faults
+Y: The aim is accuracy. Kindness is often its result.
+K: Whom have you stopped looking at because you already know what they are like?
+M: Name one thing you have seen in them recently that does not fit.
+T: Write one uncharitable description of someone you have judged. Then write an attentive one, just as honest.
+S: Iris Murdoch, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/murdoch/
+S: Murdoch (1970), The Sovereignty of Good. Routledge
+S: Weil (1951), Waiting for God. Putnam
+C: melville-bartleby
+
+## slow-looking | Slow looking | mixed
+G: Give one picture ten minutes.
+I: Most museum visitors look at a work for well under a minute. John Dewey thought art was ordinary experience made more intense and complete, and that it needs an active viewer. Shari Tishman calls the practice **slow looking**.
+I: A simple method uses three questions, again and again. What is going on in this picture? What do you see that makes you say that? What more can you find?
+E: In Bruegel's Harvesters most people see the wheat first, then the group eating, then the man asleep. Around minute five you may find the figures working far off, and the sea. They were there from the start.
+O: Small studies in medical schools report that trainees observe better afterward, but the designs are weak. Do it because it is worth doing. The proof of transfer is thin.
+Q: What does the second question do?
++ It ties the interpretation to something visible
+- It tests your art history
+- It finds the right answer
+Y: "What makes you say that?" is the evidence habit in another medium.
+Q: How strong is the evidence that slow looking improves clinical observation?
++ Suggestive, from small and weak studies
+- Strong
+- It has been disproved
+Y: A promising "maybe".
+K: What did you see in the last five minutes of looking that you had missed in the first?
+M: Do the exercise first. If you noticed nothing new, look at the edges.
+T: Pick any picture in the library. Set a timer for ten minutes and do not read the label until it ends.
+S: Tishman (2018), Slow Looking. Routledge
+S: Dewey (1934), Art as Experience
+C: harvesters oldtrees
+
+## live-questions | Rilke: live the questions | philosophical
+G: Let some answers arrive late.
+I: In 1903 Rainer Maria Rilke wrote to a young man who wanted to know whether his poems were good and how to live. Rilke declined to grade them. He asked him to love the questions themselves, like locked rooms, and to **live** them now, so that one day he might live his way into the answers.
+I: He also told him to stop looking outward for approval. If you had to stop writing, would you die? If the answer is a plain yes, build your life around it.
+E: "Am I good enough?" cannot be answered by collecting more verdicts. "What would I do if nobody were going to grade it?" can be lived, starting this evening.
+O: "Live the question" can be a graceful way to avoid deciding. And Rilke's life was paid for in part by patrons, and by a family he had left.
+Q: What did Rilke refuse to do for the young poet?
++ Judge whether his poems were good
+- Answer his letters
+- Encourage him
+Y: He handed the question back, since outside approval could not settle it.
+Q: How does this differ from procrastination?
++ You act in the meantime, in the direction of the question
+- It does not differ
+- You wait until you are certain
+Y: Living the question is something you do.
+K: What would you do this month if no one would ever see or grade it?
+M: Something specific and small. Then ask why it is not on the calendar.
+T: Spend twenty minutes on that thing. Show no one.
+S: Rilke, Letters to a Young Poet, letter 4 (borrow a modern translation; the older English one is still in copyright)
+
+## fiction-tom | Does fiction make you more empathetic? | failed
+G: Read for better reasons than self-improvement.
+I: In 2013 a paper in Science reported that reading a few pages of literary fiction improved scores on a test of reading emotions from eyes. It was widely celebrated. In 2016 three laboratories with 792 participants found "no significant advantage". A large replication project also failed to find it. One later study did find something like the original.
+I: So a single dose of literature probably does not raise your empathy score. What fiction can do is give you **access**: the inside of a life you will not live.
+E: "The Yellow Wall-Paper" will not improve your test results. It will put you in a room with a woman whose husband has kindly decided what is good for her. You can then recognize that room elsewhere.
+O: Lifelong readers do score somewhat higher on such tests. That may be because empathetic people enjoy novels.
+L: Failed to replicate for single exposure. Mixed for long-term reading.
+Q: What failed to replicate?
++ A quick empathy boost from reading a short passage
+- The link between lifelong reading and social ability
+- The claim that people enjoy fiction
+Y: The celebrated claim was about one short exposure.
+Q: Lifelong readers score higher on empathy tests. This shows:
++ A correlation that could run either way
+- Reading builds empathy
+- Empathy tests are worthless
+Y: Back to the ladder.
+K: Which book gave you access to a life you could not have imagined? What did you do with it?
+M: The second half is where it matters.
+T: Read a short story from the library tonight. Do not look for the lesson.
+S: Kidd & Castano (2013), Reading literary fiction improves theory of mind. Science, 342, 377-380
+S: Camerer et al. (2018), Social Sciences Replication Project. Nature Human Behaviour, 2, 637-644 | https://doi.org/10.1038/s41562-018-0399-z
+S: van Kuijk et al. (2018), Collabra: Psychology, 4(1), 7 | https://online.ucpress.edu/collabra/article/4/1/7/112955/
+C: gilman-wallpaper cather-paul

@@ -1,0 +1,308 @@
+# 7 | Foundations | The mathematics, economics and ethics that other arguments stand on | oldtrees
+## logic | Valid, true and sound | philosophical
+G: Separate a good argument from a conclusion you agree with.
+I: An argument is **valid** if the conclusion must be true whenever the premises are. It is **sound** if it is valid and the premises are in fact true. Validity is about the shape. You can have a valid argument with a false conclusion, or a terrible argument for something true.
+I: Two shapes to know by sight. "If P then Q. P. So Q" is valid. "If P then Q. **Q**. So P" is not. It is called affirming the consequent, and it sounds very convincing.
+E: "If the training worked, staff would be calmer. Staff are calmer. So the training worked." They may be calmer because the holidays began. Replace the content with something silly to test the shape: if it is a dog, it has four legs; it has four legs; so it is a dog. My table disagrees.
+O: Real arguments are rarely deductive. Most good reasoning makes a conclusion likely, not certain, and formal validity is silent about how likely.
+Q: "If she were angry she would not reply. She has not replied. So she is angry." This is:
++ Invalid: there are other reasons not to reply
+- Valid but unsound
+- Valid and sound
+Y: It affirms the consequent. It is also how a lot of bad evenings begin.
+Q: A valid argument with a false conclusion must have:
++ At least one false premise
+- A mistake in its logic
+- Too few premises
+Y: If the shape is right and the ending is wrong, the fault is in what you put in.
+K: Write out one worry of yours as premises and a conclusion. Is it valid? Which premise is weakest?
+M: Number the premises. The weak one is often the one you were about to leave unsaid.
+T: Find one "so" or "therefore" in your own recent writing. Write the hidden premise beside it.
+S: forall x: Calgary, a free logic textbook | https://forallx.openlogicproject.org/
+
+## monty-hall | Monty Hall | philosophical
+W: monty
+G: Let 300 trials overrule your intuition.
+I: Three doors, one car, two goats. You pick door 1. The host, who **knows** where the car is, opens another door and shows a goat. Stay or switch?
+I: Switch. Your first pick is right 1 time in 3. The other 2 times, the host has just been forced to point at the car for you. Switching wins **2/3** of the time.
+E: Imagine 100 doors. You choose one. The host opens 98 others, all goats, and leaves one closed. Do you still think it is fifty-fifty?
+O: It depends on the host's rule. If he opens a door at random and just happens to reveal a goat, switching gains nothing. How you came to learn a thing is part of what you learned.
+Q: Why does switching win 2/3 of the time?
++ Your first pick is wrong 2/3 of the time, and then the remaining door has the car
+- The host tends to cheat
+- There are two doors left, and one is luckier
+Y: The host's action is information, because he was not free.
+Q: The host slips and opens a random door, which shows a goat. Now switching wins:
++ Half the time
+- Two thirds of the time
+- One third of the time
+Y: Same evidence, different process, different answer.
+K: In your own life, who "opens doors" for you, and what do they know when they do it?
+M: Any recommendation, search ranking or referral will do. Ask how the options you were shown were chosen.
+T: Run the simulation for 300 games. Before you start, write down what you expect.
+S: Selvin (1975), A problem in probability. The American Statistician, 29(1), 67
+
+## two-child | The two-child problem | philosophical
+G: See how the way you learned a fact changes what it means.
+I: A family has two children. You learn that **at least one is a boy**. What is the chance both are boys? List the equally likely families: BB, BG, GB, GG. Remove GG. Three are left, and one is BB: **1/3**.
+I: Now you meet one of the children on the street, and he is a boy. The chance that the other is a boy is **1/2**. The words sound the same. The way you found out is different.
+E: "At least one of my references is excellent" and "I called this reference and she was excellent" say different things about the rest of the list.
+O: The puzzle is ambiguous in ordinary language, and good mathematicians have argued about it. That is the point: a probability belongs to a question together with a way of finding out.
+Q: At least one of two children is a boy. The chance both are:
++ 1/3
+- 1/2
+- 1/4
+Y: Of BB, BG and GB, only one is two boys.
+Q: What makes the second version different?
++ You learned about one particular child
+- Boys are more likely to be out on the street
+- The family is larger
+Y: A particular child leaves the other one free: half and half.
+K: Where have you treated "at least one" as "this one"?
+M: Reviews, references and success stories are good places to look: someone chose which one to show you.
+T: The next time someone gives you one good example, ask how it was picked.
+S: Gardner (1959), Mathematical Games. Scientific American; and the long literature after it
+
+## simpson | Simpson's paradox | philosophical
+G: Ask whether the groups were the same before comparing totals.
+I: In 1973, Berkeley's graduate school admitted about 44 percent of men and 35 percent of women. That looks like bias against women. Department by department, though, women did about as well as men and in several did slightly better. Women had applied more to departments that **rejected most people of both sexes**.
+I: A trend can appear in every group and reverse in the total. The total was not lying. It was answering a different question.
+E: Hospital A has a higher death rate than hospital B. Hospital A also takes the most serious cases. Within "mild" and within "severe", A may be better at both.
+O: Splitting is not always right. If women were steered away from the generous departments, then department is part of the story, not something to be controlled away. The numbers cannot tell you which. You need to know how the world works.
+Q: Why did the Berkeley total mislead?
++ Women applied more often to departments with low admission rates
+- The numbers were recorded wrongly
+- Men had better grades
+Y: Department affected both the comparison and the result.
+Q: When you see a surprising gap between groups, what do you ask first?
++ Did the groups differ in something that affects the result?
+- Is the sample large?
+- Who is to blame?
+Y: A large sample only makes a confounded number more precise.
+K: Take a comparison you have made between two people, teams or years. What was different before the comparison began?
+M: If you are comparing yourself with someone, list their starting conditions as carefully as their results.
+T: Find one total in something you are reading. Ask which split might reverse it.
+S: Bickel, Hammel & O'Connell (1975), Sex bias in graduate admissions: data from Berkeley. Science, 187, 398-404
+
+## berkson | Berkson's paradox | philosophical
+G: Notice the door that people had to come through to be in your sample.
+I: Suppose talent and charm are unrelated. A theatre hires anyone with enough of **either**. Among its actors, the charming ones will tend to be less talented, because those with neither never got in. Selecting on a sum creates a trade-off that does not exist outside.
+I: Joseph Berkson found it in hospitals. Two unrelated diseases can look linked among patients, because having either one can put you in the ward.
+E: "Everyone brilliant in my field is difficult." Perhaps. Or perhaps those who were neither brilliant nor easy never got hired, and those who were difficult and ordinary have gone.
+O: Real links exist too. The paradox tells you that selection could have produced the pattern. It does not prove that it did.
+Q: Why might two unrelated diseases seem negatively linked in a hospital?
++ Either one can get you admitted, so patients without one are likelier to have the other
+- Hospitals give wrong diagnoses
+- One disease protects against the other
+Y: Everyone in the sample needed at least one reason to be there.
+Q: Which claim is most open to this problem?
++ "Among people admitted to this program, confident ones have weaker grades"
+- "Taller people weigh more"
+- "It rained more in April"
+Y: Admission could depend on either. Those with neither are missing.
+K: What did people have to do to get into the group you generalize about most?
+M: Clients, classmates, dates, coworkers: each has a door. Describe the door.
+T: Finish this sentence: "I only ever meet people who..."
+S: Berkson (1946), Limitations of the application of fourfold table analysis to hospital data. Biometrics Bulletin, 2(3), 47-53
+
+## regression | Regression to the mean | well
+G: Stop giving credit or blame for what chance was going to do anyway.
+I: An unusually good or bad result is partly skill and partly luck. Skill stays and luck does not. So after an extreme result, the next one is usually **closer to average**, with no cause needed.
+I: Daniel Kahneman told of flight instructors who were certain that shouting worked and praise did harm. After a terrible landing they shouted, and the next was better. After a superb one they praised, and the next was worse. Both would have happened in silence.
+E: You try a new method in your worst month, and the next month is better. It would probably have been better anyway. A fair test compares it with other bad months in which you changed nothing.
+O: Improvement can be real as well. Regression explains part of a change, and how much depends on how noisy the measure is.
+Q: Why did the instructors conclude that criticism worked?
++ They criticized after unusually bad landings, which tend to be followed by better ones
+- Criticism does work better
+- They were unkind people
+Y: The world rewarded them for shouting, without shouting having done anything.
+Q: How would you test whether a remedy for bad weeks works?
++ Compare with bad weeks in which you did nothing
+- See whether next week is better
+- Try it on a good week
+Y: The comparison shows how much recovery comes for free.
+K: What do you believe works because things got better afterward?
+M: Name the remedy and what the untreated comparison would be.
+T: The next time you have a very bad day, change nothing. Record the day after.
+S: Kahneman (2011), Thinking, Fast and Slow, chapter 17. Farrar, Straus and Giroux
+
+## risk-choice | Choosing under risk | well
+G: Find the point where your choices stop following your own rules.
+I: The textbook rule is to weigh each outcome by its chance and choose the best average **utility**. Maurice Allais found choices that most sensible people make and that cannot fit the rule. We will pay a great deal to turn 99 percent into **certain**, and very little to turn 10 percent into 11.
+I: Daniel Ellsberg found another. We prefer known odds to unknown ones, even when that makes our bets contradict each other. We are averse to risk, and more averse to **ambiguity**.
+E: You keep a job you dislike because the alternative is unclear. Is the alternative worse, or only less known? Those are different problems. The second can often be made smaller with two phone calls.
+O: Perhaps the rule is wrong and not the people. Paying for certainty may be reasonable, since you will live with the outcome and not with the average.
+Q: Which principle do the Allais choices break?
++ Independence: a part shared by both options should not affect the choice
+- That more money is better
+- That probabilities add up to one
+Y: Changing the part that both options share flips most people's preference.
+Q: Preferring a known 50 percent to an unknown chance is called:
++ Ambiguity aversion
+- Loss aversion
+- Risk seeking
+Y: It is discomfort with not knowing the odds, apart from the odds themselves.
+K: Which decision are you avoiding because it is unclear, not because it is bad?
+M: Write down the two facts that would clear up most of it, and who has them.
+T: Get one of those two facts this week.
+S: Allais (1953), Econometrica, 21(4), 503-546; Ellsberg (1961), QJE, 75(4), 643-669
+S: Decision Theory, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/decision-theory/
+
+## kelly | How much to risk | mixed
+W: kelly
+G: See why a good bet, made too large, ruins you.
+I: You win 60 percent of the time at even odds. It is a wonderful bet. Staking **everything** each time still ruins you, because one loss is enough. The Kelly formula gives the fraction that grows your money fastest: the chance of winning minus the chance of losing divided by the odds. Here that is 0.6 - 0.4 = **20 percent**.
+I: At twice that fraction, long-run growth falls to about zero. Beyond it, you shrink, while every single bet was in your favor.
+E: Time and health behave the same way. Each commitment may be a good bet. Too many at once means that one bad month takes the lot.
+O: Ole Peters argues that averages over many parallel worlds mislead someone who has only one life to live through. Critics reply that ordinary utility theory already covers this. The dispute is about foundations. The advice "do not bet everything" survives either way.
+N: A bet wins 55 percent of the time at even odds. What fraction does Kelly recommend, in percent? | 10 | 0.2 | percent
+Y: 0.55 - 0.45 = 0.10.
+Q: Why can a series of good bets ruin you?
++ Losses multiply, so one large loss can wipe out many gains
+- The odds secretly change
+- Good bets do not exist
+Y: Lose half and you need to double what is left to get back.
+Q: You are not sure your 60 percent estimate is right. You should bet:
++ Less than Kelly says
+- Exactly what Kelly says
+- More, to make up for it
+Y: Overbetting costs more than underbetting, so uncertainty argues for less.
+K: Where in your life is too much staked on one thing going well?
+M: Money, identity, one relationship, one program. What would you still have after a loss?
+T: Run the widget at 20, 40 and 60 percent. Write one sentence about what surprised you.
+S: Kelly (1956), A new interpretation of information rate. Bell System Technical Journal, 35(4), 917-926
+S: Peters (2019), The ergodicity problem in economics. Nature Physics, 15, 1216-1221
+
+## commons | Dilemmas and commons | well
+G: Look for the agreement, not the villain.
+I: In a **prisoner's dilemma**, each person does better by defecting whatever the other does, and so both end up worse off. If the game is repeated, cooperation can pay. In Robert Axelrod's tournaments a simple strategy did very well: begin by cooperating, then do what the other did last.
+I: Garrett Hardin said that shared resources are doomed. Elinor Ostrom went and **looked**. She found irrigation systems, fisheries and forests that communities had managed for centuries, with clear boundaries, rules made by the users, monitoring, small penalties at first, and a cheap way to settle quarrels. She won a Nobel Prize for it.
+E: The shared kitchen is filthy. Hardin says people are selfish. Ostrom asks: who counts as a user, who made the rule, who would notice, and what happens the first time?
+O: Ostrom's cases are mostly small and local. The atmosphere has no village meeting.
+Q: What did Ostrom show?
++ Communities can manage commons under certain conditions
+- Commons always fail
+- Only governments can protect commons
+Y: She answered a theory by examining cases.
+Q: Which response to a first violation fits her findings?
++ A small penalty that grows if it is repeated
+- Expulsion
+- Ignoring it
+Y: Graduated sanctions protect both the rule and the relationship.
+K: Name a shared thing that is going badly around you. Which of Ostrom's conditions is missing?
+M: Boundaries, rules made by users, monitoring, graduated penalties, conflict resolution. Pick the one you could add.
+T: Propose one rule for one shared thing, and ask the other users to change it.
+S: Ostrom (1990), Governing the Commons. Cambridge University Press
+S: Axelrod (1984), The Evolution of Cooperation. Basic Books
+S: Prisoner's Dilemma, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/prisoner-dilemma/
+
+## ethics-lenses | Four questions to ask of any act | philosophical
+G: Find out which moral question you usually forget.
+I: **Consequences** (Mill): who is better or worse off? **Duty** (Kant): could I will that everyone did this, and am I using someone merely as a means? **Character** (Aristotle): what would a person of good judgment do here? **Justifiability** (Scanlon): could anyone affected reasonably object to the rule I am following?
+I: These are rivals as theories. As questions they are partners. Most people have a favorite and do not notice the one they never ask.
+E: A conservator considers overriding a refusal of medication. Consequences: what happens with and without it? Duty: is this person being treated as someone with ends of their own? Character: what would patience and courage look like here? Justifiability: could I explain this to them, later, face to face?
+O: When the answers conflict, no fifth theory settles it. And running a checklist can become a way to postpone the decision.
+Q: Which question belongs to Scanlon?
++ Could anyone affected reasonably reject the principle behind this?
+- Does it produce the most happiness?
+- Would a virtuous person do it?
+Y: He builds morality on what we can justify to one another.
+Q: "It worked out fine in the end" answers which question only?
++ Consequences
+- Duty
+- Character
+Y: It says nothing about whether anyone was used or deceived on the way.
+K: Take a decision you made about another person this year. Which of the four did you not ask?
+M: Ask it now. If the answer is uncomfortable, that is where the lesson is.
+T: Put all four questions to one decision you face this week. One line each.
+S: Deontological Ethics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/ethics-deontological/
+S: Scanlon (1998), What We Owe to Each Other. Harvard University Press
+
+## care-capability | Care and capability | philosophical
+G: Ask what a person can actually do and be.
+I: Nel Noddings begins ethics with a relationship, not a rule: one person attends to another, and the other **receives** it. If it is not received, something is unfinished, however good the intention was.
+I: Amartya Sen and Martha Nussbaum ask what people are really **able to do**. Two people may have the same bicycle, but one of them cannot walk. Equal resources, unequal capability. A right to vote with no way to reach the polls is a right on paper.
+E: "We offered services and she declined." Capability asks: could she have reached them, understood the form, and trusted the person at the desk?
+O: Who writes the list of capabilities? And care can smother. The one who cares may be the last to notice.
+Q: What does the capability approach measure?
++ What people are actually able to do and be
+- How much income they have
+- How satisfied they say they are
+Y: Income is a means, and people can adapt to very little and report that they are satisfied.
+Q: For Noddings, what completes an act of care?
++ That the other person receives it as care
+- That the intention was good
+- That it cost the carer something
+Y: This is why "I was only trying to help" does not finish the matter.
+K: When did your help fail to arrive as help? How did you find out?
+M: If you have never found out, consider whether anyone would have told you.
+T: Ask someone you support: "What do I do that helps, and what do I do that doesn't?"
+S: The Capability Approach, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/capability-approach/
+S: Noddings (1984), Caring. University of California Press
+
+## relational | Ubuntu and Indigenous relational ethics | philosophical
+G: Try on a self that begins with "we".
+I: A saying found in several southern African languages is often translated as "a person is a person through other persons". The philosopher Thaddeus Metz builds a moral theory on it: an act is right when it honors relationships in which people share a way of life and care for one another's good.
+I: Shawn Wilson, who is Opaskwayak Cree, describes research itself as a **relationship** with obligations: to people, to land and to ideas. Knowledge is not something you take away. You are answerable for it. Robin Wall Kimmerer, a Potawatomi botanist, writes of reciprocity with plants: take only what you need, and give something back.
+E: "What do I want from this degree?" and "To whom will I be answerable for what I learn?" lead to different choices of topic.
+O: A strong "we" can press down on those who do not fit. And these traditions are many, not one. A paragraph like this one flattens them, and reading the authors is the remedy.
+Q: What makes an act right on Metz's account?
++ It honors relationships of shared identity and mutual care
+- It gives the most people what they want
+- It follows an elder's instruction
+Y: He offers it as a philosophical theory, open to argument like any other.
+Q: What does Wilson mean by relational accountability?
++ Researchers owe something to those they learn with, and to what they learn
+- Researchers should have many contacts
+- All research should be done in groups
+Y: The obligation continues after the paper is finished.
+K: Whose knowledge have you built on without going back to them?
+M: Teachers, clients, communities, authors. What would going back look like?
+T: Thank one person by telling them exactly what you did with something they taught you.
+S: African Ethics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/african-ethics/
+S: Metz (2007), Toward an African moral theory. Journal of Political Philosophy, 15(3), 321-341
+S: Wilson (2008), Research Is Ceremony. Fernwood; Kimmerer (2013), Braiding Sweetgrass. Milkweed
+S: Truth and Reconciliation Commission of Canada, reports | https://nctr.ca/publications-and-reports/reports/
+C: johnson-wife
+
+## opportunity-cost | Opportunity cost and comparative advantage | philosophical
+G: Stop doing things just because you are good at them.
+I: The real cost of anything is **the best thing you gave up for it**. In 1850 Frédéric Bastiat wrote about a broken window: everyone sees the glazier's new work, and no one sees the shoes the shopkeeper will now not buy.
+I: **Comparative advantage** follows. Suppose you are better than your colleague at both writing and formatting, and far better at writing. Both of you gain if they do the formatting. What counts is not who is best, but who gives up least.
+E: "It is quicker if I do it myself" is often true for this one task and false for the week.
+O: The argument assumes that the gains are shared. In real trade, some people lose their work and are never repaid. And doing something you are bad at may be how you learn, or simply a joy.
+Q: Why should someone who is better at everything still hand some things over?
++ Their time costs most where they are most productive
+- To be polite
+- Because others will eventually be better
+Y: Each hour spent formatting is an hour of your best work not done.
+Q: What is the cost of a free evening event?
++ Whatever you would otherwise have done with the evening
+- Nothing
+- The travel
+Y: Free of charge is not free of cost.
+K: Which task do you keep because you do it well? What is it costing?
+M: Name the thing not getting done, not only the hours.
+T: Hand over or drop one task you are good at. Accept that it will be done differently.
+S: Bastiat (1850), What Is Seen and What Is Not Seen (free text) | https://www.econlib.org/library/Bastiat/basEss.html
+
+## externalities | Externalities | philosophical
+G: Look for the person who pays and is not in the room.
+I: An **externality** is a cost or benefit that falls on someone outside the deal. Arthur Pigou's remedy was to tax the harm, so that the price tells the truth. Ronald Coase replied that harm runs both ways: stopping the factory harms its workers. If bargaining were cheap, the parties could settle it themselves, whoever held the right.
+I: Bargaining is rarely cheap. That was Coase's deeper point: look at the costs of coming to an agreement.
+E: You take on one more project. You get the line on your resume. Your household gets the evenings. Were they at the table?
+O: Calling something an externality assumes we can put a price on it. Some harms should be forbidden, not taxed.
+Q: What makes a cost external?
++ It falls on someone who did not agree to the exchange
+- It is paid in another country
+- It is larger than expected
+Y: The decision looks cheap because someone else is carrying part of it.
+Q: What did Coase emphasize?
++ The cost of reaching an agreement
+- That pollution is harmless
+- That taxes never work
+Y: He is often quoted as if bargaining always solves things. He was explaining why it usually does not.
+K: Who pays for your overwork besides you? Have you asked them?
+M: Say what they pay in: hours, mood, meals, silence.
+T: Ask that person one question about it. Listen without explaining.
+S: Coase (1960), The problem of social cost. Journal of Law and Economics, 3, 1-44

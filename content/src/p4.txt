@@ -1,0 +1,266 @@
+# 4 | Other minds and other frames | What can you not see from where you stand? | paris
+## curse-knowledge | The curse of knowledge | well
+G: Remember what it was like not to know.
+I: Once you know something, you cannot easily imagine not knowing it. In an experiment with market traders, people with better information could not ignore it when predicting what less informed people would do, even when it cost them money.
+I: In a much-told study by Elizabeth Newton, people tapped the rhythm of well-known songs. They guessed that listeners would name about half. Listeners got about **2.5 percent**. The tappers could hear the tune in their heads.
+E: An expert's introduction reads "as is well known" just where the reader gets lost. The writer is hearing the melody. The page contains only taps.
+O: Newton's study is an unpublished 1990 dissertation, mostly known from other people's retellings. The trading experiment is the firmer evidence.
+Q: Why does expertise make teaching harder?
++ Experts can no longer feel which steps are missing
+- Experts dislike beginners
+- Experts know too many facts
+Y: The gaps are invisible from the inside. Only a learner can point to them.
+Q: What is the best remedy?
++ Have someone from the audience read it and say where they got lost
+- Try harder to imagine the reader
+- Add more detail everywhere
+Y: Imagining uses the same knowledge that causes the problem. Asking goes around it.
+K: What do you know so well that you have stopped explaining it?
+M: Look for abbreviations, names of systems and the reasons behind procedures. Ask someone new which one confused them.
+T: Give one page of your writing to someone outside your field. Ask them to mark the first place they had to reread.
+S: Camerer, Loewenstein & Weber (1989), The curse of knowledge in economic settings. Journal of Political Economy, 97(5), 1232-1254
+
+## transparency | Transparency, naive realism, false consensus | well
+G: Catch three quiet assumptions about what other people see.
+I: **Illusion of transparency**: we think our inner state shows more than it does. **Naive realism**: we think we see things as they are, so anyone who disagrees must be uninformed, irrational or biased. **False consensus**: we think more people agree with us than do.
+I: Together they produce a familiar scene. I am obviously upset, my reasons are obviously sound, and everyone else can surely see it. So your calm question sounds like an insult.
+E: Before a talk you are certain that your nerves are visible. In studies, speakers rated their own nervousness as far more obvious than their audiences did. Telling speakers about this gap helped them speak better.
+O: Some false consensus is sensible. If all you have is your own case, it is reasonable evidence about people like you. The error is in how far it is stretched.
+Q: Which is one of naive realism's three inferences about people who disagree?
++ They are biased
+- They are lying about their view
+- They may have seen something I missed
+Y: Uninformed, irrational or biased. The missing fourth option, "they see something I do not", is the one to add.
+Q: You are sure everyone noticed your mistake. The evidence says:
++ Probably far fewer did than you think
+- They did and are being polite
+- They noticed but forgot
+Y: Your attention was on it. Theirs was elsewhere.
+K: Recall a recent disagreement. Which of the three explanations did you reach for? What is the fourth?
+M: The fourth needs content: what might they have seen, from their position, that you did not?
+T: Tell one person how you are actually feeling about something you assumed they could see.
+S: Gilovich, Savitsky & Medvec (1998), The illusion of transparency. JPSP, 75(2), 332-346
+S: Ross, Greene & House (1977), The false consensus effect. J. Experimental Social Psychology, 13, 279-301
+C: leacock-career
+
+## attribution | The fundamental attribution error | mixed
+G: Ask what the situation was before deciding what the person is.
+I: When someone cuts in line, we think "rude". When we do it, we think "late for the train". Observers lean toward **character** and overlook **situation**. In a classic study, people judged an essay writer to hold the view expressed even when told that the writer had been assigned the side.
+E: A colleague gives a one-line answer. The character story is that they are cold. The situation story is that it is their ninth email in ten minutes. You usually have evidence for neither, and pick the first.
+O: The neat contrast between self and other is weaker than textbooks say. A 2006 meta-analysis by Bertram Malle found the actor-observer difference close to zero overall. And samples in East Asia gave more weight to situations.
+L: Judging character from constrained behavior is well shown. The broader self-versus-other claim is not.
+Q: In the essay study, what did people overlook?
++ That the writer had been told which side to argue
+- That the essay was badly written
+- That they disagreed with it
+Y: The situation fully explained the behavior, and they still inferred a belief.
+Q: Which part of the story is weakest?
++ That we explain ourselves and others in reliably opposite ways
+- That people infer character from limited behavior
+- That situations influence behavior
+Y: Malle's meta-analysis found little of that asymmetry overall.
+K: Whom have you filed under a trait? What situation would make a reasonable person act that way?
+M: One specific, plausible situation is enough. You do not have to believe it, only to see that you had ruled it out without evidence.
+T: Replace one trait word today ("lazy", "arrogant") with a description of what the person did and when.
+S: Jones & Harris (1967), The attribution of attitudes. J. Experimental Social Psychology, 3(1), 1-24
+S: Malle (2006), The actor-observer asymmetry. Psychological Bulletin, 132(6), 895-919
+S: Choi, Nisbett & Norenzayan (1999), Causal attribution across cultures. Psychological Bulletin, 125(1), 47-63
+
+## perspective-getting | Do not imagine, ask | well
+G: Swap your best skill, imagining, for a humbler one.
+I: Across 25 experiments, Tal Eyal, Mary Steffel and Nicholas Epley tested whether putting yourself in someone's shoes helps you know what they think. It did **not** make people more accurate, and sometimes made them less so, while leaving them more confident. What worked was asking.
+I: They call the alternative **perspective-getting**. If you are a thoughtful person, this one stings: careful imagining feels like respect and can work like a substitute for it.
+E: Rank what you think are a colleague's three biggest priorities. Then ask. Score yourself. The gap between your guess and the answer is what imagining alone would have cost you.
+O: Most of the evidence comes from one group of researchers. Imagining may still do other good things, such as making you kinder or more willing to ask.
+L: Consistent across 25 experiments from one research program. Independent replication is limited.
+Q: What does imagining someone's view reliably change?
++ Your confidence, more than your accuracy
+- Your accuracy
+- Their opinion of you
+Y: That combination is what makes it risky.
+Q: You want to know whether your partner minds the extra shift. Best move?
++ Ask them, and make it easy to say yes
+- Think hard about how they usually react
+- Ask a mutual friend
+Y: It has to be a real question. "You don't mind, do you?" already contains the answer.
+K: Whose view are you currently acting on without having asked?
+M: Name the person and the exact question you would ask. If you feel sure of the answer, write down your guess first.
+T: Use the "Ask one person" tool in the logbook. Write your guess, ask, then record how close you were.
+S: Eyal, Steffel & Epley (2018), Perspective mistaking. JPSP, 114(4), 547-571 | https://doi.org/10.1037/pspa0000115
+C: chekhov-misery melville-bartleby
+
+## horizons | Gadamer's fusion of horizons | philosophical
+G: Use your prejudices as a starting point, not a hiding place.
+I: Hans-Georg Gadamer says that nobody reads from nowhere. We come with **pre-judgments**, a horizon made by our history. That is not a defect to be removed. Without it we could not begin to understand. Understanding happens when your horizon and the other's meet and **both** move.
+E: You read an old text and find it obviously wrong. One response is to correct it. Gadamer's is to ask: what question was this an answer to? Often the question is one you have never asked.
+O: Jürgen Habermas replied that tradition can carry domination as well as meaning. Sometimes a horizon should be criticized, not joined.
+Q: What are pre-judgments, for Gadamer?
++ The conditions that let understanding begin
+- Errors that a careful reader removes
+- Insults to the text
+Y: You cannot discard them. You can put them at risk.
+Q: What is the sign that understanding has happened?
++ Something in your own view has moved too
+- You can summarize the other view
+- You both agree
+Y: If only the other side changed, that was persuasion.
+K: Think of a conversation that changed you. What did you bring to it that you no longer hold?
+M: Name the earlier belief in a sentence your former self would have agreed with.
+T: Read one page of something you would normally dismiss. Write the question it is trying to answer.
+S: Hans-Georg Gadamer, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/gadamer/
+C: montaigne-cannibals
+
+## standpoint | Standpoint epistemology | philosophical
+G: Know what position can show you, and what it cannot.
+I: Nancy Hartsock, Sandra Harding and Patricia Hill Collins argue that where you stand in society shapes what you can easily see. People with less power often have to understand both their own world and that of those above them. So starting research from **their** lives can reveal what others miss.
+I: Most of these writers do not say that the marginalized are automatically right. A standpoint is **achieved**, through shared work and reflection. It does not come free with an identity.
+E: A form asks for a permanent address. Its designers see a harmless field. A person without housing sees a locked door. Both have eyes. Only one had a reason to look.
+O: If two standpoints conflict, what decides between them? There is a risk of treating a group as having one mind, and of deferring to the speaker when the evidence should be examined.
+Q: What does "achieved" mean here?
++ It takes reflection and shared work, not identity alone
+- It is reserved for scholars
+- It must be proved in court
+Y: This answers the charge that the theory just grants authority to groups.
+Q: What is the hardest question for the theory?
++ How to decide when standpoints disagree
+- Whether society has any inequality
+- Whether women can do science
+Y: Good versions say: use them all as starting points, and then argue from evidence.
+K: What do you see from your position that the people above you usually miss? What might you miss from the same position?
+M: Answer both halves. The second is the harder one.
+T: Find a form, rule or email you wrote. Ask someone it applies to what it is like to receive it.
+S: Feminist Standpoint Theory, Internet Encyclopedia of Philosophy | https://iep.utm.edu/fem-stan/
+
+## thick-description | Thick description | philosophical
+G: Write what an act meant, not only what happened.
+I: A twitch and a wink are the same movement of an eyelid. One is an accident and the other a message. Clifford Geertz, borrowing from Gilbert Ryle, called the bare version **thin** and the version that includes meaning and context **thick**.
+E: Thin: "The client did not attend the third session." Thick: "The third session was moved to the building where he had been restrained last year." The first belongs on a form. The second might change what you do.
+O: Interpretations are hard to test. A beautiful thick description may tell you more about the writer than about the winker.
+Q: What does thick description add?
++ What the act meant to the people involved
+- More adjectives
+- More measurements
+Y: Length is not thickness.
+Q: What is the main risk?
++ A persuasive reading that nobody can check
+- It takes up too much space
+- It ignores culture
+Y: One protection is to take the interpretation back to the people described.
+K: Take one line you wrote about another person. What would make it thicker? How would you know you were right?
+M: The second question matters most. Name who could correct you.
+T: Rewrite one thin sentence from your notes as a thick one. Mark which parts are observed and which are inferred.
+S: Geertz (1973), The Interpretation of Cultures. Basic Books
+
+## weird | WEIRD psychology | well
+G: Ask "people where?" whenever you read "people".
+I: Joseph Henrich and colleagues pointed out that psychology had studied mostly people from **W**estern, **E**ducated, **I**ndustrialized, **R**ich, **D**emocratic societies, often undergraduates, and had written about "humans". On several measures, including some visual illusions and fairness games, those samples are unusual.
+E: This course has the same problem. Most experiments in paths 1 to 5 used students in North America and Europe. Paths 8 and 9 are here partly as a correction, but reading older texts from elsewhere is not the same as having data from elsewhere.
+O: Large multi-site projects have found that many effects vary little from place to place. "It is a WEIRD sample" is a question to ask, not a refutation.
+L: That samples are skewed is well established. How much it matters differs from effect to effect.
+Q: What is the best use of the WEIRD critique?
++ Ask whether this effect has been tested elsewhere
+- Reject any study done on students
+- Assume that cultures have nothing in common
+Y: Sometimes it travels and sometimes it does not. The point is to check.
+Q: What did many multi-site replications find?
++ Many effects varied little across samples
+- No effect held outside the West
+- Results were random
+Y: This tempers the critique without removing it.
+K: Which belief about "how people are" did you form from a narrow sample? Whose?
+M: Your family, your profession and your friends all count as samples.
+T: Take one study you like. Find who the participants were.
+S: Henrich, Heine & Norenzayan (2010), The weirdest people in the world? Behavioral and Brain Sciences, 33(2-3), 61-83
+
+## context | High and low context | mixed
+G: Use a weak theory for a good habit.
+I: Edward Hall suggested that in some settings most of the meaning is in the words (**low context**), and in others most of it is in who speaks, when, and what goes unsaid (**high context**).
+I: As a ranking of nations, this has little systematic data behind it. As a **question to ask of any group**, it is useful. A hospital ward, a family and a group of old friends all have rules about what must not be said aloud.
+E: "That might be difficult" can mean "let us solve it" or "no". If you come from a place where people say no when they mean no, you will hear an invitation.
+O: It is easily turned into a stereotype. Differences within a country are often larger than differences between countries.
+Q: How should this idea be used?
++ As a prompt to notice what is being left unsaid here
+- To predict how a person from a given country will speak
+- As a proven ranking of cultures
+Y: It is a noticing tool. The evidence does not support the tables.
+Q: "That might be difficult." What is the best response if you are unsure?
++ Ask an open question about what would make it possible
+- Take it as a yes with conditions
+- Take it as a no
+Y: Getting the perspective beats guessing it, here as elsewhere.
+K: Which group that you belong to is high context? What would a newcomer get wrong?
+M: Name one phrase and what it really means there.
+T: In one conversation today, listen for what is being avoided. Do not point it out.
+S: Hall (1976), Beyond Culture. Anchor
+
+## double-empathy | The double empathy problem | mixed
+G: Treat a breakdown between two people as belonging to both.
+I: Damian Milton proposed that when autistic and non-autistic people misunderstand each other, the difficulty runs **both ways**. It is not a deficit located in one of them. Each lacks insight into the other.
+I: An early study seemed to confirm it: stories passed along chains of all-autistic or all-non-autistic people survived equally well, and mixed chains did worse. A larger registered study in 2025, with 311 participants at three sites, "found no difference in information transfer" between matched and mixed chains. Rapport was another matter: it was higher in non-autistic chains, and generally higher when people knew each other's diagnosis.
+E: "He is a poor communicator" locates the problem in him. "We keep misreading each other" locates it between you, and gives you something to do.
+O: The core idea is philosophical and may be right even where one laboratory measure fails. But it should no longer be cited as proven by the information-transfer result.
+L: The moral point stands apart from the data. The specific information-transfer finding did not replicate.
+Q: What did the 2025 study find about passing on information?
++ No difference between matched and mixed chains
+- Mixed chains did much worse
+- Autistic chains did best
+Y: The earlier finding did not replicate in the larger study.
+Q: What did it find about rapport?
++ Knowing a partner's diagnosis was generally linked with better rapport
+- Diagnosis should be kept private
+- Rapport was the same everywhere
+Y: The effect was clear for the people receiving information and weaker for those giving it.
+K: Which relationship in your life do you describe as the other person's communication problem?
+M: Rewrite it with "we". Then name one thing you could change on your side.
+T: Ask someone you often misread: "How do you like to be told things?"
+S: Milton (2012), On the ontological status of autism. Disability & Society, 27(6), 883-887
+S: Crompton et al. (2020), Autistic peer-to-peer information transfer is highly effective. Autism, 24(7), 1704-1712
+S: Crompton et al. (2025), registered report. Nature Human Behaviour, 9, 1488-1500 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12283400/
+
+## involuntary-voices | Voices from the other side of the door | philosophical
+G: Hear about involuntary care from people who received it.
+I: Elizabeth Packard was committed by her husband in 1860 for disagreeing with him about religion. She wrote about it and helped to change the law. Judi Chamberlin's On Our Own (1978) argued for alternatives run by patients themselves and helped start a movement.
+I: In 1972 Robert Perske named the **dignity of risk**: protecting people from every possible harm also protects them from living. A life with no chance of failure is not a full human life.
+E: Two notes about one event. Staff: "Patient agitated, redirected." Patient: "I asked for the third time when I could call my daughter." Neither note is false. If you have read only the first kind, you have read half the record.
+O: Survivors who write books are not all survivors. Some people are glad, afterwards, that someone overrode them, and some did not live to say anything. No single voice stands for everyone.
+Q: What does "dignity of risk" claim?
++ Removing all risk also removes part of a human life
+- Risk is always good for people
+- Professionals should not intervene
+Y: It is a cost to be weighed. It does not forbid protection.
+Q: Why read first-person accounts if they are not representative?
++ They show what the official record leaves out
+- They prove that the system does not work
+- They are more accurate than records
+Y: They supply questions and missing facts. Frequency needs other evidence.
+K: In your own work or life, whose version of events is never written down?
+M: Name them, and name one place it could be recorded in their own words.
+T: Read ten pages of a first-person account. Note one claim that persuades you and one you would question.
+S: Chamberlin (1978), On Our Own. Hawthorn
+S: Perske (1972), The dignity of risk. Mental Retardation, 10(1), 24-27
+C: gilman-wallpaper dickinson-madness
+
+## coercion-debate | Autonomy and protection | philosophical
+G: Hold two good arguments at full strength at the same time.
+I: **For autonomy**: coercion destroys trust and drives people away from help. The test should be whether someone can make this decision, not what diagnosis they carry. Article 12 of the UN disability convention, as its committee reads it, calls for replacing substitute decision-making with support.
+I: **For protection**: illness can take away the very insight needed to accept help. Liberty without housing or treatment can be a polite word for abandonment. Critics such as Paul Appelbaum argue that an absolute ban would leave some people without any protection.
+I: California's SB 43 is a live case. It widened "gravely disabled" to include severe substance use disorder, and inability to provide for personal safety or necessary medical care. Los Angeles County began applying it in January 2026.
+E: Supporters point to people dying on the street "with their rights on". Opponents point to too few beds, to racial disparities and to the fear of being held. Each side is describing something real.
+O: Both arguments may be beside the point if there is no treatment to be compelled into or supported toward. A debate about rights can hide a shortage.
+L: I found no solid outcome data for SB 43 yet. Anyone who tells you it has worked, or failed, is ahead of the evidence.
+Q: What does the autonomy side say should decide?
++ Whether the person can make this particular decision
+- Whether the person has a diagnosis
+- Whether the family agrees
+Y: Capacity is specific to a decision and can change. A diagnosis is neither.
+Q: What can honestly be said about SB 43's results?
++ There is not yet enough evidence to judge
+- It has reduced deaths
+- It has failed
+Y: This is a good place to practice saying "we do not know yet".
+K: Write the best two sentences for the side you do not hold. Would someone on that side sign them?
+M: Apply the steelman test from path 3. If your version makes them sound naive or cruel, it did not pass.
+T: Write down what evidence, five years from now, would change your mind about this law.
+S: Los Angeles County Department of Mental Health, SB 43 | https://dmh.lacounty.gov/sb-43/
+S: UN Committee on the Rights of Persons with Disabilities (2014), General Comment No. 1
+S: Appelbaum (2019), Saving the UN Convention from itself. World Psychiatry, 18(1), 1-2

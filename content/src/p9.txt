@@ -1,0 +1,352 @@
+# 9 | South and East Asian thought | Skill, self, emptiness and the many-sided truth | bodhisattva
+## confucius-learning | Confucius on learning and names | philosophical
+G: Study as someone who intends to use it.
+I: The Analects begin with a pleasure: to learn something and then to **practice it at the right time**. Confucius gives his own life as a timetable. At fifteen he set his heart on learning. At thirty he stood firm. Only at seventy could he follow his heart's desire without overstepping. Self-mastery took him fifty-five years, and he is the success story.
+I: Asked what he would do first in government, he said that he would **set names right**. If names do not fit things, speech goes wrong, and then so does everything built on it.
+E: Call a cell a "calming room", and see what becomes possible. Call it a cell, and see what does not.
+O: Setting names right can serve whoever holds the pen: "a son should be a son." Mozi and the Daoists were quick to say that names can also be a cage.
+Q: What completes learning, in the first line of the Analects?
++ Practicing it at the right time
+- Passing an examination
+- Teaching it to many people
+Y: Study without use is not yet the pleasure he describes.
+Q: Why does he begin with names?
++ Speech and action built on wrong names go wrong
+- He loved dictionaries
+- Names are sacred
+Y: It is a theory of how institutions fail.
+K: What at work or at home is called by a gentler name than it deserves?
+M: Write the accurate name. Then ask who benefits from the gentle one.
+T: Use the accurate word once today.
+S: The Analects 1.1, 2.4 and 13.3, trans. Legge (free text) | https://www.gutenberg.org/ebooks/3330
+
+## mencius-xunzi | Are people good? Mencius and Xunzi | philosophical
+G: Decide what you are working with when you try to change.
+I: Mencius: imagine that you suddenly see a child about to fall into a well. You feel alarm at once, before any thought of reward. Everyone has such **sprouts** of goodness. They need tending and they can be trampled, but they are ours. In one story a man tugs at his seedlings to help them grow, and kills them.
+I: Xunzi: our nature is to want, and to fight when wants collide. Goodness is **made**, the way crooked wood is steamed and bent and dull metal is ground. That should not discourage us. It means that anyone can do it.
+E: You keep failing at a habit. Mencius asks what is trampling it. Xunzi asks where the steam press is. Try each for a week and see which was the better question.
+O: They may mean different things by "nature", so that the quarrel is partly about a word. Modern evidence shows that infants have both kindness and selfishness, which settles nothing.
+Q: What is the point of the child at the well?
++ Concern comes before calculation
+- Children are careless
+- We should be rewarded for good acts
+Y: What matters to Mencius is the first moment, not the rescue.
+Q: For Xunzi, what makes people good?
++ Deliberate effort, teachers and ritual
+- Trusting their feelings
+- Fear of punishment alone
+Y: Goodness is a human achievement, like pottery.
+K: When you try to improve, do you garden or do you carpenter? Which does this particular fault need?
+M: Give the fault and the tool. Perfectionists often tug at seedlings.
+T: Choose one thing you have been forcing. Leave it alone for a week and remove one thing that tramples it.
+S: Mencius 2A2 and 2A6; Xunzi, chapters 1 and 23
+S: Chinese Ethics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/ethics-chinese/
+
+## roles | A self made of relationships | philosophical
+G: See what "find yourself" leaves out.
+I: Henry Rosemont and Roger Ames read Confucius as saying that there is no bare individual underneath the roles. I am this person's child, that one's teacher, someone's friend, and I **am** the living of those. Growing means living them better.
+I: **Ritual**, li, is the everyday craft of doing so: how you greet, how you mourn, how you hand someone a cup. A gesture done with attention shapes the person who makes it.
+E: "Be yourself" gives no help at a funeral. A ritual does. You know where to stand and what to say, and the feeling has somewhere to go.
+O: What if the role is unjust? A wife's role, a servant's role? Confucians have an answer, that one should remonstrate, but history shows how often it went unheard.
+Q: On this view, what is the self?
++ The roles and relationships as they are lived
+- A soul inside the body
+- An illusion to be got rid of
+Y: Nothing is left over when the relationships are taken away, and that is not felt as a loss.
+Q: What does ritual do?
++ Gives feeling and respect a form, and trains the person
+- Pleases the gods
+- Wastes time
+Y: You can keep almost all of this with no belief in spirits.
+K: Which role do you perform on autopilot? What would it look like done well, for one day?
+M: Keep it small: how you answer the phone, how you come home.
+T: Do one greeting today with full attention.
+S: Rosemont & Ames (2016), Confucian Role Ethics. V&R Unipress
+
+## mozi | Mozi: care without favorites | philosophical
+G: Meet the consequentialist who came two thousand years before Mill.
+I: Mozi, who seems to have come from among craftsmen, thought the Confucians had it backward. The world's harm comes from **partiality**: my family, my city, my state. He asked for impartial care, and he judged everything by its results: order, wealth and population. He opposed lavish funerals and wars of attack, and his followers traveled to defend besieged towns.
+I: His best argument: suppose you are going on a long journey and must leave your parents with someone. Do you choose a friend who treats others' parents as his own, or one who does not?
+E: You approve of impartiality in judges, nurses and airlines. You would be hurt to find it in your mother.
+O: Mencius replied that to care for a stranger's father as for your own is to have no father. And the traveler may only want a friend who is partial to **him**.
+Q: What does Mozi see as the root of disorder?
++ Partiality toward one's own
+- Lack of ritual
+- Weak rulers
+Y: War, theft and corruption are all, for him, forms of "mine first".
+Q: What does the traveler's story try to show?
++ Even partial people want others to be impartial
+- Travel is dangerous
+- Friends cannot be trusted
+Y: He turns self-interest against partiality.
+K: For whom do you make exceptions that you would not allow others to make? Are they justified?
+M: Some are. Say why in a way that a stranger could accept.
+T: Do one thing this week for someone who has no claim on you.
+S: Mohism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/mohism/
+
+## laozi | Laozi on enough | philosophical
+G: Consider that the next improvement might be to stop.
+I: The Daodejing was written for rulers and has been read by everyone else. It says that a pot is useful because of its **emptiness**. Whoever knows when to stop is safe from danger. Knowing others is clever, and knowing yourself is clear. Overcoming others takes force, and overcoming yourself takes strength.
+I: **Wu wei**, often translated as non-action, is closer to not forcing: acting so well fitted to the situation that no push shows. Water does it. It yields to everything and wears down stone.
+E: You have rewritten the paragraph four times and it is getting worse. Chapter 9: a blade sharpened again and again does not keep its edge.
+O: "Do not force" is easy advice for those already on the winning side. And the book also recommends keeping people simple and without much knowledge, which should worry you.
+Q: What is the closest meaning of wu wei?
++ Acting without forcing
+- Doing nothing
+- Following orders
+Y: The sage in the book gets a great deal done.
+Q: What does the pot illustrate?
++ What is left empty is what makes a thing useful
+- Clay is valuable
+- Simple objects are best
+Y: Apply it to a calendar.
+K: Where are you sharpening a blade that is already sharp?
+M: The first path asked this with numbers. Does the image change anything that the numbers did not?
+T: Leave one hour empty this week and defend it.
+S: The Tao Teh King, trans. Legge (free text) | https://www.gutenberg.org/ebooks/216
+C: laozi oldtrees
+
+## cook-ding | The cook who never sharpened his knife | philosophical
+G: Study what mastery looks like from inside.
+I: In the Zhuangzi, a cook carves an ox for a prince. His knife moves as if to music. He explains: at first I saw nothing but whole oxen. After three years I no longer saw the whole. Now I work with something other than my eyes and follow the **spaces that are already there**. An ordinary cook changes his knife every month because he hacks. Mine is nineteen years old, and its edge is new.
+I: The part that people forget comes next. When he reaches a difficult place he **slows down**, looks and moves the blade very slightly. Mastery includes knowing where it is hard.
+I: "Excellent", says the prince. "From this cook I have learned how to care for my life."
+E: A good interviewer does this. No force; long practice; a pause just where someone less experienced would push.
+O: The story leaves out the first three years. And the ox might have another view. The Zhuangzi would probably enjoy both objections.
+Q: Why does the knife stay sharp?
++ He moves through the gaps and not through bone
+- It is made of better metal
+- He sharpens it every night
+Y: The wear comes from forcing.
+Q: What does the cook do at a difficult joint?
++ He slows down and pays close attention
+- He speeds up to get through
+- He asks for help
+Y: Ease in most places is what makes care possible in the hard ones.
+K: Where in your work are you hacking? Where might the gap be?
+M: The gap is often a question that nobody has asked yet, or a person who already wants what you want.
+T: In one difficult task today, find the hardest point first. Slow down only there.
+S: Zhuangzi, chapter 3, trans. Giles (free text) | https://www.gutenberg.org/ebooks/59709
+C: zhuangzi
+
+## zhuangzi-perspective | Three in the morning | philosophical
+G: Hold your point of view as a point of view.
+I: A keeper tells his monkeys that they will get three chestnuts in the morning and four at night. They are furious. Very well, he says, four in the morning and three at night. They are delighted. Nothing has changed, and the keeper did not argue. He **went along** with how they saw it.
+I: Zhuangzi suspects that many of our quarrels are like this. "This" and "that" depend on where you stand. He dreamed that he was a butterfly, happy, knowing nothing of Zhuangzi. He woke, and could not tell whether he was a man who had dreamed of being a butterfly or a butterfly now dreaming that it was a man.
+E: Two people fight about whether the meeting is "optional" or "recommended". Count the chestnuts.
+O: If every view is only a view, so is that one. And some disputes are not about the same seven chestnuts. Injustice is not a matter of perspective to the person who goes hungry.
+Q: What does the keeper do well?
++ He changes the framing and gives up nothing real
+- He deceives the monkeys about the total
+- He gives them more
+Y: The total is seven both times. He does not need to be right about the order.
+Q: What is the weakness of saying "it all depends on perspective"?
++ It applies to itself, and some differences are real
+- It is too difficult to understand
+- It is a modern idea
+Y: The Zhuangzi knows this and keeps laughing at its own claims.
+K: Which current disagreement of yours is seven chestnuts either way?
+M: If you find one, give in today. If you cannot find one, look again.
+T: Give someone their four in the morning.
+S: Zhuangzi, chapter 2, trans. Giles (free text) | https://www.gutenberg.org/ebooks/59709
+S: Daoism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/daoism/
+C: zhuangzi
+
+## no-self | Looking for the self | philosophical
+G: Look for the thing you have been trying to improve.
+I: An early Buddhist text examines a person piece by piece: body, feeling, perception, habits, consciousness. Each one changes. Each one often does what we do not want. If it were truly mine, I could order it to be so. So of each: **this is not mine, this is not what I am.** In a later dialogue a monk asks a king about his chariot. Is it the wheels? The axle? The pole? "Chariot" is a useful name for parts working together. So is "I".
+I: David Hume looked inward in 18th-century Scotland and reported the same. He found perceptions, and never a perceiver.
+I: What follows is practical. "I am an anxious person" is a statement about a thing. "Anxiety is here" is a statement about weather.
+E: "I'm just not a math person." Which of the five is that? When did you last look?
+O: Who is doing the looking? And if there is no self, who is responsible for the promise I made last year? Buddhist philosophers have worked on both questions for two thousand years.
+Q: What does the chariot show?
++ A name can be useful without there being a separate thing behind it
+- Chariots do not exist
+- The king is ignorant
+Y: He did arrive in it. The point concerns what the word refers to.
+Q: How does this differ from "you do not exist"?
++ It denies a fixed owner and not the changing person
+- It does not differ
+- It says that only the mind exists
+Y: There is a process that is real enough to be kind or cruel.
+K: Take a sentence that starts "I'm the kind of person who..." When was it last untrue?
+M: One exception is enough to turn an essence into a tendency.
+T: For one day, say "there is irritation" in place of "I am irritated". Notice what changes and what does not.
+S: Anattalakkhana Sutta, SN 22.59, trans. Sujato | https://suttacentral.net/sn22.59/en/sujato
+S: The Questions of King Milinda; Hume, A Treatise of Human Nature 1.4.6
+C: dhammapada
+
+## second-arrow | The second arrow | philosophical
+G: Find the part of the pain that you are adding.
+I: A discourse of the Buddha describes a person hit by an arrow who is then hit by a **second**. The first is pain, and everyone receives it. The second is what we do next: why me, it always happens, I should not feel this. The first arrow often cannot be avoided. The second is our own archery.
+I: This is not a claim that pain is an illusion or that you brought it on yourself. It divides the problem into the part that needs treatment or time, and the part that is still being shot.
+E: You sleep badly. First arrow: you are tired. Second arrow: by 7 a.m. you have decided that the day is ruined and that you have no discipline.
+O: Used on other people, it is cruel: "you are choosing to suffer." Aim it only at yourself. And some second arrows are fired by others: stigma, disbelief and bad policy.
+Q: Which is a second arrow?
++ "I should be over this by now"
+- A broken wrist
+- Missing a friend who has died
+Y: The other two are first arrows. "Should" is the usual sign of the second.
+Q: How should this teaching not be used?
++ To tell someone else that their suffering is optional
+- To examine your own reactions
+- In times of illness
+Y: It is a tool for the first person.
+K: Take one pain from this week. Write the first arrow in one sentence. Then list the second ones.
+M: The first should be short and dull. The others are usually interesting, and that is how you can tell.
+T: When something goes wrong today, say only the first sentence.
+S: Sallatha Sutta, SN 36.6, trans. Sujato | https://suttacentral.net/sn36.6/en/sujato
+
+## nagarjuna | Nagarjuna: nothing stands alone | philosophical
+G: Take one certainty apart without falling into "nothing matters".
+I: Nagarjuna, in about the second century, argued that everything is **empty**. He did not mean that it is nothing. He meant that it is empty of a nature of its own. A thing is what it is through causes, parts, and other things it is compared with. There is no "long" without a "short", and no teacher without a student.
+I: He then turned this on his own teaching. **Emptiness is empty too.** It is not a hidden reality behind the world. Someone who makes a theory of it, he says, is beyond cure, like a patient who swallows the medicine and cannot get rid of it.
+E: "I'm the reliable one" needs someone who is not. If they began to turn up on time, who would you be?
+O: If all claims are empty, is this one true? He answers that he has no thesis of his own to defend. Philosophers still disagree about whether that is deep or a dodge.
+Q: What does "empty" mean here?
++ Without an independent nature of its own
+- Not existing
+- Without value
+Y: Because things are empty, they can change. That is good news.
+Q: Why say that emptiness is itself empty?
++ So that it is not turned into a new absolute
+- To confuse his opponents
+- Because he changed his mind
+Y: The method is applied to itself, which few methods survive.
+K: Which of your identities depends on someone else being its opposite?
+M: Helper, clever one, strong one, outsider. What would the other person gain if you let go of it?
+T: Name one thing you rely on that relies on you. Tell them.
+S: Nāgārjuna, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/nagarjuna/
+
+## many-sidedness | The many-sided truth | philosophical
+G: Put "in some respect" in front of a strong opinion.
+I: Jain philosophers in India taught **anekantavada**: real things have endless aspects, and any statement catches only some of them. So a careful speaker adds **syat**, "in some respect". In some respect the pot exists (as clay, here, now). In some respect it does not (as cloth, there, tomorrow).
+I: You know the story of the blind men and the elephant: a wall, a rope, a tree. It was told by Jains, Buddhists, Hindus and Sufis. Its lesson is not that everyone is right. It is that each is **right about a part** and wrong about the whole.
+E: "The program failed." In what respect? It cost too much. Attendance rose. Staff left. "In some respect" does not soften the sentence. It makes you finish it.
+O: The person telling the story can see the whole elephant. Who is in that position in real life? And some statements are simply false in every respect.
+Q: What does adding "in some respect" require of you?
++ To say in which respect
+- To agree with everyone
+- To avoid making claims
+Y: It is a demand for precision that passes for modesty.
+Q: What is the hidden problem in the elephant story?
++ The narrator claims a view that no one inside the story has
+- Elephants are not like ropes
+- The men are unkind
+Y: Whoever tells it is usually claiming to be the one who can see.
+K: Take your most confident opinion about a person or an institution. In what respect is the opposite true?
+M: If you can find none at all, you are holding the tail.
+T: Add "in some respect", and finish the sentence, three times today.
+S: Jain Philosophy, Internet Encyclopedia of Philosophy | https://iep.utm.edu/jain/
+
+## carvaka-nyaya | How do you know? India's skeptics and logicians | philosophical
+G: List your sources of knowledge and ask what each is good for.
+I: Indian philosophers argued for centuries over the **pramanas**, the legitimate ways of knowing. The Nyaya school accepted four: perception, inference, comparison and the word of a reliable person. They wrote manuals of debate that also list the ways of cheating.
+I: The **Carvaka** materialists accepted one, perception. No afterlife, no karma, no use for priests. As for inference: you have seen smoke with fire a thousand times. How do you know about the next time? Hume asked it in Scotland two thousand years later.
+E: How do you know that your birthday is your birthday? You were there, but your perception was not at its best. Almost everything you know came from the fourth source.
+O: To claim that inference is unreliable, the Carvakas had to infer. And we know them mostly through opponents who quoted them in order to refute them. Imagine being remembered only by the people who disliked you.
+Q: What was the Carvaka argument against inference?
++ No number of past cases guarantees the next
+- Smoke is not real
+- Logic is impolite
+Y: It is the problem of induction.
+Q: Why be careful about what we "know" of the Carvakas?
++ Most of it comes from their opponents
+- They wrote in code
+- They were invented recently
+Y: Apply it to anyone you know only through their critics.
+K: Take one belief that matters to you. Which source does it rest on: seeing, inferring, comparing or being told?
+M: If it is "being told", describe the teller as you would to a jury.
+T: Pick three things you said today. Label each one's source.
+S: Epistemology in Classical Indian Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/epistemology-india/
+S: Lokāyata/Cārvāka, Internet Encyclopedia of Philosophy | https://iep.utm.edu/indmat/
+
+## gita-ambedkar | The Gita and its critic | philosophical
+G: Learn to work without the reward, and ask who profits from that lesson.
+I: On a battlefield, Arjuna sees his teachers and cousins on the other side and puts down his bow. Krishna's answer fills the Bhagavad Gita. Its most quoted idea is this: you have a right to the action, never to its **fruits**. Do the work fully and let go of the result. Gandhi lived by it and read the war as an inner one.
+I: **B. R. Ambedkar**, born into a caste treated as untouchable, trained as an economist and a lawyer and later the chief drafter of India's constitution, read the same book and saw something else: a philosophical defense of war and caste. Everyone is told to do the duty of their birth and not to ask what comes of it.
+E: "Focus on the process, not the outcome" is good advice from a coach. From someone who sets your wages, listen again.
+O: Defenders say that the Gita speaks of a person's nature, not of birth, and that Ambedkar was answering its later uses. He would answer that people live under the uses.
+Q: What does acting without the fruits mean?
++ Working fully without staking yourself on the result
+- Not caring how well you work
+- Working without pay
+Y: Compare Epictetus, and the lesson on contingent self-worth.
+Q: What was Ambedkar's objection?
++ It gives injustice a philosophical defense
+- It is badly written
+- It is too long
+Y: He asked what a text does to the people at the bottom of the order it blesses.
+K: Where has "just do your duty" helped you? Where has it helped someone else at your expense?
+M: Both halves, please. The skill is telling the two apart.
+T: Do one piece of work today and do not check how it was received.
+S: The Bhagavad Gita 2.47, in Arnold's verse translation (free text) | https://www.gutenberg.org/ebooks/2388
+S: Ambedkar (1936), Annihilation of Caste; and his essays on the Gita
+C: nataraja
+
+## knowing-doing | Wang Yangming: to know is to act | philosophical
+G: Close the gap that this whole course could hide in.
+I: Wang Yangming was a general, an official and the most influential Confucian of the Ming dynasty. As a young man he sat for seven days in front of some bamboo, trying to understand its principle by looking hard. He fell ill. He came to think that he had been searching in the wrong place.
+I: His teaching: **knowledge and action are one**. A person who knows that they should respect their parents and does not do it does not yet know it. When you smell something foul, you do not first recognize it and then decide to dislike it.
+E: You can explain the planning fallacy. You have just told someone "Friday". On Wang's view, you can recite the planning fallacy.
+O: Weakness of will seems real: we often do know better. Wang would say that we have a word for something we have not yet understood. Is that insight, or only a new definition?
+Q: What would Wang say to "I know I should rest, but I don't"?
++ Then you do not yet know it
+- Try harder
+- Knowledge is enough
+Y: Real knowing already includes the beginning of doing.
+Q: What did the bamboo episode teach him?
++ That staring at things from outside was not the way to understanding
+- That bamboo is poisonous
+- That nature has no order
+Y: Whether he was fair to the method he was testing is another question.
+K: List three things from this course that you can explain and have not done. Which will you do before tomorrow night?
+M: By Wang's standard, only the third column counts.
+T: Do that one thing. Then come back and mark this lesson.
+S: Wang Yangming, Instructions for Practical Living
+S: Wang Yangming, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/wang-yangming/
+
+## impermanence | The beauty of what does not last | philosophical
+G: Let something be unfinished, worn or over.
+I: Around 1330 the monk Kenko wrote that we should not look at the cherry blossoms only in full bloom, or at the moon only in a clear sky. Branches about to flower and gardens strewn with fallen petals are more worth our attention. If we lived forever, he thought, things would lose their power to **move** us.
+I: Japanese has a word, mono no aware, for the feeling that rises when beauty and passing are seen together. **Wabi** and **sabi** came to name a taste for the plain, the irregular and the weathered. The tea bowl that a master valued most might be a rough one.
+E: A mended cup on your shelf. You reach for it before the new ones, and you could not write a rubric for why.
+O: Much of what is sold in English as "Japanese wisdom" was simplified for export. Kintsugi as a therapy is recent. And a taste for poverty is easiest for people who have a choice. The tea masters served warlords.
+Q: What does Kenko value in a garden of fallen petals?
++ That it lets us feel time passing
+- That it is easy to clean
+- That it is perfect
+Y: The loss belongs to the beauty.
+Q: Which claim deserves the most caution?
++ That kintsugi is an ancient philosophy of healing
+- That Kenko wrote in the 14th century
+- That some tea bowls are irregular
+Y: The repair technique is old. The self-help lesson is mostly modern.
+K: What are you keeping perfect that would be better used?
+M: A notebook, a room, a relationship, a draft.
+T: Use the good thing today.
+S: Kenko, Essays in Idleness (Tsurezuregusa), section 137
+S: Okakura (1906), The Book of Tea (free text) | https://www.gutenberg.org/ebooks/769
+C: wave zentime
+
+## bai-juyi | Bai Juyi: say it plainly | philosophical
+G: Write one true sentence that anyone could follow.
+I: Bai Juyi was a high official in Tang China and wrote nearly three thousand poems. A later story says that he read them to an old woman and changed whatever she could not follow. Whether or not that is true, it suits him. He wrote about taxes, hunger, his thinning hair and his daughter, Golden Bells, who died at three.
+I: Read the two poems about her in the library. In the first she is one, and he complains, smiling, that his retirement will have to wait. In the second he has reasoned the grief away. Then he meets her old nurse on the road. The poem **stops there**. It does not explain.
+E: "This loss has been a challenging experience from which I have learned a great deal." Or: "This morning I met her nurse."
+O: Plainness is a style too, and he chose it with care. And his poems of protest did not stop him from holding office.
+Q: What does the second poem show about reasoning grief away?
++ It worked until one small encounter
+- It works completely
+- It is wrong to try
+Y: Compare the lesson on intellectualization. He makes the case in a single line.
+Q: Why does the poem end with the nurse?
++ The fact carries the feeling without comment
+- The rest was lost
+- He was interrupted
+Y: Restraint trusts the reader.
+K: Write about something that hurt, in three plain sentences. No reasons, and no lesson at the end.
+M: If the third sentence begins to teach, cut it.
+T: Take a paragraph you have written for work. Say it so that someone outside your field could follow it at first hearing.
+S: Waley (1918), A Hundred and Seventy Chinese Poems (free text) | https://www.gutenberg.org/ebooks/42290
+C: bai-juyi

@@ -1,0 +1,33 @@
+// Turns content/src into content/*.json and checks it. Run: node tools/build.mjs
+import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+import library from '../content/src/library.mjs'; import challenges from '../content/src/challenges.mjs'; import mirror from '../content/src/mirror.mjs';
+const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'), src=path.join(root,'content/src'); const errs=[];
+const LABEL=new Set(['well','mixed','failed','philosophical']), paths=[], lessons=[];
+for(const n of [1,2,3,4,5,7,8,9,10]){
+  const f=path.join(src,`p${n}.txt`); let L=null,Q=null,p=null;
+  for(const [i,raw] of fs.readFileSync(f,'utf8').split('\n').entries()){
+    const l=raw.trimEnd(), at=`p${n}:${i+1}`; if(!l) continue;
+    if(/[—–]/.test(l)) errs.push(at+' has a dash');
+    if(l.startsWith('# ')){const [num,title,about,img]=l.slice(2).split(' | ');p={n:+num,title,about,img,lessons:[]};paths.push(p);continue}
+    if(l.startsWith('## ')){const [id,title,label]=l.slice(3).split(' | ');if(!LABEL.has(label))errs.push(at+' label '+label);L={id,path:p.n,title,label,idea:[],q:[],src:[],see:[]};Q=null;lessons.push(L);p.lessons.push(id);continue}
+    const k=l[0], v=l.slice(l[1]===':'?2:1).trim();
+    if('+-'.includes(k)&&l[1]===' '){ if(!Q||!Q.o){errs.push(at+' stray option');continue} if(k==='+')Q.a=Q.o.length; Q.o.push(v); continue }
+    if(l[1]!==':'){errs.push(at+' unparsed: '+l.slice(0,40));continue}
+    if(k==='G')L.goal=v; else if(k==='I')L.idea.push(v); else if(k==='O')L.objection=v; else if(k==='E')L.example=v; else if(k==='L')L.note=v; else if(k==='T')L.apply=v; else if(k==='K')L.open=v; else if(k==='M')L.model=v; else if(k==='W')L.widget=v;
+    else if(k==='C')L.see=v.split(' '); else if(k==='S'){const [t,u]=v.split(' | ');L.src.push(u?{t,u}:{t})}
+    else if(k==='Q'){Q={q:v,o:[]};L.q.push(Q)} else if(k==='N'){const [q,a,tol,unit]=v.split(' | ').map(s=>s.trim());Q={q:q.replace(/\s*\|\s*$/,''),n:+a,tol:+tol.replace('|',''),unit:(unit||'').replace('|','').trim()};L.q.push(Q)} else if(k==='Y')Q.why=v; else errs.push(at+' key '+k);
+  }
+}
+const ids=new Set(lessons.map(l=>l.id)), lib=new Set(library.map(x=>x.id)); if(ids.size!==lessons.length)errs.push('duplicate lesson ids');
+for(const l of lessons){ for(const f of ['goal','objection','example','open','model','apply'])if(!l[f])errs.push(`${l.id} missing ${f}`); if(l.q.length<2)errs.push(l.id+' has too few questions'); if(!l.src.length)errs.push(l.id+' no source');
+  for(const q of l.q){ if(!q.why)errs.push(l.id+' no why: '+q.q); if(q.o&&(q.a==null||q.o.length<3))errs.push(l.id+' options: '+q.q); if(q.n!==undefined&&(!isFinite(q.n)||!isFinite(q.tol)))errs.push(l.id+' number: '+q.q)}
+  for(const s of l.see)if(!lib.has(s))errs.push(`${l.id} see ${s}`)}
+for(const x of library){ if(x.kind==='read'){const f=path.join(root,'content/readings',x.id+'.json'); if(!fs.existsSync(f))errs.push('no reading '+x.id); else {const r=JSON.parse(fs.readFileSync(f));x.words=r.words;x.link=r.source;x.min=Math.max(1,Math.round(r.words/220))}} if(x.kind==='look'&&!fs.existsSync(path.join(root,'img',x.id+'.jpg')))errs.push('no image '+x.id); }
+for(const h of mirror.habits)for(const g of h.go)if(!ids.has(g))errs.push('mirror '+g); for(const v of mirror.views)if(!ids.has(v[2]))errs.push('view '+v[2]); for(const g of mirror.gap)if(!ids.has(g))errs.push('gap '+g);
+if(/[—–]/.test(JSON.stringify([library,challenges,mirror])))errs.push('dash in library/challenges/mirror');
+const w=(f,d)=>fs.writeFileSync(path.join(root,'content',f),JSON.stringify(d));
+paths.sort((a,b)=>a.n-b.n); w('course.json',{paths,lessons}); w('library.json',library); w('challenges.json',challenges); w('mirror.json',mirror);
+// The connector is public, so it gets the course and never the Mirror page.
+const readings=Object.fromEntries(library.filter(x=>x.kind==='read').map(x=>[x.id,JSON.parse(fs.readFileSync(path.join(root,'content/readings',x.id+'.json')))]));
+fs.mkdirSync(path.join(root,'mcp/generated'),{recursive:true}); fs.writeFileSync(path.join(root,'mcp/generated/content.json'),JSON.stringify({paths,lessons,library,challenges,readings}));
+console.log(`${paths.length} paths, ${lessons.length} lessons, ${lessons.reduce((n,l)=>n+l.q.length,0)} questions, ${library.length} library items, ${challenges.length} challenges`); if(errs.length){console.log(errs.join('\n'));process.exit(1)}

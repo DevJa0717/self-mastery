@@ -1,0 +1,253 @@
+# 1 | Enough | When is good work finished, and who is it for? | harvesters
+## marginal-returns | Diminishing marginal returns | philosophical
+G: Find the point where another hour stops earning its place.
+I: The first hours on a piece of work usually buy the most. After the main gains are captured, each extra hour buys less. The question is never "would more help?" because more nearly always helps a little. The question is **"does this hour help more here than in its next-best use?"**
+I: That reframing matters because perfectionism hides inside true statements. "The paper would be better with another section" can be true and still be a bad reason to write it.
+E: A paper is graded on 100 points. Pages 1 to 15 take 10 hours and capture about 90 of them: 9 points an hour. Pages 16 to 43 take 14 more hours and add 2 points: about 0.14 an hour. The second block costs more time than the first and buys one sixty-third as much per hour.
+O: Some outputs are thresholds or contests. In a job talk, a grant or a safety check, the last increment can be the one that decides it. The skill is telling these cases apart from the ordinary ones, not always stopping early.
+L: This is a standard result of economic reasoning, not an experimental finding. Your own curve has to be measured.
+Q: You could spend tonight polishing a section worth about 1 more point, or start a different assignment worth about 8 points for the same time. Marginal thinking says:
++ Start the other assignment, because the next hour is worth more there
+- Polish, because finishing one thing properly comes first
+- Split the time evenly, because both have value
+Y: Compare the value of the next hour, not the total value of each project or how close each feels to finished.
+Q: Which case is the best exception to "stop when returns flatten"?
++ A competition where only the top entry is funded
+- A weekly reflection marked complete or incomplete
+- A long report read by one busy manager
+Y: In a winner-take-all contest the last small gain can decide the whole outcome.
+N: Pages 1 to 15 earn 90 points in 10 hours. Pages 16 to 43 earn 2 points in 14 hours. How many points per hour does the second block earn? | 0.143 | 0.02 | points per hour
+Y: 2 divided by 14 is about 0.14, against 9 for the first block.
+K: For something you are working on now, where does value per hour fall below your next-best use of the hour?
+M: A strong answer names a specific task, a specific point in it (a section, a draft number, an hour), and what the hour would otherwise do. "When it feels done" is not a location.
+T: Take one current assignment. List its sections, the credit each can earn and the hours each will take. Mark the row where points per hour drop below your next-best task. That row is your stopping point.
+S: CORE Econ, The Economy (free textbook) | https://www.core-econ.org
+C: tolstoy-land
+
+## satisficing | Satisficing and maximizing | mixed
+G: Decide what "good enough" means before you start, not when you are tired.
+I: Herbert Simon pointed out that real people cannot search every option, so they search until something meets an **aspiration level**. He called this satisficing. A maximizer keeps going until sure that nothing better exists, which is a test no finite search can pass.
+I: Satisficing is not laziness. The bar can be very high. What makes it satisficing is that the bar is set in advance and passing it ends the search.
+E: Two rules for a talk. "Include every relevant point" has no end, because relevance never runs out. "Stop when the three rubric criteria are met within 15 minutes" can be finished on a Tuesday.
+O: The popular claim that maximizers are unhappier is shaky. Schwartz and colleagues reported it in 2002. Diab, Gillespie and Highhouse (2008) used a cleaner scale and found maximizers about as happy as satisficers. Later work suggests that difficulty deciding and endless searching carry the cost, not high standards.
+L: The concept is solid. The happiness claim depends on which part of maximizing a scale measures.
+Q: What makes a rule a satisficing rule?
++ It states a bar in advance and ends the search when the bar is met
+- It accepts lower quality in exchange for speed
+- It picks the first option available
+Y: The bar can be demanding. The defining feature is a stopping condition fixed beforehand.
+Q: Why does "maximizers are unhappier" depend on the scale used?
++ Scales mix high standards with indecision, and mainly the second tracks distress
+- Happiness cannot be measured at all
+- Maximizers refuse to answer honestly
+Y: Separate the facets and most of the link to lower well-being sits with difficulty deciding and repeated searching.
+Q: Which is a usable aspiration level for a script?
++ Covers the three required criteria and runs under 15 minutes when read aloud
+- As complete as I can make it
+- Better than last time
+Y: Only the first can be checked by someone else and answered yes or no.
+K: Write an aspiration level for your next deliverable. Could a stranger tell whether you had met it?
+M: It should have two or three checkable conditions and a time or length limit. If it includes "thorough", "comprehensive" or "strong", replace that word with what a reader would see.
+T: Write the stopping rule for your next piece of work at the top of the file before you write anything else. When it is met, stop and log the time.
+S: Simon (1956), Rational choice and the structure of the environment. Psychological Review, 63(2), 129-138
+S: Diab, Gillespie & Highhouse (2008), Are maximizers really unhappy? Judgment and Decision Making, 3(5), 364-370 | https://www.sas.upenn.edu/~baron/journal/8320/jdm8320.html
+S: Schwartz et al. (2002), Maximizing versus satisficing. JPSP, 83(5), 1178-1197
+
+## optimal-stopping | Optimal stopping | philosophical
+W: secretary
+G: Learn why looking longer eventually makes your choice worse.
+I: Imagine options arriving one at a time in random order. You must accept or reject each on the spot, with no going back, and you want the single best. The best strategy is to look at about the first **37 percent** without choosing, then take the first option that beats everything you have seen.
+I: Followed perfectly, this finds the very best option only about 37 percent of the time, and nothing does better. Even ideal searching usually misses the best. That is a fact about the problem, not a flaw in the searcher.
+E: With 10 possible editing passes, looking at the first 3 and then taking the next one that beats them succeeds 39.9 percent of the time. Looking at 4 gives 39.8 percent, so the choice barely matters. Looking at 7 drops it well below that: the best option has often already gone by.
+O: Real life is usually kinder. You can go back to an earlier draft, each look costs something, and second best is often fine. All three push toward looking **less** than 37 percent.
+L: This is a theorem, true given its assumptions. Applying it to life is a judgment.
+Q: In the classic problem with many options, what share should you look at before being willing to choose?
++ About 37 percent
+- About 10 percent
+- About 50 percent
+Y: The threshold approaches 1/e, about 0.368.
+Q: If searching costs time and "good enough" counts as success, the looking phase should be:
++ Shorter than 37 percent
+- Longer than 37 percent
+- Exactly 37 percent
+Y: Search costs and tolerance for second best both reward stopping sooner.
+Q: Following the best rule, how often do you end up with the single best option?
++ About 37 percent of the time
+- About 90 percent of the time
+- Always, if you are patient
+Y: The best strategy still misses the best option most of the time. A missed best is not evidence of a bad process.
+K: Why does the best cut-off settle near n/e instead of growing until you have seen nearly everything?
+M: Two risks trade off. Look too little and you do not know what good looks like. Look too long and the best has probably already passed. Your success chance is roughly x times ln(1/x), where x is the share you look at, and that peaks at x = 1/e.
+T: Pick one open search: a topic, a source hunt, an apartment. Decide now how many you will look at before you are allowed to choose, and write the number down.
+S: Ferguson (1989), Who solved the secretary problem? Statistical Science, 4(3), 282-296
+S: Christian & Griffiths (2016), Algorithms to Live By. Henry Holt
+
+## pareto | The 80/20 idea and its misuse | philosophical
+G: Use concentration as something to measure, not something to assume.
+I: Often a few causes produce most of the effect: a handful of sources carry a paper, a few errors cause most of the lost marks. The honest version is "effects are often concentrated. **Check where.**" 80 and 20 are not a law, and they do not have to add to 100.
+E: Take your last graded paper. Put rubric weight beside pages spent for each section. If a section with 10 percent of the credit took 45 percent of the pages, you have found your own ratio, which is more useful than anybody's rule.
+O: The vital few are often visible only afterwards. And some work does not separate: a methods section may be 10 percent of the pages, but without it the other 90 percent cannot be trusted.
+L: A useful pattern to look for. Not a scientific law.
+Q: Where does 80/20 reasoning give the worst result?
++ Cutting the safety checks because they are only 5 percent of the procedure
+- Dropping the least-used slides from a talk
+- Reviewing your most common errors first
+Y: Safety checks are not separable from the rest. Removing them changes the value of everything else.
+Q: What is the honest form of the Pareto idea?
++ Effects are often concentrated, so measure where
+- 20 percent of effort always gives 80 percent of results
+- Most work is a waste of time
+Y: The numbers vary by case, and sometimes there is no strong concentration at all.
+K: Name a case from your own work where cutting the "unimportant 80 percent" would have done damage.
+M: Good answers find a dependency: a part that earns little credit itself but that other parts rest on, such as definitions, consent, documentation or a methods section.
+T: Tabulate rubric weight against pages for your last graded paper. Write the real ratio in your logbook.
+S: Juran's phrase "the vital few" is a management heuristic; this lesson's cautions are the course's own reasoning
+
+## golden-mean | Aristotle's mean | philosophical
+G: See thoroughness as a virtue with two ways to fail.
+I: Aristotle says virtue is a settled disposition to feel and act **between excess and deficiency**, relative to us, as a person of practical wisdom would judge. Courage lies between cowardice and rashness. The mean is not mediocrity. It is hitting the target.
+I: "Relative to us" does not mean "whatever I like". Milo the wrestler needs more food than a beginner does. The right amount depends on who is acting, for whom, and in what situation. It can still be wrong.
+E: Thoroughness has a deficiency, carelessness, that you were probably warned about. It also has an excess, scope inflation, that you were probably praised for. The mean for a 15-minute talk is a different amount of detail from the mean for a thesis defense.
+O: Aristotle gives no procedure for finding the mean. "As the wise person would judge" can look circular. He would answer that ethics is a skill, like medicine, and that precision beyond what the subject allows is itself a mistake.
+Q: For Aristotle, what is wrong with excess thoroughness?
++ It misses the target, just as carelessness does
+- Nothing, since more virtue is always better
+- It is worse than carelessness
+Y: Virtue has two opposed failures. Being praised for one of them does not make it the mean.
+Q: What does "relative to us" mean?
++ The right amount depends on the person and situation, and can still be gotten wrong
+- Everyone decides what is right for themselves
+- The average person's amount is right
+Y: Milo's meal is right for Milo. If a beginner eats it, the beginner is simply mistaken.
+K: Name one quality people praise in you. What does its excess look like, and who pays for it?
+M: The answer should name a cost borne by somebody, perhaps you, perhaps a reader or a partner. "I care too much" is not an excess until you say what it does.
+T: Write three lines for one of your strengths: deficiency, mean, excess. Mark where you were yesterday.
+S: Aristotle, Nicomachean Ethics, book II, trans. Ross | https://classics.mit.edu/Aristotle/nicomachaen.html
+S: Kraut, Aristotle's Ethics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/aristotle-ethics/
+
+## control | What is up to you | philosophical
+G: Turn a worry about an outcome into a task you can finish.
+I: Epictetus, who had been enslaved, opens his handbook with a division. Some things are up to us: our judgments, aims and efforts. Some are not: our bodies, property, reputation and office. Misery comes from staking yourself on the second list.
+I: William Irvine suggests a third bin, for things you **partly** influence. For those, set a goal inside your control. A tennis player cannot guarantee winning. She can guarantee playing as well as she can.
+E: "Earn full marks" is partly up to you. "Submit work that meets the rubric by Friday" is up to you. "The instructor's opinion of me" is not. The second can be finished. The others can only be worried about.
+O: Most outcomes are partly influenced, so a strict two-way split misleads. And detachment can turn into passivity: "not up to me" is sometimes true and sometimes an excuse for not acting with others against an injustice.
+Q: Which goal is fully up to you?
++ Rehearse the talk twice, timed, before Thursday
+- Impress the committee
+- Get the highest grade in the class
+Y: The other two depend on other people's judgments and performances.
+Q: What does Irvine's third bin add?
++ Things you partly influence, for which you set an internal goal
+- Things that are nobody's fault
+- Things you should stop caring about
+Y: Partial influence still deserves effort. The goal moves from the outcome to the quality of the attempt.
+Q: What is the strongest criticism of the dichotomy?
++ "Not up to me" can excuse inaction on things people could change together
+- Epictetus was not a real philosopher
+- Reputation is entirely under our control
+Y: Many things no individual controls are changed by people acting jointly.
+K: Sort five current worries into three bins: up to me, partly, not up to me. Rewrite one "partly" as a process goal.
+M: The rewritten goal should have a verb you perform and a time. If its success still depends on someone's reaction, it is not there yet.
+T: Do the sort on paper with ten worries. Cross out the third bin. Rewrite two from the middle.
+S: Epictetus, The Enchiridion (free text) | https://www.gutenberg.org/ebooks/45109
+S: Irvine (2009), A Guide to the Good Life. Oxford University Press
+C: epictetus-one wave
+
+## contingent-worth | Contingent self-worth | mixed
+G: Tell how high your self-esteem is from what it is staked on.
+I: Psychologists separate the **level** of self-esteem from its **contingency**: what has to go well for you to feel worthwhile. Jennifer Crocker and Connie Wolfe described common stakes, such as academics, approval, appearance, virtue, and family support.
+I: Two people can have the same high self-esteem on Monday. If one has staked it on grades, a bad mark on Tuesday is a verdict on the person. For the other it is a bad mark.
+E: In diary studies, students who staked their worth heavily on academics showed larger drops in self-esteem on bad-grade days.
+O: Most of the evidence is correlational and self-reported. Contingency also has a use: it can drive real effort. The question is what it costs, and whether the effort would survive without it.
+L: The distinction is well supported. How much contingency causes harm is less certain.
+Q: Two people have equally high self-esteem. One collapses after criticism. What differs?
++ Contingency: what their self-esteem is staked on
+- Level: one was secretly lower
+- Intelligence
+Y: Level is how high it is. Contingency is what can knock it down.
+Q: Which sentence shows academic contingency?
++ "I got a B, so maybe I do not belong here"
+- "I got a B, so I should review chapter four"
+- "I got a B, and I am annoyed"
+Y: The first turns information about work into a verdict on the person.
+K: What has to go well this week for you to feel like a worthwhile person? What would still be true of you if it went badly?
+M: There is no scoring key. A useful answer to the second half names things that do not depend on performance and that someone who knows you would confirm.
+T: Next time a result stings, write two sentences. One says what it shows about the work. The other says what you were tempted to conclude about yourself.
+S: Crocker & Wolfe (2001), Contingencies of self-worth. Psychological Review, 108(3), 593-623
+S: Crocker et al. (2003), JPSP, 85(5), 894-908
+C: cather-paul
+
+## impostor | The impostor phenomenon | mixed
+G: Hold the feeling without treating it as evidence.
+I: In 1978 Pauline Clance and Suzanne Imes described high achievers who credited their success to luck or error and expected to be found out. They called it a **phenomenon**. It is not a diagnosis.
+I: How common is it? A review of 62 studies with 14,161 participants found estimates from **9 to 82 percent**. That range says little about people and a great deal about the measuring instruments.
+E: One study uses a strict cut-off on one scale, another a loose cut-off on a different scale. Both report "prevalence". The number that travels on social media, "70 percent of people have impostor syndrome", comes from this fog.
+O: Beyond measurement, calling it a personal syndrome can hide a real cause. If a place keeps signaling that people like you do not belong, the feeling is partly an accurate reading of the room.
+L: The experience is widely reported. Its prevalence and treatment are poorly established. The 2020 review found no published treatment studies.
+Q: Why is "9 to 82 percent" mainly a measurement finding?
++ Different scales and cut-offs produce very different rates
+- People change their minds a lot
+- The studies were all fraudulent
+Y: Feelings do not vary ninefold between similar student samples. Definitions do.
+Q: "I feel like a fraud" is best treated as:
++ A feeling, to be checked against the record
+- Proof that I have deceived people
+- Proof that I am secretly brilliant
+Y: The feeling is real. What it claims is a separate question with separate evidence.
+K: What evidence would show, to a fair outsider, that you are qualified for what you do now? Do you have it?
+M: List documents and events, not impressions: completed courses, work others rely on, decisions that held up. If the list is long and the feeling remains, you have learned that the feeling does not track the list.
+T: Do an audience audit. Whom are you trying to convince? What would convince them? Do you already have it?
+S: Clance & Imes (1978), Psychotherapy: Theory, Research & Practice, 15(3), 241-247
+S: Bravata et al. (2020), Journal of General Internal Medicine, 35(4), 1252-1275
+S: Mak, Kleitman & Abbott (2019), review of the scales | https://pmc.ncbi.nlm.nih.gov/articles/PMC6463809/
+
+## cultural-mismatch | First-generation students and cultural mismatch | mixed
+G: See how a setting can make a skill look like a deficit.
+I: Nicole Stephens and colleagues argue that universities reward **independent** norms, such as find your passion and speak up, while many first-generation students bring **interdependent** ones, such as be useful, do not be a burden and respect the teacher. The mismatch can look like a lack of ability.
+I: In one experiment, new students heard a one-hour panel of older students. In one version the panelists linked their struggles and strategies to their backgrounds. First-generation students who heard that version ended the year with a mean GPA of 3.47, against 3.17 for those who heard the standard version.
+E: "I should not bother the professor" may be respect in one world and a missed resource in another. Neither world is wrong. The cost comes from not knowing that the rules changed.
+O: This was one university, and the first-generation comparison rests on about 60 students. Research on belonging suggests that results depend on whether the institution actually offers belonging to be found.
+L: The federal What Works Clearinghouse rated the experiment as meeting its standards without reservations, with the first-generation result as a supplemental finding. One strong small study is still one small study.
+Q: Why is an effect that depends on context not a failed effect?
++ It may be real only where certain conditions hold, and those can be studied
+- Because all effects depend on context equally
+- Because one success is enough
+Y: A seed that grows only in wet soil is not a fake seed. But you do have to show the soil matters, not merely claim it.
+Q: What was different about the effective panel?
++ It connected students' different backgrounds to their struggles and strategies
+- It taught study techniques
+- It told students they were smarter than they thought
+Y: It framed difference as ordinary and workable, not as a deficit.
+K: Name one unwritten rule of a place you entered as a newcomer. Who told you, and when?
+M: Look for rules about asking for help, disagreeing, self-promotion or time. The useful part is noticing how much earlier someone else would have known.
+T: Write one unwritten rule you learned late. Tell it to someone who is newer than you.
+S: Stephens, Hamedani & Destin (2014), Closing the social-class achievement gap. Psychological Science, 25(4), 943-953 | https://pubmed.ncbi.nlm.nih.gov/24553359/
+S: What Works Clearinghouse review | https://ies.ed.gov/ncee/WWC/Docs/SingleStudyReviews/wwc_stephens_102814.pdf
+
+## perfectionism | Three kinds of perfectionism | well
+G: Find out whose standard you are trying to meet.
+I: Paul Hewitt and Gordon Flett distinguish three kinds. **Self-oriented**: I demand it of myself. **Other-oriented**: I demand it of you. **Socially prescribed**: I believe others demand it of me. The third is the most consistently linked to distress.
+I: Thomas Curran and Andrew Hill pooled 164 samples, 41,641 students in the United States, Canada and Britain between 1989 and 2016. All three kinds rose over time, socially prescribed most steeply.
+E: Take three recent pieces of work. For each, whose standard were you meeting: yours, the reader's stated one, or one you imagined for them? The third is the interesting column, because nobody may actually hold it.
+O: Comparing different samples across decades cannot show why scores rose. Blaming competitive, market-driven culture is an interpretation. The data do not test it.
+L: The three-part structure is well replicated. The cause of the rise is not established.
+Q: Which kind is most consistently linked to distress?
++ Socially prescribed
+- Self-oriented
+- Other-oriented
+Y: Believing that others will accept only perfection predicts distress best.
+Q: "My supervisor will think less of me if this has one typo" is an example of:
++ Socially prescribed perfectionism
+- Other-oriented perfectionism
+- High standards
+Y: It is a belief about another person's demands. It is also testable: you could ask.
+Q: What can the rise from 1989 to 2016 not tell us?
++ Why it happened
+- Whether scores rose
+- Which kind rose fastest
+Y: A trend across samples shows change, not cause.
+K: For your last three deliverables, whose standard were you meeting? Did that person ever state it?
+M: Name a person for each. If the standard was never stated, write what you assumed and what you could ask to check.
+T: Ask one person whose standard you have been guessing: "What would good enough look like to you?" Compare the answer with your guess.
+S: Hewitt & Flett (1991), JPSP, 60(3), 456-470
+S: Curran & Hill (2019), Perfectionism is increasing over time. Psychological Bulletin, 145(4), 410-429 | https://doi.org/10.1037/bul0000138
