@@ -328,7 +328,7 @@ function Problem(id) {
   const d = store.get('q_' + id) || {}, ta = draft(h('textarea', {style: 'min-height:16rem', 'aria-label': 'Your work', value: d.text || ''}), 'q-' + id), n = h('span', {class: 'small'}), hint = h('div', {}), sol = h('div', {'aria-live': 'polite'});
   const count = () => n.textContent = words(ta.value) + ' words'; ta.addEventListener('input', count); count();
   const save = x => store.put('q_' + id, {k: 'problem', text: ta.value.trim(), date: ymd(), ...x});
-  const show = () => sol.replaceChildren(h('div', {class: 'why stack'}, c.solution ? [h('h3', {}, 'A solution'), c.solution.split('\n\n').map(x => P(x))] : [h('h3', {}, 'Mark your own work against this'), h('ul', {class: 'dots'}, c.criteria.map(x => h('li', {}, x)))]));
+  const show = () => sol.replaceChildren(h('div', {class: 'why stack'}, c.solution ? [h('h3', {}, 'A solution'), c.solution.split('\n\n').map(x => P(x))] : [h('h3', {}, 'Mark your own work against this'), h('ul', {class: 'dots'}, c.criteria.map(x => h('li', {}, x)))], c.src ? h('p', {class: 'small'}, 'Sources: ', c.src.flatMap(([t, u], i) => [i ? '; ' : '', h('a', {href: u, target: '_blank', rel: 'noopener'}, t)])) : null));
   if (d.done) show();
   const saved = h('span', {class: 'small', role: 'status'});
   return [h('article', {class: 'lesson'}, h('header', {class: 'stack'}, h('p', {}, h('a', {href: '#problems'}, 'Hard problems')), h('h1', {}, c.title)), h('div', {class: 'idea stack'}, c.ask.split('\n\n').map(x => h('p', {style: 'white-space:pre-line'}, rich(x)))),

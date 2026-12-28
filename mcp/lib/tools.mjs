@@ -22,7 +22,8 @@ function libraryText(x) {
       `## Sources for this guide\n${g.src.map((s) => `- ${s.t} ${s.u}`).join("\n")}`].filter(Boolean).join("\n\n") : ""].filter(Boolean).join("\n\n");
 }
 const problemText = (c, answer) => [`# ${c.title}`, `${c.area}. Difficulty ${c.level} of 3.`, c.ask, `Hint, only if the learner asks: ${c.hint}`,
-  answer ? (c.solution ? `## For the tutor: solution\n${c.solution}` : `## For the tutor: judge against\n${c.criteria.map((x) => `- ${x}`).join("\n")}`) : ""].filter(Boolean).join("\n\n");
+  answer ? (c.solution ? `## For the tutor: solution\n${c.solution}` : `## For the tutor: judge against\n${c.criteria.map((x) => `- ${x}`).join("\n")}`) : "",
+  answer && c.src ? `Sources:\n${c.src.map(([t, u]) => `- ${t}: ${u}`).join("\n")}` : ""].filter(Boolean).join("\n\n");
 
 export const DOCS = [
   ...D.lessons.map((l) => ({ id: `lesson/${l.id}`, kind: "lesson", title: l.title, sub: l.goal, text: () => lessonText(l) })),

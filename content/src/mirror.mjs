@@ -26,5 +26,5 @@ views:[
 ['That most people may not want to be free','Dostoevsky\'s Inquisitor','inquisitor'],
 ['That the Western canon was partly made in Aleppo','Hanna Diyab','nights'],
 ],
-gap:['base-rates','causal-ladder','logic','monty-hall','regression','berkson','queueing','planning-fallacy','calibration','perspective-getting','fiction-tom','perfectionism','spinoza','averroes','ibn-khaldun','nagarjuna','mencius-xunzi','second-arrow','deliberate-practice','ethics-lenses','hayek','nussbaum','bad-faith','chomsky-language','frontier-horse','elephant','khayyam-who','hevel','shakespeare-words','language-thought','goya-lesson','screen']
+gap:['base-rates','causal-ladder','logic','monty-hall','regression','berkson','queueing','planning-fallacy','calibration','perspective-getting','fiction-tom','perfectionism','spinoza','averroes','ibn-khaldun','nagarjuna','mencius-xunzi','second-arrow','deliberate-practice','ethics-lenses','hayek','nussbaum','bad-faith','chomsky-language','frontier-horse','elephant','khayyam-who','hevel','shakespeare-words','language-thought','goya-lesson','screen','mn-know','eye-for-eye','calculation','three-promises-lesson','competing','resilience']
 };
