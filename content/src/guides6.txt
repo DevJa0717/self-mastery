@@ -84,7 +84,7 @@ A: The passage is quoted whenever globalization is in trouble: in 2008, in 2016,
 R: What are the "amusements" in your daily news?
 R: Write the paragraph for the present: "The inhabitant of ... could, in 2026, ..."
 S: The Economic Consequences of the Peace, Project Gutenberg | https://www.gutenberg.org/ebooks/15776
-S: The Economic Consequences of the Peace, an overview | https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace_(book)
+S: The Economic Consequences of the Peace, an overview | https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace
 
 @ owen
 B: Wilfred Owen was 24 when he wrote the first draft of Dulce et Decorum Est in October 1917, in a hospital in Edinburgh, where he was being treated for shell shock. There he met Siegfried Sassoon, who encouraged him. He could have stayed in England. He went back to the front and was killed on 4 November 1918. The telegram reached his parents, it is said, while the bells were ringing for the armistice.
