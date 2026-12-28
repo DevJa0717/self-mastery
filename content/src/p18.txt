@@ -1,0 +1,299 @@
+# 18 | Class and socialism | An argument with history, from 1776 to the gig economy | cardplayers
+## what-class | What is a class? | philosophical
+G: Use the word class with a definition, so that you can disagree about it precisely.
+I: People mean three things by class. **Income**: what comes in. **Status**: accent, taste, schooling, who feels at home where. And, in the sense that Karl Marx used, **position**: do you live by selling your work, or by owning what other people work with? A surgeon and a cleaner are far apart in the first two senses. In the third they can stand on the same side.
+I: Max Weber wanted to keep the three apart, because they do not always move together. An impoverished aristocrat has status without money. A lottery winner has money without status. The sociologist Pierre Bourdieu added that taste itself works as a kind of capital: knowing which fork, which film, which tone.
+E: Two people earn the same. One rents and lives from month to month. The other inherited a flat. By income they are equal. One can say no to a bad employer.
+O: The more finely one divides, the less remains of a "class struggle". Perhaps there are no two camps, but a ladder with many rungs, or a tangle in which race, gender, region and education count for as much. Marxists reply that the ladder hides who owns the building.
+L: These are concepts, not findings. Each of them picks out something real and is blind to something else.
+Q: Which question belongs to Marx's sense of class?
++ Does this person live by working or by owning?
+- Does this person earn more than the average does?
+- Does this person feel at home in an opera house?
+Y: Position in production. Income is the first sense, and taste the second.
+Q: What did Weber object to in a single scale?
++ Money, prestige and power do not always go together
+- Money is the only thing which can really be measured
+- Money loses its importance once a country is modern
+Y: He separated the dimensions because people can stand high on one and low on another.
+Q: Why does the inherited flat matter in the example?
++ It changes what the owner can afford to refuse
+- It changes the income which appears on paper
+- It changes how the neighbors see the owner
+Y: Wealth is a kind of independence. An income statement does not show it.
+K: Which class do you belong to in each of the three senses? Which answer did you hesitate over?
+M: A strong answer gives three separate answers, finds a tension between two of them, and says where you feel it in daily life.
+T: Ask two people of different ages which class they grew up in and how they noticed. Listen for income, taste and position.
+S: Karl Marx, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/marx/
+S: Max Weber, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/weber/
+C: manifesto
+
+## smith-lesson | Adam Smith against the bosses | philosophical
+G: Read a hero of the free market in his own words.
+I: Adam Smith is quoted for the invisible hand. He used the phrase once in the 950 or so pages of The Wealth of Nations. Much more often he wrote about **power in the labor market**. Masters and workers want opposite things, and in a dispute the masters can hold out longer: many workmen could not last a week without work.
+I: He noticed something about news too. We hear about the combinations of workmen and never about those of masters. But whoever concludes that masters rarely combine "is as ignorant of the world as of the subject". Their agreement is so usual that **nobody mentions it**.
+I: None of this made him a socialist. He trusted open competition more than guilds, monopolies and ministers. His question was: who is protected from competition here, and who is exposed to it?
+E: In the 2000s several large technology companies in California agreed not to hire each other's engineers. Workers sued. In 2015 a court approved a settlement of 415 million dollars. Smith would not have been surprised, except perhaps by the paperwork.
+O: Smith was writing about a world without a welfare state, without a minimum wage and with a law against unions. Where employers compete for workers, the balance shifts. How much power employers really have is an open question for research, and the answer differs by place and trade.
+L: An argument, with evidence for and against. Recent studies of "monopsony", the power of buyers of labor, suggest that it is common, and argue about how large it is.
+Q: Why do the masters usually win, according to Smith?
++ They can wait longer because they have reserves
+- They work harder and deserve the greater share
+- They have more friends among the common people
+Y: Holding out is the point. Necessity is mutual, but it is not equally immediate.
+Q: Why does nobody hear about agreements between masters?
++ They are the normal state of things and stay quiet
+- They are so rare that no reporter would find one
+- They are announced only after the workers give in
+Y: "The usual, and one may say the natural state of things, which nobody ever hears of."
+Q: What was Smith's remedy, broadly?
++ Less protection for those who are shielded from rivals
+- Public ownership of the workshops and of the land
+- Wages that are set by a council of wise officials
+Y: He attacked privileges and monopolies. Socialism is a different answer to a problem which he described well.
+K: Where in your work does somebody have the longer breath? How does it show in a conversation?
+M: A strong answer describes one negotiation, names what each side could survive losing, and compares that with who was polite to whom.
+T: Find out what people in your job are paid, by asking two of them. Notice what makes the question hard.
+S: The Wealth of Nations, Book I chapter 8 | https://www.gutenberg.org/ebooks/3300
+S: High-Tech Employee Antitrust Litigation, an overview | https://en.wikipedia.org/wiki/High-Tech_Employee_Antitrust_Litigation
+C: smith-masters
+
+## manifesto-lesson | What the Manifesto gets right about capitalism | philosophical
+G: Read the most famous attack on capitalism, and find the praise in it.
+I: Marx was 29 and Engels 27 when they wrote it, in a few weeks, for a small group of exiles. It came out in February 1848, days before revolutions broke out across Europe, which it did not cause. The surprise is the first chapter. No one had praised the bourgeoisie like this. It has built **"wonders far surpassing Egyptian pyramids"**. It has shown what human activity can do.
+I: That is also the charge. It can live only by overturning everything all the time: "All that is solid melts into air, all that is holy is profaned." Doctors, lawyers, priests and poets become paid wage laborers. Markets chase over the whole surface of the globe. It could be a description of last week.
+I: Then comes the prediction. The workers become poorer and more numerous, join together, and win. The fall of the bourgeoisie and the victory of the proletariat are **"equally inevitable"**.
+E: Read the paragraph about new industries that "no longer work up indigenous raw material" beside the label on your shirt. Then read the one about commercial crises in which too much has been produced. It was written 81 years before 1929.
+O: The prediction failed in its central point. In the richest countries real wages rose for a long time, a middle class grew, and revolution came to poor, rural countries instead. Someone who gets the direction of so much right and the end so wrong should make us careful about the word "inevitable".
+L: A pamphlet, and not a study. As description it is strong. As forecast it is mixed at best.
+Q: What does the first chapter admire in the bourgeoisie?
++ That it has set enormous productive power free
+- That it has treated its workers with great respect
+- That it has protected the old trades and customs
+Y: It does the opposite of protecting. The praise and the accusation are the same sentence.
+Q: Which prediction turned out to be wrong?
++ Workers in rich countries would grow steadily poorer
+- Markets would come to reach every part of the world
+- Skilled professions would turn into jobs for wages
+Y: The second and third look better with every decade. The first did not happen in that form.
+Q: What does the word "inevitable" do for the reader?
++ It turns a hope into a law and removes the doubt
+- It warns that the victory will be slow in coming
+- It admits that other outcomes are just as likely
+Y: It gives courage and takes away the question of what would count against it. Popper's lesson is about this.
+K: Which sentence of the Manifesto would you sign? Which would you strike out first?
+M: A strong answer quotes both sentences exactly and gives a reason for each that a person of the other opinion could follow.
+T: Read chapter one with two colors: one for description, one for prophecy. Compare how much there is of each.
+S: The Communist Manifesto | https://www.gutenberg.org/ebooks/61
+S: Karl Marx, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/marx/
+C: manifesto
+
+## exploitation | Is profit theft? | philosophical
+G: Take apart the central argument of socialism and the best answers to it.
+I: Marx's argument goes like this. You are paid for a day. In part of the day you produce what your wage costs. In the rest you produce **surplus**, and it belongs to the owner. Nobody has cheated you. The contract was fair, and that is what is odd about it: you were free to sign, and free to starve.
+I: Few economists today accept the theory that labor alone creates value. But the moral question survives without it. The philosopher G. A. Cohen, who grew up in a communist family in Montreal, put it more simply: workers create the product, others own it, and they own it **because of a distribution of property** that nobody has justified.
+I: The other side answers: the owner advances money, bears the risk and organizes the work. Many firms fail, and the workers have been paid all the same. Robert Nozick added: if people freely exchange what is theirs, any pattern that results is fair, and to correct it you must keep interfering with free choices.
+E: Two bakers. One owns the oven and hires the other. Give the first a reason for each part of his larger share: risk, early hours, the idea, the inheritance from his aunt. Which of these reasons would you accept, and up to what amount?
+O: Both sides quarrel about the finished cake. Perhaps the more important question is who has a say in the bakery. There are firms that belong to their workers. They are about as productive as others, by most studies, and yet rare. Why they are rare is itself a revealing question.
+L: A philosophical dispute. The statement about worker-owned firms rests on a review by the economist Virginie Pérotin.
+Q: What is odd about the wage contract, according to Marx?
++ It is freely signed and yet one side has no real choice
+- It is broken by the employer as soon as work has begun
+- It is written in a language that no worker understands
+Y: He grants that the exchange is fair by its own rules. That is why he thinks appeals to fairness are not enough.
+Q: What is Nozick's reply?
++ Fair steps lead to fair results, whatever they look like
+- Fair results matter more than how people arrived there
+- Fair shares have to be calculated by a neutral official
+Y: He looks at the history of a holding and not at its pattern.
+Q: What does Cohen's version give up?
++ The theory that all value comes from labor alone
+- The claim that workers create the actual product
+- The question whether private ownership is justified
+Y: He keeps the product and the question of ownership, and drops the shaky economics.
+K: How much more than the lowest paid person may the best paid person in an organization earn? Give a number and a reason.
+M: A strong answer commits itself to a number, gives the principle behind it, and admits one case in which the principle leads somewhere strange.
+T: Find the actual ratio in one organization you know. Compare it with your number.
+S: Exploitation, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/exploitation/
+S: The benefits of worker co-operatives, University of Leeds, 2016 | https://www.leeds.ac.uk/news/article/3823/the_benefits_of_worker_co-operatives
+S: Robert Nozick's Political Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/nozick-political/
+C: manifesto smith-masters
+
+## reform-revolution | Reform or revolution? | mixed
+G: Understand the split from which today's parties come.
+I: In the 1890s Eduard Bernstein, a friend of Engels, said something that no one in his party wanted to hear. The numbers do not agree with the theory. Workers are not getting poorer, small firms are not disappearing. So let us win elections, build unions and **improve things step by step**. The movement is everything, he wrote, and the final goal nothing.
+I: Rosa Luxemburg answered in 1899. Reform and revolution are not two roads to the same place. Whoever chooses the first ends up with a **different goal**: a slightly nicer capitalism. But she criticized Lenin as well. In prison in 1918 she wrote about the Bolsheviks: "Freedom is always the freedom of the one who thinks differently." A few months later she was murdered by soldiers of a right-wing militia.
+I: From Bernstein's side came social democracy: old age pensions, the eight-hour day, health insurance. From Lenin's side came one-party states. The conservative Bismarck had introduced the first health and old age insurance in the 1880s, in part to take the wind out of the socialists' sails.
+E: In a hospital with too few nurses one group negotiates for one more position on nights. Another says: as long as the hospital has to make a profit, it will be taken away again next year. Both may be right.
+O: For Luxemburg: since the 1980s many reforms have been rolled back, as she would have predicted. For Bernstein: no country that took the other road gave its workers free unions.
+L: Mixed. The outcomes of the two roads can be compared, although the countries were very different to begin with.
+Q: What did Bernstein base his argument on?
++ On figures that did not agree with the predictions
+- On a promise which the government had given to him
+- On his conviction that workers were happy already
+Y: He revised a theory in the light of evidence. For that he was called a traitor.
+Q: What is Luxemburg's point against pure reform?
++ It changes the goal and not only the way toward it
+- It takes longer than most people are willing to wait
+- It can be reached only by people who own property
+Y: Speed is not her argument. Her claim is that one arrives somewhere else.
+Q: What does Bismarck's insurance show?
++ Reforms can come from the opponents of a movement
+- Reforms can come only from parties of the workers
+- Reforms can come only after a revolution has failed
+Y: Fear of an alternative can be a motive for reform. Some historians say the same about the Cold War.
+K: Where in your life do you repair something that ought to be replaced? Where do you want to replace something that you could repair?
+M: A strong answer gives one of each, and says which evidence would make you change sides.
+T: Choose a reform from which you benefit, such as the weekend. Find out who fought for it and who was against it.
+S: Eduard Bernstein, an overview | https://en.wikipedia.org/wiki/Eduard_Bernstein
+S: Rosa Luxemburg, an overview | https://en.wikipedia.org/wiki/Rosa_Luxemburg
+C: debs
+
+## debs-lesson | A prisoner runs for president | mixed
+G: See what class struggle looked like in the United States.
+I: The struggle in America was bloody. In 1914 militia and company guards attacked a camp of striking miners in Ludlow, Colorado. **Eleven children and two women** died in a pit under a burning tent. In 1921 thousands of armed miners fought at Blair Mountain in West Virginia.
+I: Eugene Debs, a railwayman from Indiana, led the Pullman strike in 1894 and came out of prison a socialist. In June 1918 he spoke against the war in Canton, Ohio, and was sentenced to ten years under the Espionage Act. The Supreme Court upheld it unanimously. In 1920 he ran for president from his cell and got **more than 900,000 votes**. President Harding commuted his sentence at Christmas 1921.
+I: Why did socialism not become a mass party there, as it did in Europe? Historians offer many answers: early voting rights for white men, waves of immigrants set against each other, racism, an electoral system that punishes third parties, higher wages, and plain repression.
+E: "While there is a lower class, I am in it." Put this sentence into the mouth of a politician of today. Of which party? Who would laugh?
+O: Debs told the court that five percent of the people owned two thirds of the wealth. He was making a speech, and historians' estimates vary. A just cause does not make a figure right, and one should check the figures of one's own side first.
+L: Mixed. The events are documented. The explanations for "why no socialism in America" compete with one another, and more than one is probably true.
+Q: For what was Debs sentenced?
++ For a speech against the war and military recruitment
+- For an armed attack on a railway line in the state
+- For collecting votes while he was still in a prison
+Y: The case, Debs v. United States, is one of the low points in the history of free speech there.
+Q: Which explanation fits the American case particularly?
++ Workers were divided by race and origin against each other
+- Workers had never gone on strike before the First World War
+- Workers were not allowed to emigrate to any other country
+Y: Employers used the division on purpose, and some unions kept it up by excluding Black workers.
+Q: What should you do with Debs's figure about wealth?
++ Check it, even if you find his cause a just one
+- Accept it, since he said it openly before a judge
+- Reject it, since he had an interest in the matter
+Y: Neither courage nor interest settles whether a number is right.
+K: When did you last repeat a number because it was useful to your side?
+M: A strong answer names the number and the occasion, and reports what you found when you looked it up.
+T: Look for a labor struggle within a hundred miles of where you live. Is there a plaque?
+S: Eugene V. Debs, an overview | https://en.wikipedia.org/wiki/Eugene_V._Debs
+S: Ludlow Massacre, an overview | https://en.wikipedia.org/wiki/Ludlow_Massacre
+C: debs
+
+## du-bois | The wage of whiteness | mixed
+G: See why "class" alone cannot explain what happened.
+I: Why did poor white workers in the American South not join forces with Black workers? In 1935 W. E. B. Du Bois gave an answer in Black Reconstruction. The white workers, he wrote, received a low wage, but were compensated in part by a sort of **"public and psychological wage"**: they were addressed with titles of courtesy, admitted to the parks and the best schools, and the police were drawn from their ranks. It cost the employers little. It kept two groups with the same interests apart.
+I: It is a new idea: status can be paid out like money, and it can be used to buy off a claim. Others have extended it. Claudia Jones, a communist from Trinidad, wrote in 1949 that Black women are exploited **three times over**, as workers, as women and as Black people. Her party did not much like to hear it. Forty years later the legal scholar Kimberlé Crenshaw gave this overlap the name intersectionality.
+E: A company cancels a raise and at the same time gives one group of employees a better title and their own entrance. Watch what the group now defends.
+O: Some critics say that the idea explains away what poor people themselves say: perhaps they simply hold racist beliefs. Others reply that this leaves open why such beliefs flourish in some decades and not in others. The question of how much is interest and how much conviction is still being studied.
+L: Mixed. Du Bois's picture of Reconstruction, long ignored, is today close to the common view among historians. The "psychological wage" is an interpretation.
+Q: What is the "public and psychological wage"?
++ Status and small privileges in the place of higher pay
+- Extra pay for people who did public or medical work
+- The satisfaction that people get from working well
+Y: It consists of courtesy, access and rank. It is paid in the coin of not being at the bottom.
+Q: Who benefits most from it, in Du Bois's argument?
++ Employers, because workers do not act together
+- White workers, because their pay is much higher
+- Politicians in the North, because they win votes
+Y: Both groups of workers remain cheap. The privilege is real, and it is also the price of a defeat.
+Q: What did Claudia Jones add?
++ That several kinds of oppression meet in one person
+- That women should form a separate party of their own
+- That race is less important than most people believe
+Y: She counted three at once and said that the movement had overlooked those who bore them all.
+K: Which small privilege of yours would you defend more fiercely than you would fight for a larger gain for all?
+M: A strong answer finds something embarrassing and small, such as a title, a parking space or being addressed first, and asks who pays for it.
+T: In one meeting, notice who receives recognition instead of resources.
+S: W. E. B. Du Bois, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/dubois/
+S: Claudia Jones, an overview | https://en.wikipedia.org/wiki/Claudia_Jones
+C: debs
+
+## soviet | What happened when they won | well
+G: Look at the record without excuses and without gloating.
+I: In 1917 the Bolsheviks took power in a poor country in the middle of a war. They closed the elected assembly after one day, and in 1921 they banned factions in their own party. Under Stalin came forced collectivization. In the famine of 1932 and 1933 **several million people starved**, most of them in Ukraine, where they call it the Holodomor. In the Great Terror of 1937 and 1938 the police recorded about 680,000 executions.
+I: In China the Great Leap Forward, from 1958, led to the deadliest famine on record. Estimates run from about **15 to 55 million** dead. One cause was that nobody dared to report the true harvest. Every level passed a better number upward, and grain was taken away according to the numbers.
+I: There is another side to the account. Illiteracy almost disappeared, and women entered professions that were closed to them elsewhere. The Soviet Union bore the greatest share of the fight against Hitler's army. None of this cancels a death. It explains why some people who lived there remember more than one thing.
+E: The numbers from the Great Leap are a lesson for every organization. If bad news is punished, the top will soon be governing an imaginary country.
+O: "That was not real socialism." It is true that Luxemburg and many others warned at the time. But if an idea leads to a one-party state each time it is tried in this form, that is evidence about the idea and not only about the people. The same rule must then hold for capitalism, with slavery and empire in its account.
+L: Well supported: that these mass deaths took place and that policy was a cause. Disputed: exact numbers, and whether the Ukrainian famine meets the legal definition of genocide. A number of states have recognized it as one.
+Q: What made the famine in China worse?
++ False harvest figures that were passed up the line
+- The refusal of farmers to use any modern machines
+- A law which forbade the export of grain from China
+Y: Grain was collected on the basis of invented harvests. Fear had destroyed the measuring instrument.
+Q: How should "that was not real socialism" be treated?
++ As a claim that owes us an account of the repeated pattern
+- As a proof that the idea itself has never yet been tried
+- As a sign that the speaker approves of what took place
+Y: It can be said honestly. Then one has to explain why the same thing happened several times.
+Q: Which rule is fair to both sides?
++ Count what each system did with the same measure
+- Count only what each system had planned to achieve
+- Count only what happened to a system's supporters
+Y: Whoever counts intentions for one side and corpses for the other has settled the matter beforehand.
+K: For which cause that you support do you say "that was not the real thing"?
+M: A strong answer names the cause and the event and tries to say what the event teaches about the cause itself.
+T: In your workplace, find a number that gets better on its way to the top. Ask how it comes about.
+S: Great Chinese Famine, an overview | https://en.wikipedia.org/wiki/Great_Chinese_Famine
+S: Holodomor, an overview | https://en.wikipedia.org/wiki/Holodomor
+C: manifesto
+
+## calculation | Can anyone know enough to plan? | mixed
+G: Learn the strongest economic argument against central planning, and where it stops.
+I: In 1920 Ludwig von Mises asked a question that socialists had overlooked. If no one owns machines, there are no prices for machines. How then would you know whether to build a bridge of steel or of concrete? Hayek carried it further in 1945: the knowledge that matters is **spread among millions of people**, much of it cannot be written down, and a price collects it in one number.
+I: The socialist Oskar Lange replied that a planning office could find prices by trial and error. History has largely sided with the critics as far as whole economies are concerned. The Soviet Union could put a man into space, and it had trouble with shoes.
+I: And yet: **inside** a large company there are no prices. Everything is planned. Amazon and Walmart plan on a scale of which a Soviet minister could only have dreamed. The economist Ronald Coase asked in 1937 why firms exist at all, if markets are so good. His answer: using the market has costs too.
+E: A family does not hold an auction for the last piece of cake. A hospital does not auction places in intensive care. Ask in each case: what would a price tell us here, and what would it destroy?
+O: Prices collect only what people can pay for. The need of someone without money sends no signal. And damage to third parties is missing from the number altogether, as the lesson on externalities shows.
+L: Mixed. That comprehensive central planning failed has very broad support. How much planning a mixed economy can use well is a matter of degree and of the case.
+Q: What does a price do, in Hayek's view?
++ It passes on knowledge that no single person has
+- It shows how much work has gone into something
+- It ensures that everyone can buy what they need
+Y: It is a signal. That it says nothing about need is the criticism.
+Q: What does the example of large firms show?
++ Planning works at some scales and with some checks
+- Planning works everywhere as soon as computers exist
+- Planning works only when there are no markets around it
+Y: Firms plan inside, but they are surrounded by markets that correct them. Nobody corrected the state planning office.
+Q: What information is missing from a price?
++ The needs of people who have nothing to pay with
+- The needs of people who live in a distant country
+- The needs of people who buy only the cheap goods
+Y: Whoever cannot pay does not appear. Distance and thrift do show up in prices.
+K: What do you know about your work that no head office could find out by asking for a report?
+M: A strong answer gives a concrete piece of such knowledge and says what went wrong, or nearly did, when somebody decided without it.
+T: Look for a decision that was made far away from you this year. What did it not know?
+S: The Socialist Calculation Debate, an overview | https://en.wikipedia.org/wiki/Socialist_calculation_debate
+S: Friedrich Hayek, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/friedrich-hayek/
+C: wilde-soul
+
+## class-today | Is there still a class struggle? | mixed
+G: Apply two centuries of argument to the present, with checked numbers.
+I: Some figures. According to the World Inequality Report 2026, the richest tenth of humanity owns **three quarters of all wealth**, and the poorer half owns two percent. In the United States about a third of workers belonged to a union in the mid 1950s. In 2025 it was one in ten.
+I: At the same time extreme poverty in the world has fallen enormously since 1990, above all in China and India. Inequality **between** countries has decreased since then, while inside many countries it has grown. Both statements are true. People tend to know only one of them, depending on which newspaper they read.
+I: What is new? An app can be the foreman. Is the driver an entrepreneur or an employee? Courts in different countries have decided differently. In addition, more and more depends on housing and assets: whoever bought at the right time belongs to another class than whoever was born twenty years later.
+E: Smith's question fits the app exactly: who can hold out longer? A driver who switches off earns nothing tonight. The platform does not notice.
+O: "Class struggle" makes enemies out of partners, say liberals and conservatives. A firm and its workers have a common interest that the firm should do well. True, and that is just why the dispute about the shares never ends. Both can be the case: a common ship and an unequal distribution of cabins.
+L: Mixed. The figures for wealth at the very top are estimates, because a good deal of it is hidden. The trend within many countries is well supported; its causes, such as technology, trade, taxes or weaker unions, are disputed.
+Q: Which pair of statements is true?
++ Between countries less inequality, within many more
+- Between countries more inequality, within many less
+- Between countries and within them more inequality
+Y: That is why two honest people with different figures can shout at each other.
+Q: What about union membership in the United States?
++ It fell from about a third to about a tenth
+- It rose from about a tenth to about a third
+- It has stayed the same since the mid 1950s
+Y: The public sector is far better organized than the private one, which makes the fall in private firms sharper still.
+Q: Which question from Smith remains useful for an app?
++ Who can go longer without the other one?
+- Who had the idea for the business first?
+- Who gets more satisfaction out of the work?
+Y: Bargaining power follows from the alternatives that each side has.
+K: Whose class struggle are you part of, whether you want to be or not?
+M: A strong answer names two groups with opposed interests in something concrete, such as rent, shifts or pensions, and places you, perhaps on both sides.
+T: Talk to someone who works for an app. Ask who decides, what happens when they refuse, and what they like about it.
+S: World Inequality Report 2026, executive summary | https://wir2026.wid.world/?p=183
+S: Poverty, Our World in Data | https://ourworldindata.org/poverty
+C: smith-masters debs wilde-soul

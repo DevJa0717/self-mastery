@@ -1,0 +1,328 @@
+# 20 | Manipulation and counterintelligence | How to notice that someone is working on your mind, and what to do then | eutyches
+## pictures | The world outside and the pictures in your head | philosophical
+G: Find out which of your certainties come from direct knowledge.
+I: In 1914 some Germans, French and English lived together on a remote island. The mail came every sixty days. In September they learned that for six weeks they had been enemies, and they had **behaved as friends**. With this story Walter Lippmann opened his book Public Opinion in 1922. We do not act on the world. We act on a picture of it.
+I: That is not a weakness of stupid people. The world is too large. We need reports, summaries and, a word that Lippmann made common in this sense, **stereotypes**. But this is where power lies. Whoever makes the pictures does not need to force anyone.
+I: This path uses the word manipulation in a definite sense: someone influences you in a way that works only as long as you do not notice it. An argument gets stronger when you see how it works. Manipulation gets weaker.
+E: You have an opinion about the head of another department. Write down what you have seen yourself. Then write down what you were told, and by whom. The second list is usually longer.
+O: Lippmann concluded that experts should prepare the picture for the public. The philosopher John Dewey objected: then who controls the experts? Mistrust of ordinary people is itself a picture in somebody's head.
+L: A philosophical argument by a journalist with experience: he had worked on propaganda in the First World War.
+Q: What is the point of the story of the island?
++ People act on their picture and not on the real situation
+- People from hostile nations cannot live together for long
+- People without newspapers are happier than people with them
+Y: Their behavior fitted a world that had ended six weeks before.
+Q: How does this lesson tell an argument from manipulation?
++ An argument survives when you see how it is made
+- An argument never appeals to any of your feelings
+- An argument always comes from somebody you trust
+Y: Feelings can be appropriate, and trusted people can manipulate. The test is what happens when it is brought to light.
+Q: What did Dewey object to Lippmann?
++ That nobody would check the experts themselves
+- That the public already knows enough by itself
+- That experts are less intelligent than voters
+Y: He wanted better public discussion in place of a better class of guardians.
+K: Take a strong opinion on something you have never seen yourself. Who gave you the picture?
+M: A strong answer names two or three sources, says what each of them gains from your picture, and says what would change it.
+T: For one news story today, make two columns: seen by a witness, and told by someone about it.
+S: Public Opinion, by Walter Lippmann | https://www.gutenberg.org/ebooks/6456
+S: The Ethics of Manipulation, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/ethics-manipulation/
+C: lippmann
+
+## engineers | The men who sold smoke | mixed
+G: See persuasion from the side of those who do it for a living.
+I: "The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society." That is not a critic speaking. It is Edward Bernays in 1928, a nephew of Sigmund Freud and one of the founders of public relations, and he meant it **as a recommendation**.
+I: In 1929 a tobacco company wanted women to smoke on the street. Bernays had young women light cigarettes in New York's Easter parade and call them "torches of freedom". The method is worth more study than the result: do not sell the product. Attach it to something that people **already love**, and let it look as if nobody had arranged it.
+I: In the 1950s, when the evidence on lung cancer mounted, the industry changed its goal. It no longer had to win. It was enough for the question to stay open. "Doubt is our product," says an internal memo from 1969.
+E: Look at an advertisement and complete the sentence: "This is not about ..., it is about ..." A car: not about transport, about freedom. A political slogan can be read in the same way.
+O: How well does it work? Bernays was also the best salesman of Bernays. The parade is famous, but it is unclear how much it really changed. Whoever overestimates the persuaders does their advertising for them.
+L: Mixed. The parade and the memo are documented. The size of the effect of such campaigns is much less certain than the legends about them.
+Q: What was Bernays's method in the parade?
++ To tie a product to a value that people already held
+- To give people new facts about the use of a product
+- To make a product seem more expensive than it was
+Y: It was about emancipation, and hardly about tobacco. Nobody was told anything false about cigarettes; it was simply not mentioned.
+Q: What was the industry's aim, according to the memo of 1969?
++ To keep the question open and not to win it
+- To prove that smoking did not harm anybody
+- To replace tobacco with something less risky
+Y: Doubt suffices, because habit does the rest. See how often this pattern comes back.
+Q: Why should one not overestimate such campaigns?
++ The people who sell them have an interest in the legend
+- The people who watch them always see through them at once
+- The people who study them are all paid by the industry
+Y: Persuaders sell their power of persuasion first of all.
+K: Which of your purchases or votes was "not about that, but about something else"?
+M: A strong answer finds the borrowed value, admits that it is really a value for you, and asks whether the product serves it.
+T: Collect five advertisements and write under each the value that it borrowed.
+S: Propaganda, by Edward Bernays | https://www.gutenberg.org/ebooks/61364
+S: Torches of Freedom, an overview | https://en.wikipedia.org/wiki/Torches_of_Freedom
+C: bernays
+
+## repetition | Heard three times, half believed | well
+G: Protect yourself against an effect that works even if you know better.
+I: In 1977 researchers read statements to people, some true and some false. Two weeks later some of the statements came back. The repeated ones were **rated more likely to be true**, whether they were or not. This has been found again and again and is called the illusory truth effect. In some experiments it worked even for statements that people should have known to be false.
+I: The reason is probably simple. What we have heard before is easier to process, and we take this ease for a sign of truth. For most things in daily life that is not a bad rule.
+I: In 2016 analysts at RAND described a modern version, the **firehose of falsehood**: very many messages, on many channels, fast, without regard for consistency. The aim need not be that you believe one of them. It may be enough that you become tired and say: nobody can know what is true anyway.
+E: "I have often heard that ..." Count back: from how many **independent** sources? Five people who saw the same video are one source.
+O: Knowledge does help, only not completely. And repetition is not in itself deceit: teachers use it, and so does this course. What matters is whether you can check what is being repeated.
+L: Label: well supported. The effect has been repeated in many experiments, mostly with trivia. It is less clear how large it is with convictions that are dear to people.
+Q: Why does a repeated statement seem truer?
++ It is easier to process, and ease feels like truth
+- It has usually been checked by several people before
+- It is stored in a part of the brain that never errs
+Y: The feeling of familiarity has no label saying where it comes from.
+Q: What may be the aim of a firehose of falsehood?
++ That people give up trying to find out what is true
+- That people learn one particular story word for word
+- That people spend more of their time reading the news
+Y: Cynicism suits those in power. Someone who believes nothing does nothing either.
+Q: How should you count sources?
++ By how many of them had access to the event itself
+- By how many people have passed the story on to you
+- By how many channels carried it on the very same day
+Y: Copies are not confirmation. That is the file of blind men in the Middle Discourses again.
+K: What do you believe only because you have heard it often?
+M: A strong answer finds a statement that is common in your surroundings, looks up its origin, and reports the result even if it was true.
+T: Before you repeat a statement this week, go back two steps: where did my source get it, and where did that one get it?
+S: Illusory truth effect, an overview | https://en.wikipedia.org/wiki/Illusory_truth_effect
+S: Firehose of falsehood, an overview | https://en.wikipedia.org/wiki/Firehose_of_falsehood
+C: lippmann
+
+## prebunk | A vaccine for the mind? | mixed
+G: Learn five tricks by heart so that you recognize them in the wild.
+I: In 2022 a team from Cambridge, Bristol and Google published seven experiments with almost 30,000 participants. People watched a clip of a minute and a half explaining a trick. Afterward they were **better at recognizing the trick**, whatever their political views. On YouTube the gain was about five percentage points.
+I: These are the five: **emotional language** that is meant to make you angry before you think. **Incoherence**: arguments that contradict each other. **False dichotomy**: only two options, although there are more. **Scapegoating**: one group is to blame for everything. **Attack on the person** in place of the argument.
+E: "Either we close the border or the country is lost." Two options. "Anyone who is against this hates our children." Attack on the person and emotion. Try the same with a sentence from your own camp. That is the real exercise.
+O: The effect is small and wears off, perhaps within weeks. Some researchers suspect that such training makes people more mistrustful altogether, also toward true reports. A vaccine that also attacks healthy cells would be a bad one.
+L: Mixed. Recognizing a technique improves, and this has been repeated. Whether people then share fewer falsehoods in everyday life is less clear.
+Q: What did the videos teach?
++ To recognize methods, whatever the topic may be
+- To recognize which news outlets can be trusted
+- To recognize which statements have been refuted
+Y: The tricks are few and the topics are endless. So it is cheaper to learn the tricks.
+Q: What is a justified concern about such training?
++ That people might come to distrust true reports too
+- That people might learn to use the tricks for profit
+- That people might stop watching any videos after that
+Y: The aim is to tell apart, not to disbelieve. Whoever rejects everything has not learned to discern.
+Q: Why should you test sentences from your own side?
++ Tricks are hardest to see where you like the result
+- Tricks are used only by people who agree with you
+- Tricks do less harm when the opponent uses them
+Y: That is motivated reasoning from path 3. With the other side everyone is a good critic.
+K: Which of the five tricks do you use yourself, in a quarrel, for instance?
+M: A strong answer gives the actual sentence and says what the honest version would have been.
+T: Find one example of each trick this week. At least two must come from people with whom you agree.
+S: Social media experiment on inoculation, University of Cambridge | https://www.cam.ac.uk/stories/inoculateexperiment
+S: Inoculation theory, an overview | https://en.wikipedia.org/wiki/Inoculation_theory
+C: bernays
+
+## elicitation | Questions that do not sound like questions | mixed
+G: Recognize when someone is drawing information out of you, and respond without being rude.
+I: Counterintelligence means protecting oneself against people who gather information or exert influence in secret. The American security agencies train employees to spot **elicitation**: getting information in what looks like an ordinary conversation. Nobody asks for the secret. They make it pleasant to mention it.
+I: The guide of the defense counterintelligence agency lists methods. **Flattery**: "You must be the most important person there." **A false statement**, so that you correct it. **Criticism**, so that you defend yourself. **Feigned ignorance**, so that you teach. **A confidence of their own**, so that you owe one. **Bracketing**: "Is it more like ten, or fifteen?" **Complaining along with you.** All of them use good qualities: helpfulness, precision, politeness.
+I: The recommended replies are simple. Change the subject. Ask back: "Why do you ask?" Answer vaguely. Point to what is public. Say that you do not know. You **do not owe anyone an answer** because the question was friendly.
+E: At a conference: "I have heard your team lost half its budget." You want to say: "No, only a fifth!" That was the question. Better: "Where did you hear that?"
+O: Almost everyone who does this is simply curious. If you see a spy in every friendly stranger, you will lose more than you protect. The question is not "is this person an agent?" but "do I want this to be known?" That holds in any case.
+L: Mixed. The list comes from long practice, not from experiments. That flattery and the urge to correct people work is easy to observe in yourself.
+Q: Why does a false statement work as a method?
++ People want to correct a mistake, and so they tell
+- People believe a false statement and then pass it on
+- People feel insulted by it and walk away in silence
+Y: The urge to be right is stronger than caution. Experts are especially easy to catch.
+Q: Which reply is in the spirit of the guide?
++ "Interesting that you ask. What is it that makes you curious?"
+- "I am not permitted to tell you the figure of twelve percent."
+- "I know what you are, and I am going to report you at once."
+Y: The second gives away the figure. The third turns a guess into a scene.
+Q: Which question should guide you in such a conversation?
++ Whether you want this information to be passed on
+- Whether the other person looks like a secret agent
+- Whether the other person has already told you a secret
+Y: You cannot see intentions. You can decide what leaves your mouth.
+K: Which of these methods works on you? When did it last do so?
+M: A strong answer names the method and the good quality in you that it uses, and gives a sentence that you would say next time.
+T: In one conversation, notice each time you want to correct something. Do not do it once. See what happens.
+S: Elicitation, Defense Counterintelligence and Security Agency | https://www.dcsa.mil/Portals/91/Documents/CI/DCSA-CI_Elicitation_2021.pdf
+S: Elicitation and recruitment, U.S. Department of the Interior | https://ibc.doi.gov/sites/default/files/HRD/files/Elicitation-Recruitment-Brochure.pdf
+C: suntzu-spies arthashastra
+
+## opsec | What would someone want to know about you? | mixed
+G: Make a simple protection plan for your own life.
+I: In the Vietnam War the American military wondered why the enemy so often knew about raids beforehand. A team with the code name Purple Dragon found that there was hardly any treason. It was **many small, open signs**: routines, radio traffic, notices. The method they developed is called operations security, OPSEC.
+I: It has five steps, and you can use them privately. What do I want to protect? Who could want it? How could they get it? How likely and how bad would that be? What will I do about it? The order protects you against two mistakes: **protecting everything**, and protecting only what comes to mind.
+I: The usual danger is not a secret service but fraud. The attacker presses three buttons: **authority** ("this is your bank"), **urgency** ("in the next ten minutes") and **secrecy** ("tell nobody"). If all three come together, it is a fraud until the opposite is shown. A voice is no longer proof, since it can be imitated.
+E: The call comes: "Grandma, it's me, I had an accident." The protection costs nothing: hang up, and call back on the number that you already have. In addition, agree on a word in the family.
+O: People for whom the danger is real, such as journalists, activists or somebody with a violent former partner, need more than this lesson: they need help from people who know the field. And for everyone else, a life in which nothing can be found out about you is not a goal either.
+L: Mixed. The history of OPSEC is documented. That authority, urgency and secrecy recur in frauds is common experience among investigators. Protection by calling back is logical and cheap.
+Q: What did Purple Dragon find?
++ Harmless looking details added up to a clear picture
+- A small group of officers had sold the plans for money
+- The enemy had broken every one of the American codes
+Y: Each detail by itself seemed trivial. Together they announced the raid.
+Q: What is the first step?
++ To decide what is really worth protecting for you
+- To buy a program that protects all of your devices
+- To find out who might have something against you
+Y: Without this step you protect the wrong thing very well.
+Q: What should you do in the call about an accident?
++ Hang up and call back on a number you already had
+- Ask detailed questions until the caller gets nervous
+- Trust the voice if you have known it for many years
+Y: Changing the channel takes away the attacker's control. Voices can be copied, and good liars are not nervous.
+K: What could somebody do with what can be found out about you in one hour?
+M: A strong answer actually looks, makes a list, and sorts it into "all the same to me" and "change this".
+T: Do three things today: two-step login for your email, a password manager or unique passwords for the most important accounts, and the family word.
+S: Operations security, an overview | https://en.wikipedia.org/wiki/Operations_security
+S: Family emergency scams, Federal Trade Commission | https://consumer.ftc.gov/scams/family-emergency-scams
+C: suntzu-spies
+
+## competing | Do not prove it, try to break it | mixed
+G: Learn the analyst's method for judging a question with incomplete evidence.
+I: Richards Heuer worked for the CIA for decades and then asked himself why intelligent analysts get things wrong. His answer: rarely from too little information. They take the first plausible explanation and **collect what fits it**.
+I: His counter-method is the analysis of competing hypotheses. Write down all explanations that are possible, including the boring one and the unpleasant one. List the evidence. Then go through it **piece by piece** and ask: with which explanation does it not agree? What fits every explanation proves nothing, however impressive it is. The winner is the explanation with the least against it, and not the one with the most in favor.
+I: At the end, two lines that most people leave out: which single piece of evidence carries the whole judgment? And what would I expect to see soon if I were wrong?
+E: A friend has not answered for a week. She is angry; she is ill; the phone is broken; she has a lot to do; the message did not arrive. "She read my last message" fits four of them. "She answered another friend yesterday" excludes several. Look for evidence of the second kind.
+O: Experiments with this method have given mixed results. In some, people were no more accurate than without it. A table can also give a false feeling of precision. What is left is the habit of writing down more than one explanation.
+L: Mixed. Heuer's description of the errors rests on well-known research. The benefit of the complete procedure is poorly established.
+Q: Which evidence is worth the most?
++ Evidence that does not agree with one explanation
+- Evidence that agrees with every explanation you have
+- Evidence that was especially hard for you to obtain
+Y: Only what separates the explanations helps you to choose. Effort is not a measure of value.
+Q: Which explanation wins in Heuer's method?
++ The one that has the least evidence against it
+- The one that has the most evidence in its favor
+- The one that you thought of before all the others
+Y: It is easy to find support for almost anything. That is why he counts contradictions.
+Q: What do experiments with the method suggest?
++ That its benefit is less certain than its fame
+- That it makes any group of analysts always right
+- That it works only for people in secret services
+Y: Use it as a habit of thought and not as a machine for truth.
+K: Take a question that is open for you now. What are at least four explanations?
+M: A strong answer includes one that is unflattering for you and one that is dull, and finds a piece of evidence which would separate them.
+T: Do the table for a real question, on paper. Come back in two weeks and see which one it was.
+S: Psychology of Intelligence Analysis, by Richards J. Heuer | https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/
+S: The analysis of competing hypotheses, an experiment, 2019 | https://strathprints.strath.ac.uk/69049/
+C: heuer
+
+## double-agents | Garbo and his 27 invented spies | well
+G: Learn from a great deception why intelligent people fall for one.
+I: Juan Pujol, a Spaniard who hated the Nazis, offered himself to the British as a spy. They turned him down. So he went to the Germans, pretended to be in London while sitting in Lisbon, and made up reports with the help of a guidebook and a railway timetable. Then the British took him. As **agent Garbo** he invented 27 helpers for his German employers, with careers, quarrels and expenses.
+I: On the night of the landing in Normandy in June 1944 he sent a warning, too late to be of use. That made him more credible than ever. Three days later came the real lie: Normandy was only a diversion, and the main attack was still to come **near Calais**. German divisions stayed there and waited. The Germans awarded him the Iron Cross, and the British made him a member of the Order of the British Empire.
+I: Why did it work? The Germans already expected Calais. The lie came in many small pieces, from sources that seemed independent. The people who had recruited Garbo needed him to be real, since **their own careers depended on him**.
+E: Replace the names: a manager who has praised a consultant to the board is the last to notice that he delivers nothing.
+O: It is a good story, told by the winners. Historians discuss how much the deception mattered compared with bombed railways, bad weather and quarrels in the German command. And the same skills have been used against democracies as well.
+L: Well supported by files that have been opened. The share of the deception in the success of the landing is disputed.
+Q: Why was the warning on the night of the landing sent at all?
++ It built up trust for the greater lie that followed
+- It was sent by mistake by a tired British officer
+- It was meant to give the German soldiers a chance
+Y: True information which no longer helps is the price of credibility.
+Q: Why did the Germans believe in Calais?
++ They had already expected the attack to come there
+- They had seen the ships on their way to that coast
+- They had no agents at all who reported other things
+Y: The best lie confirms. Look most carefully at what you have been waiting for.
+Q: What role did the careers of the German officers play?
++ They had an interest in their own source being genuine
+- They wanted to end the war and helped the British side
+- They competed to unmask the agent before all the others
+Y: Whoever has vouched for a source stops testing it. That is a question to put to yourself.
+K: For which person or idea have you vouched so often that you would no longer notice a fault?
+M: A strong answer names it, says what admitting a mistake would cost, and appoints someone who is allowed to test it.
+T: For one source that you trust, write down what it would have to do to lose your trust. If you cannot think of anything, it is not trust any longer.
+S: Juan Pujol García, an overview | https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa
+S: The Double-Cross System, an overview | https://en.wikipedia.org/wiki/Double-Cross_System
+C: suntzu-spies
+
+## disinformation | A lie with footnotes | well
+G: Know how a planted story is built, so that you can recognize the pattern.
+I: In July 1983 a small Indian newspaper that was friendly to Moscow printed a letter from an anonymous American scientist: AIDS had been made in an American military laboratory. In 1985 a Soviet weekly picked it up and **cited the Indian paper**. A retired East German biophysicist supplied a scientific-looking report. By 1987 the story had been in the press of some 80 countries, in more than 30 languages. In 1992 the head of the Russian foreign intelligence service admitted that his predecessors had been behind it.
+I: The pattern: an old mistrust with a real core, in this case the American government had in fact abused Black patients in the Tuskegee study. A distant source. A detour that hides the origin. An expert. And then **people who pass it on in good faith**.
+I: The internet has shortened the route. In 2016 employees of a company in Saint Petersburg ran American pages both for and against the same causes. In May of that year two such pages called people to opposing demonstrations in Houston, at the same place and the same time. The aim was less to convince than to divide.
+E: When something makes you furious, ask: who gains if people like me are furious at people like them?
+O: "That is all foreign propaganda" has become a trick of its own, for getting rid of uncomfortable criticism. The division existed beforehand. And research on the election of 2016 found little evidence that such posts changed opinions: they reached mostly people who had already made up their minds.
+L: Well supported: that these operations took place. Mixed: how much effect they had.
+Q: Why did the story begin in a distant newspaper?
++ So that others could cite it and the origin stayed hidden
+- So that people in India would be the first to be informed
+- So that the authors would be paid for writing the letter
+Y: It is a kind of money laundering for statements. Each stop makes the source look cleaner.
+Q: What made the lie believable to many?
++ There had been real abuses by the same government
+- There had been a confession by an American officer
+- There had been a similar report from the hospitals
+Y: Real guilt makes a good carrier. One should admit it and reject the lie at the same time.
+Q: What does the research on 2016 warn against?
++ Taking it for granted that such posts changed many minds
+- Taking it for granted that any foreign posts ever existed
+- Taking it for granted that people know what they will vote
+Y: The operation is proven. The effect is a separate question, which has to be shown separately.
+K: Which group are you being taught to despise at present? By whom?
+M: A strong answer names the group and the channel, and compares the picture with one real person from it.
+T: Trace one outrageous report back to its first source. Write down each stop.
+S: Operation Denver, an overview | https://en.wikipedia.org/wiki/Operation_Denver
+S: Internet Research Agency, an overview | https://en.wikipedia.org/wiki/Internet_Research_Agency
+S: Exposure to Russian accounts and the 2016 election, University of Copenhagen, 2023 | https://news.ku.dk/all_news/2023/01/russias-disinformation-campaign-in-the-us-did-not-influence-political-attitudes-or-voting-behavior/
+C: bernays lippmann
+
+## watchers | When the watchers go wrong | well
+G: Judge secret power by who controls it.
+I: Between 1956 and 1971 the FBI ran a program called COINTELPRO against groups that it regarded as subversive. In 1964 it sent Martin Luther King an **anonymous letter** with recordings from hotel rooms, which he understood as a call to kill himself. It set people against each other with forged letters and informers. It became known because in 1971 a few citizens broke into a small office in Pennsylvania and sent the files to newspapers.
+I: In 1975 a Senate committee under Frank Church investigated. The outcome was **permanent oversight** and a special court. In 2013 Edward Snowden showed how far surveillance had grown again. Whether he is a hero or a traitor is still in dispute; that some of what he disclosed was unlawful was later held by a court.
+I: Kautilya, two thousand years ago, advised a king to test his ministers through spies who tempt them to treason. Even he adds a warning: do not make yourself the object of the test, and do not spoil what is pure "like water with poison". Whoever sees everyone as a suspect **produces** suspects.
+E: A company secretly reads its employees' chats to protect itself. It finds two breaches. What else has changed in the building since word got around?
+O: Without secrecy there is no protection against terror and foreign services, and the successes are often not known, because they have to remain secret. That is true. It is also exactly what one would say if there were no successes. That is why others than the watchers themselves have to look.
+L: Well supported by the files and by the Senate's reports.
+Q: How did COINTELPRO become known?
++ Citizens stole files from an office and published them
+- The director reported it to the Senate of his own accord
+- A newspaper had placed one of its reporters in the bureau
+Y: The oversight that existed had failed. That is why the question of who controls matters so much.
+Q: What does Kautilya's warning say?
++ Constant testing can damage the loyalty it looks for
+- Constant testing should begin with the king and queen
+- Constant testing is useful only in a time of open war
+Y: He recommends the method and knows its poison.
+Q: Why is "our successes are secret" not enough?
++ It would sound the same if there were no successes
+- It is always said by people who want to deceive us
+- It shows that secret services never have a success
+Y: A statement that fits every case tells you nothing about this one. That is Heuer's rule.
+K: Whom do you watch, and does the person know about it?
+M: A strong answer looks at the ordinary cases: a partner's location, a child's messages, a colleague's hours. It asks what the person would say about it.
+T: Find out which body oversees the intelligence services of your country, and what it last published.
+S: COINTELPRO, an overview | https://en.wikipedia.org/wiki/COINTELPRO
+S: Church Committee, an overview | https://en.wikipedia.org/wiki/Church_Committee
+C: arthashastra
+
+## sabotage-lesson | How to ruin a meeting, by the secret service | mixed
+G: Recognize sabotage that looks like diligence, also in yourself.
+I: In January 1944 the American wartime secret service wrote a handbook for ordinary people in occupied Europe. Besides slashed tires it recommends: insist on the official channels. Make speeches. Refer everything to **a committee, as large as possible**. Haggle over wording. Come back to what was decided last time. Urge caution. Hold conferences when there is more important work to be done.
+I: One laughs, and then one recognizes last Tuesday. The joke has a serious core: an organization can be **paralyzed without breaking any rule**. For this reason the behavior is almost impossible to prove. Whether it is malice or habit makes no difference to the result.
+E: Take the eight points for organizations as a checklist for your last meeting. How many were ticked? By whom? By you?
+O: Caution, minutes and responsibilities exist for good reasons. Someone who calls every objection sabotage has found an elegant way to get rid of objections. Ask whether the objection names a condition under which it would be satisfied.
+L: The handbook is genuine and was declassified. How often it was used and with what success is not known.
+Q: Why is this kind of sabotage hard to prove?
++ Every single act looks like care or like duty
+- Every single act is carried out during the night
+- Every single act is ordered by somebody else
+Y: It uses the rules. Only the total does harm.
+Q: How do you tell a real objection from a delay?
++ It says what would have to happen for it to be met
+- It is presented in a friendly and very calm manner
+- It comes from the person with the most experience
+Y: "Yes, if ..." can be worked with. "One should think it over again" has no end.
+Q: What follows if malice and habit have the same result?
++ Change the procedure instead of searching for the culprit
+- Find the culprit first, before you change the procedure
+- Let things be, since habits cannot be changed in any case
+Y: A smaller group, a date and a person who decides work against both.
+K: Which point on the list is your favorite? What does it protect you from?
+M: A strong answer picks one honestly and names the fear behind it: being wrong, being alone, or being finished.
+T: Try the reverse in your next meeting: fewer people, a decision at the end, and a name beside it.
+S: Simple Sabotage Field Manual, Project Gutenberg | https://www.gutenberg.org/ebooks/26184
+C: sabotage

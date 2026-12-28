@@ -1,6 +1,6 @@
 # Self-mastery
 
-A daily self-study course: fourteen paths, hard problems, a library, a Mirror page and a logbook. Private.
+A daily self-study course: twenty paths, hard problems, a library, a Mirror page and a logbook. Private.
 
 - **App:** plain HTML, CSS and JavaScript. It is published as a private Claude artifact, where it saves progress per person. Opened anywhere else, it saves on that device only.
 - **Connector:** `mcp/`, a read-only MCP server with the course content.

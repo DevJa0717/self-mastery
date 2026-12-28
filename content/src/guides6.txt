@@ -1,0 +1,374 @@
+@ smith-masters
+B: Adam Smith was a professor of moral philosophy in Glasgow. The Wealth of Nations appeared in March 1776, after about ten years of work. The passage comes from the chapter on wages. The short paragraph at the end, about "a conspiracy against the public", comes from a later chapter in the same book.
+B: In Britain at that time agreements between workers were a crime under a number of acts of parliament. A general ban came in 1799 and 1800. For agreements between masters there was no comparable law. Smith writes this down as a plain fact, and one has to listen in order to hear his anger.
+W: He starts coolly, like a man describing a lever. Two parties, two interests. Then he asks who has the longer arm. The reasons follow one after another: fewer in number, the law on their side, reserves.
+W: In the second half he turns from the facts to **what one hears about them**. This is the modern part. He explains why public opinion has a false picture of who is conspiring, and he needs no wicked journalists for it. What is usual is no news.
+P: In the long run, the workman may be as necessary to his master as his master is to him; but the necessity is not so immediate || All of bargaining in one sentence. Both need each other, and one of them needs the other **tomorrow**. Look for this small word "immediate" in every dispute.
+P: Masters are always and everywhere in a sort of tacit, but constant and uniform, combination, not to raise the wages of labour above their actual rate || "Tacit" means that they need no meeting. Each knows what is not done. An economist today would speak of implicit collusion.
+P: They are desperate, and act with the folly and extravagance of desperate men || He does not defend the violence, and he explains it. Compare the rule from path 19: explaining is not excusing.
+P: No society can surely be flourishing and happy, of which the far greater part of the members are poor and miserable || Against the opinion of his age, according to which low wages were needed to keep people industrious. The standard for wealth is the majority.
+P: it ought to do nothing to facilitate such assemblies, much less to render them necessary || Here one sees that he is no socialist. He distrusts businessmen who meet, but he does not want to forbid them to meet. He wants the state to stop helping them.
+D: To whom does Smith belong? Both the right and the left quote him. The historian Emma Rothschild and the economist Amartya Sen have shown how much the later hero of the market leaves out. Defenders of the free market reply that his cure is still theirs: competition, and fewer privileges.
+D: Has the picture of the longer arm survived? Where people can change jobs easily, less of it does. Where there is one large employer, or where a visa depends on the job, it is as good as new.
+A: Marx read Smith thoroughly and took over much of the analysis, with a different ending. In labor law, in antitrust law and in the debate on the minimum wage the passage is still quoted.
+R: Where do you know of an agreement about which no one ever speaks, because it is "the natural state of things"?
+R: Rewrite the paragraph on who can hold out longer for a tenant and a landlord.
+S: The Wealth of Nations, Project Gutenberg | https://www.gutenberg.org/ebooks/3300
+S: Smith's Moral and Political Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/smith-moral-political/
+
+@ manifesto
+B: At the end of 1847 a small secret society of mostly German craftsmen in London, the Communist League, commissioned a statement of its aims from Marx and Engels. It was finished in Brussels in January and printed in London in February 1848, 23 pages in a dark green cover. Hardly anyone noticed it. It became famous only from about 1870.
+B: 1848 was a year of hunger and unemployment. The industry which is described here existed at that time only in parts of England, Belgium and a few other places. So Marx was describing less what he saw than what he thought was coming. This is why it often reads better now than it can have read then.
+W: This is the first of four chapters, "Bourgeois and Proletarians", complete. It has the shape of a drama. First act: a new class breaks open the old world. Second act: it calls up powers that it can no longer control. Third act: it has produced the people who will bury it.
+W: Watch the verbs. For pages the bourgeoisie is the subject: it has destroyed, drowned, stripped, created. The workers appear late and at first only suffer. The style is that of a hymn, and the object of the hymn is the opponent.
+P: The history of all hitherto existing societies is the history of class struggles || A bold beginning, and false if you take it literally: wars of religion, plagues, inventions and love have also made history. Engels later added a footnote limiting it to written history. As a question it is worth a great deal: who had to work for whom here?
+P: All that is solid melts into air, all that is holy is profaned || In German something more like "all that is of rank and standing evaporates". The English version of 1888 by Samuel Moore, approved by Engels, is the more famous. There is grief in it as well as triumph.
+P: It has converted the physician, the lawyer, the priest, the poet, the man of science, into its paid wage labourers || Many people in professions read this today with a slight shock. The halo has gone, and what is left is a time sheet.
+P: It has created enormous cities, has greatly increased the urban population || Here you find the unpleasant expression "idiocy of rural life". In 1848 the word still had something of the Greek idiotes, a person who lives for himself. It was no compliment in any case.
+P: What the bourgeoisie, therefore, produces, above all, is its own grave-diggers || An image that has decided more lives than most laws. It is a metaphor in the place of a proof. Check at this point what exactly has been shown up to now.
+D: Economists dispute whether workers "sink deeper". In the richest countries wages rose from about the middle of the nineteenth century. Marxists have answers: the misery was exported; the reforms were won only out of fear; the share matters and not the amount. Each answer saves the theory and makes it harder to refute.
+D: What is Marx's responsibility for what was done in his name? The text calls for the overthrow of a system and says next to nothing about how power is to be limited afterward. Bakunin warned already in the 1870s of a new class of rulers. Those who defend him say that he would have been the first to be arrested.
+A: It has been translated into most of the written languages of the world. In 2013 it was entered in UNESCO's Memory of the World register, together with the first volume of Capital.
+R: Read only the sentences about world trade. Who would sign them today?
+R: Where does description stop and prophecy begin? Draw a line at the place.
+S: The Communist Manifesto, Project Gutenberg | https://www.gutenberg.org/ebooks/61
+S: Karl Marx, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/marx/
+
+@ debs
+B: On 16 June 1918 Eugene V. Debs, 62 years old and not in good health, spoke in a park in Canton, Ohio. He had just visited three comrades in the prison nearby. He told workers that they had always been the ones sent to die in wars that others declared. Under the Espionage Act, tightened a month earlier, this was enough.
+B: At the trial he called no witnesses. He admitted every word. On 14 September, before the sentence, he was allowed to speak. That is the text here, as his party's friends printed it in 1919.
+W: He speaks to the judge courteously, thanks him, and accepts nothing. The construction is that of a sermon: a confession ("I am not one bit better"), a testimony from his own life, the picture of the suffering, a vision, a blessing. Debs was no churchgoer. He knew what his listeners knew by heart.
+W: Notice how he separates persons and system. Rockefeller appears by name, with his income, and with the assurance that Debs would help him if he were in need. That is a tactic, and it is also his belief.
+P: while there is a lower class, I am in it; while there is a criminal element, I am of it; while there is a soul in prison, I am not free || Three times the same form, each time closer to the skin: in, of, not free. Compare Terence and John Donne. The last clause was literally true of him a few months later.
+P: I could have been in Congress long ago. I have preferred to go to prison || A proud sentence, and true: he had sat for one term in the state legislature of Indiana and had been offered more. He turns the court's punishment into his own decision. This is Frankl's last freedom, in the mouth of a railwayman.
+P: They have been fed to industry. Their lives have been coined into gold || About the children in the textile mills. In 1910 nearly two million children under sixteen were counted as workers. He does not say "child labor". He says what happens to them.
+P: I am simply opposing a social order || The distinction between hating a person and opposing an arrangement. It is easy to state and hard to keep to in a movement.
+P: the cross is bending, the midnight is passing, and joy cometh with the morning || Sailors in the south told the time by the Southern Cross. The end comes from Psalm 30. He is promising something that he cannot know. Compare the word "inevitable" in the Manifesto.
+D: Should he have been allowed to say it? The Supreme Court confirmed the sentence unanimously in March 1919; Justice Holmes wrote the opinion. A few months later the same Holmes began to change his mind and wrote the dissent that became a foundation of free speech in America. For Debs it came too late.
+D: Is the picture of the "five per cent" right? He gives no source. Historians estimate that around this time the richest one percent alone held well over a third of the wealth. So his direction is right, while the exact figures cannot be confirmed.
+A: In November 1920 more than 900,000 people voted for prisoner number 9653. On Christmas Day 1921 Harding let him go, and received him at the White House the next day. The first sentence is still quoted by politicians, and usually without the name of the party.
+R: What does he give the court, and what does he refuse it?
+R: Where do you talk about a person although you mean an arrangement, or the other way around?
+S: Eugene V. Debs, an overview | https://en.wikipedia.org/wiki/Eugene_V._Debs
+
+@ wilde-soul
+B: Oscar Wilde published this essay in February 1891, in the same year as the book version of Dorian Gray. He is said to have written it after hearing a lecture by Bernard Shaw. He was at the height of his success. Four years later he sat in prison at hard labor.
+B: Socialism was a fashionable subject in London at that time: Fabians, William Morris, the great dock strike of 1889. Wilde had read some of it and took from it what suited him. What you have here is about the first third.
+W: His tool is the paradox. He takes a sentence that everybody nods at (charity is good, thrift is a virtue, disobedience is bad) and turns it around. At first it seems a joke. Then you notice that you have no answer ready.
+W: Beneath the wit there is an actual argument: whoever relieves poverty makes it bearable and thereby prolongs it. And a second one, against his own side: a socialism with inspectors would be worse than what exists.
+P: The majority of people spoil their lives by an unhealthy and exaggerated altruism || Provoking for anyone in a caring profession. Before you throw the page away, ask what he means: that one is **forced** into it by conditions which ought not to exist.
+P: their remedies are part of the disease || The hard core. Does the food bank help the people in the queue, or a system that needs food banks? It is possible to answer "both", and then one has to say what one does about the second.
+P: Disobedience, in the eyes of anyone who has read history, is man’s original virtue || He has turned original sin into original virtue with a single word. Which rights that you have do you owe to someone who broke a law?
+P: to recommend thrift to the poor is both grotesque and insulting. It is like advising a man who is starving to eat less || Still useful against advice columns.
+P: If the Socialism is Authoritarian; if there are Governments armed with economic power as they are now with political power || Written 26 years before the Russian Revolution. One of the clearest warnings came from a man in a velvet jacket.
+D: Then he makes a serious mistake, and you should catch him at it. He claims that the enslaved in America did hardly anything for their own freedom. That is **false**. There were revolts and escapes throughout, and about 180,000 Black soldiers fought for the Union. Du Bois wrote in 1935 of a general strike of the enslaved. Wilde is repeating what a gentleman in London had heard. This is testimonial injustice, in a text on liberation.
+D: Is this socialism at all? George Orwell reviewed the essay in 1948 and found it touching and naive: Wilde assumed that machines would do the work and that there was enough of everything. Others see in this assumption the actual point, since without abundance there is no freedom.
+A: The essay was banned in tsarist Russia and read there all the more. In the 1960s it was discovered again. It is one of the few texts that both anarchists and lovers of art regard as their own.
+R: Which of his reversals can you not refute?
+R: Where do you help in such a way that nothing has to change?
+S: The Soul of Man under Socialism, Project Gutenberg | https://www.gutenberg.org/ebooks/1017
+S: The Soul of Man Under Socialism, an overview | https://en.wikipedia.org/wiki/The_Soul_of_Man_Under_Socialism
+
+@ keynes-before
+B: John Maynard Keynes was 36 and a member of the British delegation to the peace conference in Paris when he resigned in anger in June 1919. He thought that the sums demanded of Germany were impossible to pay and the treaty a preparation for the next catastrophe. Within a few months he wrote The Economic Consequences of the Peace. It became a worldwide success.
+B: This passage is in the second chapter. Before he shows what has been destroyed, he shows what there was.
+W: A long sentence that behaves like the thing it describes: it glides from the telephone to the tea to the stock exchange without meeting resistance. One comfortable half-sentence hangs on the next, until "normal, certain, and permanent" falls.
+W: Then comes the snake. The wars and rivalries that will destroy all this were known to the Londoner. He read about them every day. They were **amusements** to him.
+P: The greater part of the population, it is true, worked hard and lived at a low standard of comfort || The polite admission. "Were, to all appearances, reasonably contented" is the view from a certain window. Miners and dockers were on strike in great numbers in those years.
+P: The inhabitant of London could order by telephone, sipping his morning tea in bed, the various products of the whole earth || Read that and look at your own phone. More than a hundred years lie in between, and two world wars.
+P: without knowledge of their religion, language, or customs, bearing coined wealth upon his person || A small malicious detail. The world lay open to him, and he did not need to know it. That those customs might have opinions about him did not occur to him.
+P: he regarded this state of affairs as normal, certain, and permanent, except in the direction of further improvement || The most important sentence. Everyone thinks that he himself does not think this.
+D: Was he right about the peace treaty? Generations believed him. The French economist Étienne Mantoux objected, in a book published in 1946 after his death, that Germany could have paid but did not want to, and that Keynes had helped to make the victors feel guilty. Today's historians mostly think the sums were bearable economically and disastrous politically.
+D: The golden age before 1914 had an underside of which he hardly speaks: the colonies from which many of the products came. Anyone in the Congo in 1910 would have described this era in other words.
+A: The passage is quoted whenever globalization is in trouble: in 2008, in 2016, in 2020, in 2022.
+R: What are the "amusements" in your daily news?
+R: Write the paragraph for the present: "The inhabitant of ... could, in 2026, ..."
+S: The Economic Consequences of the Peace, Project Gutenberg | https://www.gutenberg.org/ebooks/15776
+S: The Economic Consequences of the Peace, an overview | https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace_(book)
+
+@ owen
+B: Wilfred Owen was 24 when he wrote the first draft of Dulce et Decorum Est in October 1917, in a hospital in Edinburgh, where he was being treated for shell shock. There he met Siegfried Sassoon, who encouraged him. He could have stayed in England. He went back to the front and was killed on 4 November 1918. The telegram reached his parents, it is said, while the bells were ringing for the armistice.
+B: The Latin comes from Horace: "It is sweet and fitting to die for one's country." Every English schoolboy knew it. The line stood in the chapel of the military academy at Sandhurst. In an early draft the poem was dedicated "to a certain poetess", Jessie Pope, who wrote cheerful verses to get young men to enlist.
+W: The first poem has three movements. A slow one: exhausted men, in lines that limp. A sudden one: gas. Then two lines alone, a dream that keeps returning. And finally a speech to you, a single sentence twelve lines long: if you could see, if you could hear, then you would not.
+W: The second is a parable. It keeps to the biblical tale of Abraham and Isaac nearly word for word. The belts and trenches slip in almost without being noticed. Up to the penultimate line one expects the familiar ending.
+P: Bent double, like old beggars under sacks || The first line takes away everything one knows from posters. They are young, and they look like old women. The word "beggars" falls exactly where "heroes" was expected.
+P: Gas!  GAS!  Quick, boys!—An ecstasy of fumbling || "Ecstasy" is the most disturbing word in the poem. It means being beside oneself, and it describes fingers that cannot find a strap.
+P: As under a green sea, I saw him drowning || He sees it through the panes of his mask. He is safe and has to look on. Drowning on land is what chlorine and phosgene do. It is an accurate description.
+P: My friend, you would not tell with such high zest || "My friend" is ice cold. He turns to the person who has been handing the line down: the teacher, the poetess, and the reader too.
+P: But the old man would not so, but slew his son, / And half the seed of Europe, one by one || An angel has offered a way out: sacrifice your **pride** instead. The old man prefers the son. The two last lines rhyme, for the first time in the poem, and the trap snaps shut.
+D: W. B. Yeats left Owen out of a great anthology in 1936: "passive suffering is not a theme for poetry". Today that seems absurd. But the question has remained: does the poem show **why** there was war, or does it only make us feel? And there were soldiers who found Owen's view too bleak and spoke of comradeship and purpose.
+D: Horace deserves some justice. In his ode the point is that death also catches the one who runs away. He himself had thrown away his shield at Philippi, as he admits with a smile.
+A: For many people these poems have become the First World War. Benjamin Britten set the parable to music in his War Requiem of 1962.
+R: Read the gas stanza aloud. Where do you run out of breath?
+R: What is the "Old Lie" in your surroundings, in which language is it said, and by whom to whom?
+S: Dulce et Decorum est, an overview | https://en.wikipedia.org/wiki/Dulce_et_Decorum_est
+S: Poems, by Wilfred Owen, Project Gutenberg | https://www.gutenberg.org/ebooks/1034
+
+@ three-promises
+B: In 1915 Britain was in difficulties. The attack at Gallipoli had failed. Sir Henry McMahon, High Commissioner in Cairo, exchanged letters with Hussein, the Sharif of Mecca. He was to rise against the Ottomans. The first text comes from the letter of 24 October 1915.
+B: In the same winter Sir Mark Sykes and François Georges-Picot sat over a map with colored pencils. Their agreement was confirmed in May 1916. The Bolsheviks found it in the archives after the revolution and published it in November 1917, a few weeks after the third text, the letter of Foreign Secretary Balfour to Lord Rothschild.
+W: Three kinds of text. The first is **diplomatic fog**: "portions of Syria", "without prejudice", "without detriment". The second is a **contract** among partners who understand each other, with zones and colors. The third is a **sentence polished for months**, in which each word was fought over in the cabinet.
+W: Read them for grammar. Who acts? Who gets something? Who is spoken **about**? The people who lived in these lands appear in all three only as an object or in subordinate clauses.
+P: portions of Syria lying to the west of the districts of Damascus, Homs, Hama and Aleppo cannot be said to be purely Arab, and should be excluded || The most disputed line. Is Palestine to the west of Damascus? The British government said later that it had been meant. Hussein's side said that it was never mentioned. Look at a map and decide.
+P: shall be allowed to establish such direct or indirect administration or control as they desire || Allowed by whom? By each other. That is a sentence in which power speaks quite openly, because it does not expect to be overheard.
+P: the establishment in Palestine of a national home for the Jewish people || "A national home" was no legal term. It was chosen in order to avoid the word state. And "in Palestine" is not "Palestine as". For Jews who were being persecuted in Russia and Poland it was nevertheless a door that opened.
+P: nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities in Palestine || About nine tenths of the population, called by what they are not. Their political rights are not mentioned, although the last clause speaks of the "political status" of Jews in other countries. The only Jewish member of the cabinet, Edwin Montagu, was against the declaration, because he feared for exactly that status.
+D: Were they lies? Some historians see a cynical empire that promised the same thing three times. Others see different offices which did not talk to each other, under pressure and in the hope that it would work out somehow. For those affected this difference was not of great importance.
+D: Did Britain want to help the Jews, or did it want to secure the Suez Canal and win support in America and Russia? Balfour had been prime minister when Britain restricted Jewish immigration in 1905. Motives can be mixed.
+A: The first text was a disappointed hope for many Arabs, the second a word for betrayal, the third for some a birth certificate and for others a verdict. In 2014 the Islamic State made a video entitled The End of Sykes-Picot.
+R: Which word in each text opens a back door?
+R: Tell the same story in three sentences, once as a village elder near Nablus and once as a Jewish student in Kyiv in 1917.
+S: McMahon-Hussein Correspondence, an overview | https://en.wikipedia.org/wiki/McMahon%E2%80%93Hussein_Correspondence
+S: The Balfour Declaration, Avalon Project | https://avalon.law.yale.edu/20th_century/balfour.asp
+
+@ long-telegram
+B: George Kennan was 42, second in command at the embassy in Moscow, spoke excellent Russian, and was in bed with a cold, fever and toothache when a question came from Washington: why are the Soviets being so difficult? On 22 February 1946 he dictated an answer of over 5,000 words. He later wrote that he had felt that at last they had asked.
+B: The war had been over for half a year. Many in Washington still hoped for cooperation. Others were already thinking of the next war. Kennan offered a third way between the two.
+W: He split it into five parts, "like an eighteenth-century Protestant sermon". What you have here is the diagnosis in the middle and the practical conclusions at the end. The missing articles come from the telegraph: every word had to be paid for.
+W: The logic is that of a physician: symptoms, history, prognosis, and then hygiene for the healthy. Notice how little he speaks about weapons.
+P: At bottom of Kremlin's neurotic view of world affairs is traditional and instinctive Russian sense of insecurity || He looks for the cause of aggression in fear. This is a sober judgment and not an apology. But "neurotic" is also a word with which one can stop listening.
+P: Impervious to logic of reason, and it is highly sensitive to logic of force || Washington underlined this sentence, and with it an arms race can be justified. Kennan claimed later that he had meant mainly political strength.
+P: with which doctor studies unruly and unreasonable individual || Good advice, arrogant picture. In it, only one side is ill.
+P: There is nothing as dangerous or as terrifying as the unknown || His argument for educating the public. A few years later the politics of fear took over just the same.
+P: the greatest danger that can befall us in coping with this problem of Soviet communism, is that we shall allow ourselves to become like those with whom we are coping || The last sentence, and the best. In the same months began the loyalty tests, and later came secret coups. He himself had a hand in founding covert operations and called it the greatest mistake he ever made.
+D: Was he right? The Soviet Union did in the end collapse from within, as he had thought possible. His admirers call this one of the best forecasts in diplomacy. Critics say that containment cost millions of lives, in Korea and Vietnam above all. Kennan himself was against the war in Vietnam. In 1997, at 93, he called the eastward expansion of NATO a "fateful error". Whether he was right about this too is being argued bitterly, since the countries of Eastern Europe wanted to join for reasons of their own.
+D: Recently opened Soviet documents show that Stalin acted from both ideology and fear for security. Historians weigh the two differently.
+A: The telegram is taught in every school of diplomacy. Since about 2020 people have been writing "longer telegrams" about China.
+R: Replace "Soviet" by the name of a person with whom you are in conflict. What remains useful?
+R: In what have you become like the one you are fighting?
+S: The Long Telegram, full text, National Security Archive | https://nsarchive2.gwu.edu/coldwar/documents/episode-1/kennan.htm
+S: George F. Kennan, an overview | https://en.wikipedia.org/wiki/George_F._Kennan
+
+@ eisenhower
+B: Dwight D. Eisenhower had commanded the landing in Normandy and had then been president for eight years. On 17 January 1961, three days before the inauguration of John F. Kennedy, he said farewell on television. Drafts of the speech have been found which go back to 1959. So the warning was no mood.
+B: The background: a nuclear arsenal which had grown under him from about a thousand to over twenty thousand warheads, and constant talk of a "missile gap", which he knew from secret photographs did not exist. He could not say so publicly.
+W: The speech is built on balance. For every "but" there is a "yes". Arms are necessary **and** they are dangerous. Research needs the state **and** can be bought by it. You can draw it as a pair of scales.
+W: The famous phrase was "military-industrial complex". Drafts had a longer version, and people argue about whether Congress was once included in it. Since he was speaking as a general, nobody could call him naive.
+P: Until the latest of our world conflicts, the United States had no armaments industry || Something that to us looks eternal was for him new, within his own life. That is the use of old people in politics.
+P: we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex || "Or unsought" is the clever part. No villain is needed. Jobs in every district, careers and habits are enough.
+P: Only an alert and knowledgeable citizenry can compel the proper meshing || He does not hand the task to a committee but to you. "Compel" is a strong word.
+P: a government contract becomes virtually a substitute for intellectual curiosity || The second warning, which is seldom quoted. Whoever has written a grant application knows what he means.
+P: public policy could itself become the captive of a scientific-technological elite || The third. It is popular with people who do not want to hear what research has found. But he says "equal and opposite danger". He wants neither contempt nor submission.
+D: Did he act on it himself? Under him the CIA overthrew governments in Iran and Guatemala, and military spending was a larger part of the economy than it is now. Critics call the speech a confession that came too late. Others say that he had held back a much larger arms build-up.
+D: Has the prophecy come true? The arms companies are powerful, but as a share of the economy the military budget has shrunk since then from about nine percent to about three. Which figure is the right one: the share, the amount, or the number of wars?
+A: The speech is quoted by the left and the right, each of which reads its own half. Today many replace "armaments" by "data".
+R: Which necessary institution in your life has acquired interests of its own?
+R: What would "alert and knowledgeable" look like in practice, on one evening a month?
+S: Eisenhower's farewell address, an overview | https://en.wikipedia.org/wiki/Eisenhower%27s_farewell_address
+S: Farewell Address, Avalon Project | https://avalon.law.yale.edu/20th_century/eisenhower001.asp
+
+@ lippmann
+B: Walter Lippmann was 32 when Public Opinion came out in 1922. He had founded a magazine, advised President Wilson, and written leaflets which were dropped over German lines. Two years before, he and a colleague had shown how badly the New York Times had reported on the Russian Revolution: the paper had seen "not what was, but what men wished to see".
+B: Before the book begins he prints the allegory of the cave from Plato's Republic. Then follows the story of the island. Whether it is true or invented he does not say.
+W: He moves from the small to the large. An island, sixty days without mail. Then Europe, the same with six hours. Then all of us, at all times. In the end a thought experiment has become a condition.
+W: In the third paragraph he takes away the last way out, namely to think that this happened to earlier people. "They diagnosed evil and hanged old women." The list is comical and gets darker.
+P: For six strange weeks they had acted as if they were friends, when in fact they were enemies || Say it slowly. What does "in fact" mean here? On the island, friendship was a fact. The enmity was a report. Lippmann is on the side of the report. You need not be.
+P: They trusted the picture in their heads || The phrase from which the chapter takes its name. We do not trust the picture because we have tested it, but because it is the only one we have.
+P: whatever we believe to be a true picture, we treat as if it were the environment itself || The core. The consequences are real, even when the picture is false. Later sociologists called this the Thomas theorem.
+P: They started for the Indies and found America || An error with results. It shows that acting on a false picture does not have to fail. It only leads to somewhere other than one thought.
+P: it takes as fact, not what is, but what it supposes to be the fact || The conclusion for politics: opponents do not simply have different values. They live in different worlds, and each regards the other as mad or wicked.
+D: What follows? Lippmann wanted independent bureaus of experts who would prepare the facts. John Dewey called the book perhaps the most effective indictment of democracy ever written, and answered in 1927 that the cure was better communication among citizens. Every debate about fact checking repeats the two positions.
+D: One example is itself a false picture. That a caliph burned the library of Alexandria is a legend, first attested centuries later, which hardly any historian believes today. Lippmann trusted the picture in his head. You could not wish for a better proof of his thesis.
+A: The word "stereotype" in today's sense comes from this book, and so does the phrase "the manufacture of consent", which Herman and Chomsky later took over. See the lesson "What the news leaves out".
+R: Which island are you on now? What does the mail bring?
+R: What do you know "in fact" about the group that you disagree with most?
+S: Public Opinion, Project Gutenberg | https://www.gutenberg.org/ebooks/6456
+S: Public Opinion, an overview | https://en.wikipedia.org/wiki/Public_Opinion_(book)
+
+@ bernays
+B: Edward Bernays was born in Vienna in 1891 and came to New York as an infant. Sigmund Freud was his uncle twice over: his mother was Freud's sister, and his father was the brother of Freud's wife. In the First World War he worked for the American government's propaganda office. In 1928, when this book came out, he was 36 and the best known man in a trade to which he had given a name: counsel on public relations.
+B: "Propaganda" was originally a church term, for the spreading of the faith. The war had ruined the word. Bernays tried to rescue it with this title. That failed. The method did not.
+W: This is the first chapter, "Organizing Chaos". It uses what it describes. It begins with a shock, then makes the shock look normal, and then makes it look necessary. Three times comes the same turn: "In theory" everyone decides for himself. "In practice" that would be impossible.
+W: Look out for "we". "We have voluntarily agreed." When was that? With whom?
+P: Those who manipulate this unseen mechanism of society constitute an invisible government which is the true ruling power of our country || Written by an opponent, this would be a conspiracy theory. Written by a provider, it is advertising: hire me.
+P: This is a logical result of the way our democratic society is organized || The step from "it is so" to "it has to be so". Everything hangs on this hinge, and he does not prove it.
+P: society consents to have its choice narrowed to ideas and objects brought to its attention through propaganda of all kinds || This is where his language becomes slippery. Read the sentence before it: nobody can test all soaps. That is true. It does not follow that the soap makers should decide what we hear.
+P: committees of wise men who would choose our rulers, dictate our conduct || A classic false dichotomy: either propaganda or dictatorship. Libraries, consumer tests, schools and a free press do not appear. Compare the five tricks in the lesson "A vaccine for the mind".
+D: Bernays thought of himself as a liberal and believed that he was protecting democracy from the mob. In his memoirs he reports that a journalist told him in 1933 that Goebbels had his book on the shelf. He was shocked, he writes. Whether this is so depends on his own word.
+D: In the 1950s he worked for the United Fruit Company and prepared American opinion for the coup in Guatemala. Here one sees what "organizing chaos" can mean for the people who are the chaos.
+D: How powerful are such people? Scholars of advertising find mostly modest effects. The book itself is the best piece of public relations for public relations.
+A: His campaigns for bacon at breakfast and for cigarettes are taught in every course on marketing. Adam Curtis's film The Century of the Self (2002) made him known to a wider public.
+R: Underline each "must", "necessary" and "logical". Which of them has a reason?
+R: Write his first sentence so that it would be true and he could not use it.
+S: Propaganda, Project Gutenberg | https://www.gutenberg.org/ebooks/61364
+S: Edward Bernays, an overview | https://en.wikipedia.org/wiki/Edward_Bernays
+
+@ suntzu-spies
+B: The Art of War is ascribed to Sun Wu, a general of about 500 BCE. It is not certain that he existed. Most scholars date the text to the fifth or fourth century BCE, the time of the Warring States, when kingdoms swallowed one another. In 1972 bamboo strips with parts of the book were found in a grave from the second century BCE.
+B: The chapter on spies is the last of the thirteen. That is a statement in itself: the book begins with calculation and ends with knowledge. The translation of 1910 is by Lionel Giles of the British Museum.
+W: He begins with costs. A thousand ounces of silver a day, seven hundred thousand households that cannot work. Against this he sets what a spy costs. The argument for espionage is **humane** here: whoever saves on information pays with people.
+W: Then come a classification with five kinds, rules for how to deal with them, and the conclusion that everything depends on one of them, the converted spy. The form is short sentences to be learned by heart.
+P: is the height of inhumanity || Surprising in such a book. It is the ignorance of a leader that is called inhuman, and not deception. Think of organizations that save on listening and pay for it with staff.
+P: Knowledge of the enemy’s dispositions can only be obtained from other men || Not from spirits, not from analogies with the past, not from calculation. In a time of oracle bones this was enlightened. In the age of data it is a useful reminder.
+P: Having doomed spies, doing certain things openly for purposes of deception, and allowing our own spies to know of them and report them to the enemy || Here it becomes dark. One's own people are given false information so that they will betray it under torture. The word "doomed" says how that ends. The text does not raise its voice.
+P: Without subtle ingenuity of mind, one cannot make certain of the truth of their reports || The actual difficulty in all intelligence work: not to get reports, but to know which ones are true. Heuer's book is a commentary on this line.
+P: They cannot be properly managed without benevolence and straightforwardness || Cunning toward the enemy, honesty toward one's own sources. Is that possible, though, beside the doomed spies?
+D: Confucian scholars despised the book for a long time. War by deception was beneath a gentleman, and the philosopher Xunzi argued that an army of loyal people cannot be deceived in this way. Others saw in it the only honest book on the subject.
+D: In the West it is sold to managers. That is a misunderstanding with consequences: whoever treats colleagues as an "enemy" gets what he expects. Read defensively it is worth more: which of the five could be sitting beside you?
+A: It is read at military academies all over the world. Mao Zedong quoted it often, and so did the North Vietnamese general Vo Nguyen Giap.
+R: Where do you save "a hundred ounces of silver" and pay a thousand a day for it?
+R: Which rule in this chapter could you defend to someone's face?
+S: The Art of War, Project Gutenberg | https://www.gutenberg.org/ebooks/132
+S: The Art of War, an overview | https://en.wikipedia.org/wiki/The_Art_of_War
+
+@ arthashastra
+B: The Arthashastra is a handbook on government in Sanskrit. Tradition names as its author Kautilya, the adviser of Chandragupta, who founded the Maurya empire about 320 BCE. Most scholars today think that it was put together by several hands between the second century BCE and the third century CE. It was lost for centuries. In 1905 a scholar from Mysore, R. Shamasastry, received a palm leaf manuscript from a pandit and published it in 1909. The translation here is his.
+B: Its subject is artha: wealth, advantage, power. It deals with taxes, mines, elephants, divorce and poison, all in the same calm voice. Beside it stood other books on dharma, on what is right. A ruler was supposed to know both.
+W: Four tests, for religion, money, love and fear, all built in the same way. A false friend comes with an offer: we all think so, what do you think? Whoever refuses is "pure". Then the officials are assigned to posts according to which test they passed, like materials according to strength.
+W: Before the end the tone breaks. After the teachers have been quoted, Kautilya himself speaks, with "never" and with a picture.
+P: this attempt is to the liking of all of us; what dost thou think ? || The core of every seduction into complicity: everyone else has already agreed. It is worth knowing the sentence, in politics, in firms and among friends.
+P: those whose purity has been tested under monetary allurements shall be employed in the work of a revenue collector || A sober insight: nobody is incorruptible in every respect. One can withstand money and fall for flattery. So ask **against what** somebody has been tested.
+P: nor shall he vitiate the pure like water with poison || The great objection, from the author himself. A temptation can create what it is looking for. Whoever has once thought about murder, even in a test, is no longer the same.
+P: may not, when once vitiated and repelled under the four kinds of allurements, return to and recover its original form || Mistrust leaves traces, also in those who pass. Leaders who put their people to secret tests should learn this sentence by heart.
+D: Max Weber wrote in 1919 that compared with this book Machiavelli's Prince is harmless. Others object that the Arthashastra also obliges the king to look after widows and orphans, and says that in the happiness of his subjects lies his happiness. Both are in it. The sociologist would say: a state that cares, and a state that watches, are often the same state.
+D: The translation is over a hundred years old, and some terms are disputed. The passage on caste at the beginning (a priest who refuses to teach an outcaste) is a **pretext** in a staged play. One should not mistake it for a reform.
+A: Police forces and services all over the world use sting operations of this kind. Courts then have to decide whether a person was caught or was made into a criminal. This is called entrapment, and it is Kautilya's own question.
+R: Under which of the four tests would you be the most likely to fall?
+R: What would you find out by a secret test of a friend, and what would you lose?
+S: Arthashastra, an overview | https://en.wikipedia.org/wiki/Arthashastra
+S: Kautilya, an overview | https://en.wikipedia.org/wiki/Chanakya
+
+@ sabotage
+B: The Office of Strategic Services was the American wartime secret service and the predecessor of the CIA. On 17 January 1944 it issued the Simple Sabotage Field Manual, a booklet of about thirty pages. Parts of it were to reach people in occupied countries by radio and leaflet. It was declassified in 2008 and has gone around offices all over the world ever since.
+B: Its idea: thousands of people who each do a little cost the enemy more than a few heroes. They need no weapons and no training, and they have an excuse ready. "Simple sabotage" is what a clumsy, lazy or overcorrect person would do anyway.
+W: The manual begins with sand in engines and blocked drains. The chapter printed here is about something else: **general interference with organizations**. No tools are needed for this, only meetings.
+W: The comedy lies in the tone. It is written like any instruction, numbered and polite. It is not a satire. It has become one because we recognize ourselves.
+P: refer all matters to committees, for “further study and consideration.” Attempt to make the committees as large as possible || The quotation marks belong to the authors. Even in 1944 the phrase was known for what it was.
+P: Haggle over precise wordings of communications, minutes, resolutions || You have been there. And here is the difficulty: sometimes the precise wording is what matters. The manual needs this fact for its camouflage.
+P: Advocate “caution.” Be “reasonable” || The most refined point. The saboteur does not look like an enemy but like the most responsible person in the room.
+P: be pleasant to inefficient workers; give them undeserved promotions || Now it is no longer about delay but about justice. Nothing destroys a team faster than seeing that effort makes no difference.
+P: Apply all regulations to the last letter || Unions know this as working to rule. That it works as sabotage proves something remarkable: every organization lives by people who sensibly **depart** from the rules.
+D: Did it help? There is hardly any evidence. Historians suspect that people in occupied countries had not been waiting for American advice about being slow. The value of the text lies in its description.
+D: Some management authors use the list to denounce every critic as a saboteur. That is point 7 from the other side. A regulation that seems a nuisance may have been written after someone died.
+A: In 2015 three American consultants wrote a book on "unwitting sabotage" in firms, with this chapter as the starting point.
+R: Which three points describe your last meeting?
+R: Which regulation in your work do you break daily, for good reasons? Who knows about it?
+S: Simple Sabotage Field Manual, Project Gutenberg | https://www.gutenberg.org/ebooks/26184
+S: Office of Strategic Services, an overview | https://en.wikipedia.org/wiki/Office_of_Strategic_Services
+
+@ seneca-fears
+B: Seneca wrote the 124 surviving Moral Letters between about 62 and 65, after he had withdrawn from the court of Nero. The addressee, Lucilius, was an official in Sicily. Whether the letters were ever sent is uncertain. They were certainly written for readers. In the year 65 Nero accused him of taking part in a conspiracy and ordered him to die.
+B: The occasion of Letter 13 may have been a lawsuit or an intrigue against Lucilius. We do not learn what it was, and this makes the letter usable. The translation is by Richard Gummere, from 1917.
+W: Seneca begins with praise and a boxer: only someone who has been beaten knows that he can get up again. Then he says something unusual for a Stoic: let us leave the big words aside. I am speaking "in my milder style". So we get practical first aid, and not the doctrine that pain is no evil.
+W: The path goes through questions. Is it present or future? Do you have proof or a rumor? What would you gain by suffering in advance? At the end, when nothing else works, comes hope as a medicine, and then he is ashamed of his own mildness and returns to the hard version.
+P: we suffer more often in imagination than in reality || The most quoted line. Notice the word "often". He does not say "always". He had been banished for eight years and knew real blows.
+P: some things torment us more than they ought; some torment us before they ought; and some torment us when they ought not to torment us at all || A diagnosis with three drawers. Take a worry and put it into one. This alone creates a distance.
+P: that we are mocked by that mocker, rumour || He compares us with soldiers who abandon their camp because cattle have raised dust. You do not have to translate it into the age of push notifications. It already fits.
+P: Perhaps it will come, perhaps not; in the meantime it is not || Nine words of present. This sentence can be used at three in the morning.
+P: counter one weakness with another, and temper your fear with hope || For the strict school hope was an illness just as much as fear. He allows it, as one allows an anesthetic. It is the most human sentence in the letter.
+P: he is always getting ready to live || The parting gift, a saying of Epicurus, of the rival school. Suddenly it is no longer about fear but about postponement. Perhaps the two are the same.
+D: Can this man be believed? He was one of the richest people in the empire, tutor to a tyrant, and he wrote the speech in which Nero justified the murder of his mother. Some therefore call him a hypocrite. Others say that he was preaching to himself above all, and that he writes so in several letters.
+D: The philosophical dispute: is he permitted to give advice for whose reasons he himself does not stand? He offers comfort that works, and not only comfort that is true. A strict Stoic would shake his head. A doctor would not.
+A: Montaigne kept him within reach. The founders of cognitive therapy, Albert Ellis and Aaron Beck, named the Stoics as forerunners. Put the letter beside the Pali verses on one good night, which say the same with one tenth of the words.
+R: Into which of the three drawers does your greatest worry go?
+R: When was a fear of yours a correct report? What distinguished it from the others?
+S: Letter 13, Wikisource | https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13
+S: Seneca, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/seneca/
+
+@ epicurus
+B: Epicurus bought a garden outside the walls of Athens about 306 BCE and lived there with friends for 35 years. The great age of the city states was over, and Alexander's generals were fighting for the inheritance. Politics had become something that was done to you. His question was: how does one live well in a time that one cannot control?
+B: He wrote some three hundred scrolls. Almost all are lost. That we have this letter is owing to Diogenes Laertius, who copied it out in the third century CE. The translation, by C. D. Yonge from 1853, is stiff; read it slowly.
+W: The letter is a course in four steps, and later followers made a formula out of it, the "four-part cure": do not fear God, do not worry about death, what is good is easy to get, what is terrible is easy to endure. You can mark the four places.
+W: He is not proving things in detail here. He is giving a summary for daily use, to be learned by heart and talked over with a friend. That is why it ends with "day and night", and "with any one like yourself".
+P: that man is not impious who discards the Gods believed in by the many, but he who applies to the Gods the opinions entertained of them by the many || Gods exist for him, but they are happy and take no interest in us. Blasphemy is to think them petty. It is a way of getting rid of the fear of hell without calling oneself an atheist.
+P: when we exist, death is not present to us; and when death is present, then we have no existence || The sentence is like a chess move. Check whether it takes away your fear. If it does not, then your fear concerns something else: the dying, the farewell, the unfinished.
+P: some are necessary, and some merely natural || The instrument with which one can clear out a life. Water is necessary. Wine is natural. Being famous is neither.
+P: not in order that we may never have but a little, but in order that, if we have not much, we may make use of a little || He is no ascetic. Simplicity is insurance and practice. Whoever enjoys bread is not at anyone's mercy, and enjoys the feast more.
+P: we are not speaking of the pleasures of the debauched man || The slander was already going around during his lifetime. "Epicurean" still means a gourmet.
+P: it would be better to follow the fables about the Gods than to be a slave to the fate of the natural philosopher || An unexpected line from a materialist. Superstition at least leaves room for pleading. The belief that everything is predetermined paralyzes completely.
+D: Does the argument about death work? Lucretius added a second one: the time before your birth was not terrible either. Thomas Nagel objects that death takes away possibilities, whereas the time before birth took nothing. Philosophers are still at work on it.
+D: "Live unnoticed" is another of his mottoes. Cicero and Plutarch were indignant: who then will defend the city that protects the garden? Whoever retires leaves the field to others. Hannah Arendt and Havel would ask the same.
+A: Thomas Jefferson called himself an Epicurean, and "the pursuit of happiness" is perhaps an echo. Marx wrote his doctoral thesis on Epicurus. In 1417 a book hunter found the poem of his follower Lucretius in a monastery, and the Renaissance read about atoms.
+R: Mark the four parts of the cure. Which one do you need?
+R: Make three columns for the desires of this week. What stands in the third?
+S: Epicurus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/epicurus/
+S: Letter to Menoeceus, an overview | https://en.wikipedia.org/wiki/Letter_to_Menoeceus
+
+@ fdr-fear
+B: On 4 March 1933 a quarter of all workers in the United States had no job. Thousands of banks had failed, and that morning most of those left were closed. Three weeks earlier an assassin had shot at the president-elect in Miami and had fatally hit the mayor of Chicago. Franklin Roosevelt stood on legs that polio had paralyzed, held up by steel braces, and the public was not told how bad it was.
+B: The draft was written by his adviser Raymond Moley. The sentence about fear was added late, probably through another adviser, Louis Howe. Similar thoughts are in Thoreau, Bacon and Montaigne.
+W: The speech gives and takes in turn. First: we will be honest. Then: do not be afraid. Then: here is how bad it is. Then: it is not a plague of nature. And then comes the question of who is to blame. Up to that point it is an exercise in calm. From there it becomes an attack.
+W: Look at the religious language: "money changers", "plague of locusts", "when there is no vision the people perish". Everybody heard the Bible in it. The bankers are driven out of the temple.
+P: the only thing we have to fear is fear itself—nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance || The full sentence is better than the quotation. It says what kind of fear is meant: the kind without a name, that paralyzes. In a run on the banks, this was literally the case. The money was gone **because** everyone was afraid that it was gone.
+P: This is preeminently the time to speak the truth, the whole truth, frankly and boldly || He says it, and conceals his own condition. Was that a lie, was it dignity, or was it politics? Compare the three tests of speech in the Middle Discourses.
+P: Only a foolish optimist can deny the dark realities of the moment || The sentence without which the first is worthless. Courage that denies the situation is advertising.
+P: Plenty is at our doorstep, but a generous use of it languishes in the very sight of the supply || An economic diagnosis in one picture: the storehouses are full and people are hungry. It is not a lack of goods. It is a lack of order.
+P: when there is no vision the people perish || Proverbs 29:18. He gives the bankers the role of the people without vision.
+D: A little later in the speech (no longer printed here) he says that he would, if necessary, ask Congress for powers as great as in a war. The applause was loudest there, and his wife Eleanor found this "a little terrifying". So the speech against fear also shows how much a frightened people is prepared to hand over. In the same month the German parliament handed over everything.
+D: Did the New Deal end the crisis? Economists argue about it to this day; many give more of the credit to the end of the gold standard and to the war. What is certain is that eight days later, after his first radio talk, people brought their money back to the banks.
+A: The sentence is quoted in every crisis. In 1942 the same president signed the order to intern Americans of Japanese descent, out of a fear which had no name either.
+R: Is your present fear one that creates its own cause?
+R: What would you have to say honestly before anyone would believe you that there is no reason to panic?
+S: First Inaugural Address, Avalon Project | https://avalon.law.yale.edu/20th_century/froos1.asp
+S: First inauguration of Franklin D. Roosevelt, an overview | https://en.wikipedia.org/wiki/First_inauguration_of_Franklin_D._Roosevelt
+
+@ frankl
+B: Viktor Frankl was born in Vienna in 1905 and was already writing to Freud as a schoolboy. As a doctor he set up counseling centers for young people in danger of suicide. In 1941 he had a visa for America in his pocket and let it lapse so as not to leave his parents. In 1942 the family was deported to Theresienstadt. He dictated the book in 1945 in nine days, as he later told it.
+B: The original title means "Saying yes to life in spite of everything: a psychologist experiences the concentration camp". That is a line from the song of the prisoners of Buchenwald. The English title came later. At first he wanted to publish it without his name.
+W: The first part describes three phases of a prisoner's mind: shock at arrival, then a deadening, and after liberation the strange inability to be glad. He writes as an observer, almost coolly, about little things: a piece of string, a conversation about food. The second part explains his school, logotherapy. Many people read only the first.
+W: Pay attention to the scenes and not only to the sentences on the calendar. On an icy march he thinks of his wife and "sees" her. He does not know whether she is alive. She was already dead or was to die soon after. He says that it would not have changed anything. It is the strongest and the most vulnerable passage in the book.
+D: The scholar Lawrence Langer objected in 1982 that Frankl speaks as though Auschwitz were an occasion for inner growth. For most people it was a ramp and a gas chamber. Later research by the historian Timothy Pytell found that Frankl was in Auschwitz itself for no more than a few days before he came to subcamps of Dachau, and that the book leaves this unclear. He also found awkward facts about his work as a doctor before the deportation.
+D: Defenders reply that he never promised that meaning saves lives. He says himself: "the best of us did not return." And they point to those for whom the book has been a rope, among them many who are seriously ill. Both things can be true of a book.
+D: Primo Levi, Jean Améry and Ruth Klüger have written of the same camps without any comfort. Whoever reads Frankl should read one of them as well. Améry says plainly that the intellect was of **no** help in Auschwitz.
+A: In 1991 a survey by the Library of Congress among readers put it among the ten most influential books in America. Psychology has taken the search for meaning seriously since then, although his method is seldom practiced in pure form.
+R: Which scene has stayed with you, and which sentence? Are they the same?
+R: Would you give this book to someone who has just lost a child? When, and with what words?
+S: Man's Search for Meaning, an overview | https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning
+S: Viktor Frankl, an overview | https://en.wikipedia.org/wiki/Viktor_Frankl
+
+@ havel
+B: Václav Havel came from a rich family in Prague and was therefore not permitted to study under the communists. He worked in a theater, first as a stagehand, then as an author of absurd plays. After the Soviet invasion of 1968 he was banned. In January 1977 he was one of the first spokesmen of Charter 77, which did nothing but ask the government to keep the human rights agreements it had signed.
+B: The essay was written in October 1978 for a joint volume of Polish and Czech dissidents. It circulated in typescript: one person typed with carbon paper, and passed it on. It is dedicated to the philosopher Jan Patočka, who had died after police interrogations. Havel was arrested in May 1979 and spent almost four years in prison.
+W: He begins with a parody of the Manifesto: a specter is haunting Eastern Europe, called dissent. Then comes the greengrocer. Havel does not ask who is ruling. He asks how it works, and he finds the answer in a shop window. The system runs on **ritual**, and everyone is at once its victim and its instrument.
+W: In the middle he lets the greengrocer revolt in thought, and lists soberly what happens next: he loses his position, his holiday in Bulgaria, his children's chances. Those who punish him do not hate him. They too have a sign in the window. That is the most chilling part.
+W: Then he becomes positive: "living in truth" does not begin with politics. It begins with brewing good beer, playing music, or teaching honestly. At some point this collides with the lie, without anyone having intended it.
+D: Is "truth" too big a word? Critics find him moralizing: he divides life into true and false, as though people did not need compromises. Others ask what follows from the essay in a democracy. Havel has an answer that is often passed over. He regards the East as a caricature of the West too, a warning of a comfort that has forgotten what it is for.
+D: The political scientist Timur Kuran explained in 1991 with a similar thought why the revolutions of 1989 surprised everyone: many had hidden their opinion, and once a few took their signs down it went very fast. As president Havel himself had to learn that living in truth and governing do not always go together.
+A: A worker from the Polish Solidarity movement, Zbigniew Bujak, said that the text reached them in a factory in 1979, when they were about to give up, and gave them back their footing. Today it is read in Belarus, Hong Kong and Iran.
+R: Who in the essay is guilty? Try to find a single person.
+R: Which beer do you brew well, that is, which work do you do honestly, although nobody requires it?
+S: The Power of the Powerless, an overview | https://en.wikipedia.org/wiki/The_Power_of_the_Powerless
+S: Charter 77, an overview | https://en.wikipedia.org/wiki/Charter_77
+
+@ king-letter
+B: On Good Friday, 12 April 1963, Martin Luther King was arrested in Birmingham, Alabama, because he had marched despite a court order. In his cell he was given a newspaper with an open letter from eight white clergymen, a rabbi among them. They were no racists of the loud kind. They called the demonstrations "unwise and untimely" and recommended patience.
+B: He began to write on the margins of the newspaper, then on scraps of paper, and then on a pad that his lawyers were allowed to leave him. He had no books. Augustine, Aquinas, Buber, Niebuhr, Socrates: all of this he quotes from memory.
+W: The letter is a masterpiece of disputation. He takes each reproach (outsider, tension, wrong time, breaking the law, extremism), repeats it politely and turns it around. The tone stays courteous, and because of this the pressure grows.
+W: In the middle stands a sentence of more than three hundred words, a chain of clauses beginning with "when": when you have seen, when you have to explain to your six-year-old daughter, when your first name becomes. Read it aloud without a break. You will run out of breath, and that is the answer to the word "wait".
+W: Then he does something that is more painful than any attack. He admits a disappointment, and it is not with the Klan. It is with the **white moderate**, who prefers a negative peace, the absence of tension, to a positive peace, the presence of justice.
+D: When may one break a law? King names conditions: the law is unjust, for example because it binds a minority and not the majority that made it; one breaks it openly, lovingly, and with the willingness to accept the penalty. Critics on the right feared that everyone would now choose his own laws. Critics to the left, among them Malcolm X, asked why the penalty should be accepted at all.
+D: Is it a religious text? He argues with Aquinas and natural law, but nearly every step can be taken without faith as well, by way of consent and equality. This path has a lesson on both.
+D: The eight clergymen suffered from the letter for the rest of their lives. Some of them had taken risks for desegregation before. The historian Jonathan Bass has told their side.
+A: At first no newspaper printed it. Today it is in countless readers, and it is quoted by movements that contradict each other. Whoever quotes it should ask whether he would have been among the addressees.
+R: Where are you the moderate who says "I agree with the goal, but not with the methods"?
+R: Which of his four steps (gather the facts, negotiate, purify yourself, act) do you skip?
+S: Letter from Birmingham Jail, an overview | https://en.wikipedia.org/wiki/Letter_from_Birmingham_Jail
+S: Civil Disobedience, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/civil-disobedience/
+
+@ orwell-politics
+B: George Orwell wrote this essay at the end of 1945. Animal Farm had just been published after several publishers had refused it because they did not want to offend Stalin. His wife had died in the spring. The war had made the language of all sides equal in one respect: villages were bombed, and this was called pacification.
+B: Eric Blair, his real name, had been a colonial policeman in Burma and had fought in Spain, where a sniper shot him through the throat. There he read reports in the newspapers about battles that had not taken place. From then on he distrusted finished phrases.
+W: He begins with five specimens of bad prose and takes them apart like a mechanic: worn-out metaphors, verbs blown up into phrases, foreign words for show, words without meaning. Then he translates a verse from Ecclesiastes into modern officialese. It is a comic turn, and the best argument in the essay.
+W: Then comes the step for which it is famous: bad language is not only ugly. It makes **thinking unnecessary**. Ready-made phrases "construct your sentences for you" and even hide your meaning from yourself. Political speech is, in his opinion, largely the defense of the indefensible.
+W: At the end there are six rules. The last is: break any of these rules sooner than say anything outright barbarous. So he knew that rules are a crutch.
+D: Linguists have attacked the essay with pleasure. The passive, which he condemns, he uses himself at every turn. Plain words can also lie: "America first" and "Brexit means Brexit" are short, clear and empty. The philosopher Harry Frankfurt would say that the danger lies less in long words than in indifference to whether something is true.
+D: And yes, he is unfair to science and to some of his examples. Whoever reads the essay as a book of style will find it narrow-minded. Whoever reads it as an exercise in **noticing** will find it as fresh as ever.
+A: It is probably the essay most often assigned at English-speaking universities. "Collateral damage", "enhanced interrogation", "special military operation" and "rightsizing" are the entries for a new edition. In a hospital you may add "expired" and "noncompliant".
+R: Which phrase do you use when you do not want to see something exactly?
+R: Take your last work email and strike out everything that you would not say to someone's face.
+S: Politics and the English Language, an overview | https://en.wikipedia.org/wiki/Politics_and_the_English_Language
+S: Politics and the English Language, The Orwell Foundation | https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/
+
+@ heuer
+B: Richards J. Heuer was a philosophy student when the CIA recruited him in 1951. He worked in operations for more than twenty years, then in analysis. One case never let go of him: the Soviet defector Yuri Nosenko, whom the agency held in isolation for about three years because it took him for a plant. Heuer himself had believed it. He changed his mind later and wrote a study of how so many clever people could have been wrong.
+B: The book consists of essays from 1978 to 1986, written for internal use, published by the agency in 1999, and free to read. He had discovered the work of Kahneman and Tversky and asked: what does this mean for people who have to judge under secrecy, with false information that somebody has planted deliberately?
+W: The first part is on perception and memory: we see what we expect, and first impressions survive even when the evidence for them has fallen away. The second is on tools, above all the eight steps of competing hypotheses. The third is a catalog of biases. If you only have an hour, read chapters 2, 4 and 8.
+W: He writes without jargon and with exercises. In one there is a triangle with "Paris in the the spring". Most people overlook the second "the" the first time.
+W: The most important result comes early, from a study of experts on horse racing: with more information their judgment did not become more **accurate**, but they became much more **confident**. Put that beside the lesson on calibration.
+D: Does the method help? The first real test with analysts, published in 2019 by Mandeep Dhami and colleagues, found mixed evidence as to confirmation bias, and signs that it may even increase inconsistency. Structured methods had by that time been compulsory for more than ten years. It is a nice example of the fact that an agency can test its enemies better than its habits.
+D: There is also a criticism in principle. Philip Tetlock's forecasting tournaments suggest that what helps is something else: estimating in numbers, adding up many judgments, and keeping score. Heuer gives the attitude, Tetlock the measurement.
+A: The book has been used in training in several countries' services, and by doctors, journalists and investigators. For everyday use a single sentence is enough: look for what speaks against it.
+R: Which judgment of yours became more certain through more information, but not better?
+R: Who in your surroundings could deceive you on purpose, and what would you then see?
+S: Psychology of Intelligence Analysis, CIA | https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/
+S: The analysis of competing hypotheses, an experiment, 2019 | https://strathprints.strath.ac.uk/69049/

@@ -11,6 +11,8 @@ Purpose: push one learner out of an intellectual rut with rigor, and without sco
 - Balance: Jewish, Islamic, South and East Asian thought carry full weight, alongside European.
 - Plain sentences, no em or en dashes, no praise.
 - Mirror claims are hypotheses with a kinder reading and a test. No guesses about private life. Never copy `mirror.mjs` into the connector.
+- Middle Discourses are our own translations from the Pali. Bhikkhu Sujato's translation asks not to be used in AI projects: link to SuttaCentral, never copy it.
+- Conflict, politics and class: describe, give both sides' own words, date anything current, and name the source of each figure. Paths 19 and 20 hold facts as of December 2026 and need a yearly check. Counterintelligence is taught as defense.
 - Lesson and item ids are keys in the saved record. Never rename or reuse one.
 
 ## Scheduling rule

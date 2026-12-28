@@ -1,0 +1,299 @@
+# 17 | Scripture and the state | Jewish and Christian ideas inside secular law and politics | torahcurtain
+## law-above-king | The king who has to copy out the law | mixed
+G: Trace one source of the idea that rulers are under the law.
+I: In most of the ancient Near East, the king gives the law. In the Hebrew Bible he receives it. Deuteronomy 17 says that a king may not collect horses, wives or silver, and that he must write out a copy of the law and read in it every day, **"that his heart be not lifted up above his brethren"**. For its time that is a remarkable piece of constitutional thought.
+I: Beside it stands a warning. When the people ask for a king, the prophet Samuel tells them what they will get: he will take your sons, your fields and a tenth of your seed, and you will cry out on that day.
+I: Did this lead to modern constitutions? In part. In the English and American revolutions people quoted both passages against their kings. Thomas Paine used Samuel at length in Common Sense, in 1776, although he did not believe in revelation. But the idea has other parents too: Greek and Roman writers, feudal bargains such as Magna Carta, and the customs of towns.
+E: When a court tells a president or a prime minister "you may not do that", an old scene is being repeated. Someone holds up a text which the ruler did not write.
+O: The same Bible was used just as well for the other side. "The powers that be are ordained of God," says Paul in Romans 13, and kings by divine right leaned on it for centuries. A text that has served both sides cannot by itself have caused either.
+L: Mixed. That the passages were quoted is documented. How much they caused is a matter of judgment among historians.
+Q: What is unusual about the king in Deuteronomy 17?
++ He is subject to a law which he did not make himself
+- He is chosen by the free vote of the whole people
+- He is forbidden to lead his own armies into battle
+Y: He has to copy and study a law that stands above him. Elections do not come into it.
+Q: Why should we not say that the Bible gave us constitutional government?
++ It was quoted for divine right as well as against it
+- It was unknown to the people who wrote constitutions
+- It never says anything at all about kings and laws
+Y: A cause that points in both directions explains little by itself. One has to ask who was quoting, and why.
+Q: Why is Paine's use of Samuel interesting?
++ He used a scripture which he did not himself accept
+- He was the first who ever translated it into English
+- He proved that the story of Samuel really took place
+Y: He knew his readers. An argument can live in a language that the speaker does not believe.
+K: Which rule in your life stands above the person in charge? Where does it get its force?
+M: A strong answer names a concrete rule and a concrete person, and distinguishes the force of the text from the force of the people who are willing to insist on it.
+T: Read Deuteronomy 17:14 to 20 and First Samuel 8. Rewrite one of them for the head of an organization that you know.
+S: Common Sense, by Thomas Paine | https://www.gutenberg.org/ebooks/147
+S: The Rule of Law, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/rule-of-law/
+C: bible-law
+
+## eye-for-eye | What "an eye for an eye" was for | mixed
+G: Read a hard sentence in its legal setting before you judge it.
+I: "Eye for eye, tooth for tooth" sounds like revenge. Among ancient laws it can be read as a **limit**: one eye for an eye, and not a life, and not a whole family. The Babylonian law of Hammurabi, more than a thousand years older by its date, has similar rules, but there the penalty depends on rank. If a man of standing blinds a commoner, he pays silver.
+I: The rabbis of the Talmud went further. They argued, with a whole series of proofs, that the verse means **money**: the value of the eye, the pain, the healing, the lost time and the shame. Five heads of damages. Modern injury law has a list that looks much like it.
+I: Jesus quotes the same verse and turns against it: "resist not evil". He is speaking to people and not to courts, or so most Christian states later decided.
+E: In a claim after an accident today, one lists medical costs, lost earnings, pain and suffering. Compare that with healing, idleness, pain and shame in the Mishnah. The similarity is real. A direct line of descent has not been shown.
+O: The verse does say "life for life", and in many places it has been used to defend execution. To say "it always only meant money" is a pious correction. What the first readers did with it we do not know for certain.
+L: Mixed. The limit reading is common among scholars, and contested. The rabbinic discussion is in the Talmud, Bava Kamma 83b to 84a.
+Q: In what sense can the rule be called a limit?
++ It forbids taking more in return than what was lost
+- It forbids any punishment except the payment of money
+- It forbids private persons to go to a court of law
+Y: Proportion sets a ceiling. The payment of money is the later rabbinic reading.
+Q: What does the comparison with Hammurabi show?
++ His penalty depended on the rank of the person hurt
+- His law had no rules at all about bodily injuries
+- His law was copied word for word from the Hebrew one
+Y: Rank made the difference there. Hammurabi's law is also the older one.
+Q: Which claim goes beyond the evidence?
++ That modern damages come directly from the Talmud
+- That the rabbis read the verse as money payment
+- That the modern and the old lists are similar
+Y: Likeness is not descent. Two systems that value injuries will probably arrive at similar lists.
+K: Where do you want proportion, and where do you want more than proportion?
+M: A strong answer uses a case in which you or someone close was hurt, admits the wish for more, and says what the limit protects.
+T: Find the damages that a court can award for an injury where you live. Mark which of the five old heads are missing.
+S: Bava Kamma 83b, Sefaria | https://www.sefaria.org/Bava_Kamma.83b
+S: The Code of Hammurabi, Avalon Project | https://avalon.law.yale.edu/ancient/hamframe.asp
+C: bible-law sermon
+
+## prophets | The invention of the social critic | philosophical
+G: Hear the prophets as political speech.
+I: Around 760 BCE a sheep breeder named Amos crossed the border into the rich northern kingdom of Israel. Business was good and the shrines were full. He told them that they **sold the poor for a pair of shoes**, that they made the measure small and the price great, and that God hated their feast days: "let judgment run down as waters".
+I: The political philosopher Michael Walzer has pointed out what is new in this. Amos does not come with a foreign idea. He speaks to the people about their own law and their own story, and says: you do not live up to it. Walzer calls it connected criticism. It has a force that a stranger's criticism never has.
+I: This voice returns in the speeches of the abolitionists and of Martin Luther King, who quoted that verse of Amos in Washington in 1963. You do not need to share the faith to use the form.
+E: Compare two speeches about a hospital. "Your system is barbaric." And: "It says at the entrance that nobody will be turned away. I was here last night." The second one is Amos.
+O: Connected criticism can go only as far as the common story. What do you do when the story itself is bad? Someone who criticizes a slave society by its own ideals may find that slavery is among them.
+L: The date of Amos is generally accepted. How much of the book is his is discussed.
+Q: What does Walzer mean by connected criticism?
++ Judging a community by the values that it claims to hold
+- Judging a community together with other critics like you
+- Judging a community only after living in it for decades
+Y: The standard comes from inside. How long one has lived there is a different matter.
+Q: What does Amos say about religious ceremonies?
++ They are hateful as long as there is no justice
+- They are useful for teaching justice to the poor
+- They are the main duty that a nation has to God
+Y: "I hate, I despise your feast days." Then comes the line about judgment.
+Q: When does this kind of criticism reach its limit?
++ When the shared values are themselves the wrong ones
+- When the listeners do not enjoy what they are hearing
+- When the critic is poorer than the people criticized
+Y: One can only call people back to something good if it is there.
+K: Which promise does your profession make on its front door? Where does it break it?
+M: A strong answer quotes the promise exactly, gives one observed case, and is addressed to people whom you belong to.
+T: Write six sentences in the manner of Amos to an institution that you love.
+S: Amos, an overview | https://en.wikipedia.org/wiki/Book_of_Amos
+S: I Have a Dream, Avalon Project | https://avalon.law.yale.edu/20th_century/mlk01.asp
+C: amos
+
+## sermon-lesson | What the Sermon on the Mount asks | philosophical
+G: Meet the most demanding ethics in the West without piety and without a shrug.
+I: Do not resist evil. Love your enemies. Give in secret. Take no thought for the morrow. Judge not. If you hear these for the first time, they are **not common sense at all**. Societies which call themselves Christian have mostly explained them away: they are for monks, or for private life, or for a world that was about to end.
+I: Some have taken them at their word. Tolstoy did, and drew the conclusion that armies, courts and property are wrong. Gandhi read the Sermon and Tolstoy, and turned "resist not" into organized **nonviolent resistance**. King learned from Gandhi. An unworkable text had worked, by way of Russia and India.
+I: The scholar Walter Wink has suggested that turning the other cheek is not submission. A blow to the right cheek is a slap with the back of the hand, given to an inferior. Whoever offers the left one is demanding to be hit as an equal. It is an ingenious reading, and it is debated.
+E: In 1960 students sat down at a lunch counter in Greensboro and asked for coffee. People poured ketchup over them. They had practiced not hitting back. The other cheek was, among other things, a tactic, and the cameras saw it.
+O: Bonhoeffer, a pacifist theologian, joined a conspiracy against Hitler. The political thinker Reinhold Niebuhr said that love is not enough where power is at stake, and that people who refuse to use force leave the weak to those who have no such scruples.
+L: An argument. Research by Chenoweth and Stephan on campaigns between 1900 and 2006 found that nonviolent ones succeeded about twice as often as violent ones. Later work has questioned how the cases were classified and has seen lower success rates since 2010.
+Q: How did Gandhi change the sense of "resist not evil"?
++ He made it a form of resistance without any violence
+- He made it a duty to obey even the most unjust laws
+- He limited it to conflicts inside one's own family
+Y: He resisted all the time. What he gave up was violence.
+Q: What is Wink's point about the right cheek?
++ Offering the other one refuses the place of an inferior
+- Offering the other one makes the attacker feel ashamed
+- Offering the other one shows that pain does not matter
+Y: It is about rank: slapped with the back of the hand, one asks to be struck as an equal.
+Q: What is Niebuhr's objection?
++ Refusing force may hand the weak over to the ruthless
+- Refusing force is impossible for the human character
+- Refusing force was never recommended in the Gospels
+Y: It is about the consequences for third parties, and not about whether it can be done or what the text says.
+K: Which of the demands strikes you as wrong, and not only as difficult?
+M: A strong answer quotes the sentence, states the best case for it, and then gives a reason against it which would still count if it were easy.
+T: Do one good thing this week that nobody can find out about. Notice when you want to mention it.
+S: The Kingdom of God Is Within You, by Leo Tolstoy | https://www.gutenberg.org/ebooks/4602
+S: Pacifism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/pacifism/
+S: Nonviolent and violent campaigns compared, Harvard Gazette, 2019 | https://news.harvard.edu/gazette/story/2019/02/why-nonviolent-resistance-beats-violent-force-in-effecting-social-political-change/
+C: sermon
+
+## two-kingdoms | Caesar and God | mixed
+G: Understand where the separation of church and state came from, and what it was meant to protect.
+I: "Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's." Whatever the sentence meant, it left a gap. In Europe there were for centuries **two powers**, pope and emperor, neither of which could swallow the other. Some historians think that liberty grew in the gap.
+I: After the wars of religion John Locke drew the line anew. The state exists for civil interests: life, health and property. It has only force, and **force cannot produce belief**. So the care of souls is not its business. His argument is itself a religious one: a forced faith is worthless.
+I: Then came a coalition that is often forgotten. In Virginia and Connecticut it was Baptists, a persecuted minority, who asked for separation alongside skeptics such as Jefferson. The "wall of separation" stands in his letter to the Baptists of Danbury in 1802. The wall was wanted from both sides: to protect the state from the church, and the church from the state.
+E: A school may teach about the Bible as literature and history. It may not lead a prayer as an institution. A pupil may pray. The three sentences sound simple, and courts have worked on them for decades.
+O: Locke himself did not extend toleration to atheists, and he had strong reservations about Catholics. And "secular" is not simply neutral: the French version keeps religion out of public institutions, the American one keeps the state out of religion, and India's tries to keep an equal distance from all. Each has its own blind spot.
+L: Mixed. Locke's argument and Jefferson's letter are documents. The claim that liberty grew out of the rivalry between church and state is a respected hypothesis.
+Q: What is Locke's main argument against forced religion?
++ Belief cannot be produced by any outward force
+- Belief is a private matter of no importance to anyone
+- Belief is always false when a government supports it
+Y: Force reaches the body. Since only inward persuasion counts as faith, the tool does not fit the job.
+Q: Who joined the skeptics in asking for separation in America?
++ Baptists, a minority who had been persecuted by others
+- Bishops of the English church who had lost their income
+- Atheists, who made up a large part of the population
+Y: Those who have been on the receiving end of a state church know what the wall is for.
+Q: What did the wall protect, in this coalition's view?
++ Religion from the state as well as the state from religion
+- Only the state, from the influence of any religious group
+- Only the majority church, from a state that might tax it
+Y: The two motives met in one clause. Leaving out one of them gives a false picture.
+K: Where would you like the state to take your side in a question of conscience? Would you allow it if the other side were in power?
+M: A strong answer picks a live question, states your own preference, and then honestly runs the test with the roles reversed.
+T: Read Jefferson's letter to the Danbury Baptists. It has three paragraphs. Which word surprised you?
+S: Jefferson's letter to the Danbury Baptists, Library of Congress | https://www.loc.gov/loc/lcib/9806/danpre.html
+S: A Letter Concerning Toleration, Wikisource | https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration
+C: locke-toleration
+
+## noahide | Law for everyone: natural law and the Noahide idea | philosophical
+G: Compare two ways of saying that some rules bind all people.
+I: Is there a law that holds even where no state has written it? The rabbis answered with the **seven laws of the children of Noah**: courts of justice, and bans on murder, theft, sexual crimes, idolatry, blasphemy and cruelty to animals. A stranger does not have to become a Jew. He has to keep the minimum on which a society can stand.
+I: Christian thinkers took up the Stoic idea of **natural law**. For Thomas Aquinas, in the thirteenth century, reason can find it without revelation. In 1625 Hugo Grotius wrote that this law would have a certain validity even if we were to grant, "which cannot be granted without the greatest wickedness", that there is no God. With that half sentence, international law could begin to stand on its own feet. He also knew and used the Jewish sources.
+I: In the 1550s, in Spain, two men argued whether the peoples of America could be conquered because they were "natural slaves". Bartolomé de las Casas said no: **all the peoples of the world are human beings**. In the same tradition others said yes.
+E: At Nuremberg the defendants said: it was legal in our country. The court needed a law above the law. Whether it found one or made one, lawyers still discuss.
+O: "Nature" has been made to say whatever the speaker already believed: that women should obey, that some are born to serve, that certain kinds of love are unnatural. A law that nobody wrote is one that somebody has to announce.
+L: An argument about concepts. The Noahide laws are listed in the Talmud, Sanhedrin 56a. Their influence on Grotius and John Selden is well documented.
+Q: What do the Noahide laws ask of someone who is not Jewish?
++ To keep a basic minimum without converting
+- To accept the whole of the law step by step
+- To pay a tax in return for being protected
+Y: They are a floor for everyone. The full law is binding only on Israel.
+Q: Why is Grotius's half sentence important?
++ It lets the law hold without resting on religious belief
+- It announces that he no longer believes in God himself
+- It gives the church the last word in disputes over war
+Y: He calls the assumption wicked. But he has said that the law would survive it.
+Q: What is the weak spot of natural law?
++ People find in nature what they already took to be right
+- People have never agreed on any moral rule whatsoever
+- People can only obey rules that have been written down
+Y: There is a good deal of agreement. The danger lies in giving a custom the authority of nature.
+K: Name something that would be wrong even if every law allowed it. How do you know?
+M: A strong answer gives a clear case, tries at least one foundation, such as suffering, dignity or agreement, and says where that foundation is weak.
+T: Write your own minimum: at most seven rules without which you could not live with strangers. Compare them with the list.
+S: Natural Law Theories, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/natural-law-theories/
+S: Hugo Grotius, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/grotius/
+C: bible-law
+
+## image-dignity | From "in the image" to human rights | mixed
+G: Follow the word dignity from a creation story into a declaration.
+I: "So God created man in his own image." In Egypt and Mesopotamia the king was the image of a god. Genesis says it of **everyone**. From this the Mishnah draws a famous conclusion: whoever destroys one life, it is as if he had destroyed a whole world; and nobody can say to another, my father was greater than yours.
+I: In December 1948 the United Nations adopted the Universal Declaration of Human Rights. It begins with "inherent dignity" and gives no reason. That was intended. The philosopher Jacques Maritain reported someone saying: yes, we agree about the rights, **on condition that no one asks us why**.
+I: Many hands worked on it. Charles Malik was a Lebanese Christian, and P. C. Chang a Chinese philosopher who kept bringing in Confucius. Hansa Mehta of India saw to it that it says "all human beings" and not "all men". René Cassin was a French Jewish lawyer who had lost many relatives in the Holocaust. So it is not simply a Christian text, and not simply a Western one.
+E: A nurse washes a man with severe dementia, closes the curtain and tells him what she is doing. He will not remember it. If you ask why, she may say "dignity". Ask further, and you will be where the drafters were.
+O: The historian Samuel Moyn argues that the story of an unbroken line from the Bible to human rights is a pleasant legend. Human rights as a movement, he says, took off only in the 1970s, and the "dignity" of the 1940s owed a good deal to conservative Christians who feared communism. For most of its history the "image of God" got along with slavery.
+L: Mixed. The drafting is well documented. How much each tradition contributed is a matter of dispute.
+Q: What is new in Genesis, compared with its neighbors?
++ The image belongs to every person and not only to the king
+- The image belongs to the priests and not only to the king
+- The image belongs to those who obey, whatever their rank
+Y: It is a royal title that has been given to everybody.
+Q: Why does the Declaration not say why people have dignity?
++ The drafters agreed on the rights but not on the reason
+- The drafters had forgotten to write the explanation down
+- The drafters thought that the reason was a state secret
+Y: It was a deliberate silence, which made agreement possible across beliefs.
+Q: What is Moyn's objection?
++ Human rights as a movement are much younger than claimed
+- Human rights were invented by the governments of the East
+- Human rights have never had any effect on what states do
+Y: He disputes the long line of descent, not every effect.
+K: Why should a person who can no longer recognize anyone be treated with respect? Give a reason that you would defend.
+M: A strong answer goes beyond the word dignity. It chooses a ground, such as what the person was, what they still feel, what we become, or a rule we would all want, and meets one objection.
+T: Read the thirty articles of the Declaration. Which would you not sign today? Which is broken where you live?
+S: Universal Declaration of Human Rights, United Nations | https://www.un.org/en/about-us/universal-declaration-of-human-rights
+S: Women who shaped the Declaration, United Nations | https://www.un.org/en/observances/human-rights-day/women-who-shaped-the-universal-declaration
+C: avot
+
+## weber | Did Protestants make capitalism? | failed
+G: Learn from a brilliant thesis what an elegant explanation can hide.
+I: In 1904 and 1905 Max Weber asked why modern capitalism grew up in Protestant countries. His answer: Calvinists believed that God had already decided who was saved. The uncertainty was unbearable. So they looked for signs, and found them in **disciplined work without enjoyment**. Money that is earned and may not be spent becomes capital. Later the faith disappeared and the discipline stayed. It became an "iron cage".
+I: As a psychological portrait it is unforgettable. As history it has had a hard time. There was capitalism in Catholic Venice, Florence and Antwerp before Calvin. In 2009 the economists Sascha Becker and Ludger Woessmann examined Prussian counties in the nineteenth century. Protestant ones were richer. But the difference could be explained by **literacy**: Protestants had been taught to read so that they could read the Bible.
+E: Look at the shape of the mistake: A goes together with B, and there is a fine story about how A leads to B. Then somebody finds a C that explains both. You know this from the lesson on causes.
+O: Weber's defenders say that he never claimed a single cause. He spoke of an affinity between a faith and a way of life. And the literacy result has been questioned in its turn. Something of the portrait remains true: ask yourself why you feel guilty on a free afternoon.
+L: Label: did not hold up in its strong form, that Protestant ethics caused economic growth. As a study of how people give meaning to work, it is still read with profit.
+Q: What turned belief into capital, according to Weber?
++ Hard work combined with a refusal to enjoy the profits
+- Hard work combined with a law against lending at interest
+- Hard work combined with support from Protestant princes
+Y: Asceticism in the world: earn, do not spend, invest again.
+Q: What did Becker and Woessmann find?
++ Literacy could account for the Protestant advantage
+- Catholic counties had been richer than Protestant ones
+- Belief in predestination raised wages in the counties
+Y: There was an advantage, but learning to read explained it. The faith worked through the school.
+Q: Which part of Weber survives best?
++ His account of how work came to feel like a calling
+- His proof that capitalism began in the sixteenth century
+- His forecast that Catholic countries would remain poor
+Y: The feeling of duty toward work, long after the belief that produced it, is easy to observe.
+K: What do you believe about people who do not work hard? Where did you learn it?
+M: A strong answer catches the judgment as it really appears, traces it to a home, a school or a church, and asks what it would mean to give it up.
+T: Take one afternoon off without having earned it. Write down what you tell yourself.
+S: Was Weber Wrong? Becker and Woessmann, 2009 | https://econpapers.repec.org/RePEc:lmu:muenar:20255
+S: Max Weber, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/weber/
+
+## exodus-politics | One story, many liberations | philosophical
+G: See how a story can be used by opposite sides, and what that teaches about using stories.
+I: Slaves leave an empire, wander in the desert and receive a law. It may be **the most used political story in the West**. The Puritans who sailed for America thought that England was Egypt and that they were Israel. The people whom their descendants enslaved sang "Go down, Moses", and for them America was Egypt. In 1776 Franklin proposed the drowning of Pharaoh for the seal of the United States.
+I: In the 1970s theologians in Latin America read the same story as good news for the poor, here and now. The Vatican criticized them for borrowing from Marx. King, on the last evening of his life, stood on the mountain with Moses and saw the promised land.
+I: The philosopher Michael Walzer sums up the pattern: wherever you live, it is probably Egypt; there is a better place; and the way to it leads **through the wilderness**. There is no way except by joining together and marching.
+E: Lincoln, in his second inaugural address, refuses to play this game. Both sides, he says, "read the same Bible, and pray to the same God; and each invokes His aid against the other". He was about to win, and he did not say: we are Israel.
+O: The promised land was inhabited. The scholar Edward Said answered Walzer by asking how the story sounds to a Canaanite. And the Osage scholar Robert Warrior wrote that Native Americans, reading Exodus, find themselves in the people who were there first.
+L: An argument about interpretation. Archaeologists have found no evidence of an exodus on the scale described. The effect of the story does not depend on it.
+Q: What made the story usable by both slaveholders and the enslaved?
++ Each could place itself in the position of Israel
+- Each had learned it from the same group of preachers
+- Each believed that the story had never really happened
+Y: The roles are open. Whoever tells the story decides who is Pharaoh.
+Q: What do Said and Warrior ask?
++ Where the people are who already lived in the land
+- Where the evidence is that Moses was a real person
+- Where the limits of a prophet's authority should lie
+Y: They read the story from the place that it leaves in the dark.
+Q: What is striking about Lincoln's use of the Bible in 1865?
++ He would not claim that God was on the winning side
+- He would not mention slavery as a cause of the war
+- He would not allow the other side to quote Scripture
+Y: He names slavery as the cause, and still says that neither side's prayers were fully answered.
+K: Which story do you tell in order to explain your own life? Who are the Canaanites in it?
+M: A strong answer finds the pattern, such as escape, rise or betrayal, and gives at least one person in it a point of view that has been missing.
+T: Read the second inaugural address aloud. It takes about six minutes. Mark where he could have blamed and did not.
+S: Second Inaugural Address, by Abraham Lincoln | https://www.gutenberg.org/ebooks/8
+S: Liberation theology, an overview | https://en.wikipedia.org/wiki/Liberation_theology
+C: lincoln-second bible-law
+
+## judeo-christian-word | Who invented "Judeo-Christian"? | mixed
+G: Ask of a phrase when it appeared and what it was for.
+I: "Our Judeo-Christian values" sounds ancient. As a common phrase for a shared heritage it dates mostly from **the 1930s and 1940s**, in America. It was a good cause: against fascists who called themselves "Christian", people wanted a word that included Jews. During the Cold War it stood against godless communism. In 1952 Eisenhower said that our form of government makes no sense unless it is founded in a deeply felt religious faith, "and I don't care what it is".
+I: The phrase hides a good deal. For most of the time in question the relation between the two was one of **persecution**: expulsions, ghettos, the Talmud on trial and burned in Paris in the 1240s. In 1970 the theologian Arthur A. Cohen called the Judeo-Christian tradition a myth. He thought that it served to make a real disagreement disappear.
+I: And it draws a border. Islam shares the prophets, the one God and a law, and Jewish philosophy did some of its greatest work in Arabic. Why is there no "Judeo-Islamic tradition"? Historians have in fact used the term. It has no lobby.
+E: When you read "Judeo-Christian" in a newspaper, try replacing it with "Christian". Often nothing changes. Then ask what the first half is doing there.
+O: The phrase is not empty. There is a common stock: the prophets, the idea of a covenant, the Ten Commandments, a week with a day of rest. Reconciliation after 1945 is one of the real achievements of the century, and words helped to bring it about.
+L: Mixed. The history of the phrase is well researched. Its value is a matter of dispute.
+Q: What was the phrase used for in the 1930s and 1940s?
++ To include Jews, against people with fascist sympathies
+- To convert Jews, with the support of American churches
+- To describe the religion of the first two centuries
+Y: It was a political word with a decent purpose. There is also an older, technical use, for early Jewish Christians.
+Q: What did Arthur Cohen object to?
++ That the phrase covers up a serious disagreement
+- That the phrase had been invented by communists
+- That the phrase gives too much weight to Islam
+Y: He took the difference between the two faiths too seriously to want a hyphen.
+Q: What does the missing "Judeo-Islamic" suggest?
++ That the phrase follows politics as well as history
+- That Jews and Muslims have never had a shared culture
+- That Islam has no connection with the Hebrew prophets
+Y: Baghdad, Cairo and Cordoba offer enough material. Path 8 has some of it.
+K: Which phrase with "our values" do you use or hear most? Who is standing just outside it?
+M: A strong answer takes a real phrase, finds what it includes, names someone whom it quietly leaves out, and says whether this is meant.
+T: Look up the first use of a political phrase that you thought was old. A dictionary or a digital newspaper archive will do.
+S: Judeo-Christian, an overview | https://en.wikipedia.org/wiki/Judeo-Christian
+S: Disputation of Paris, an overview | https://en.wikipedia.org/wiki/Disputation_of_Paris
+C: lincoln-second

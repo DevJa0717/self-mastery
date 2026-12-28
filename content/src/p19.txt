@@ -1,0 +1,300 @@
+# 19 | How we got here | A century of conflict, from 1914 to today | goya
+## why-wars | How to read a war | philosophical
+G: Get a set of questions that you can put to any conflict.
+I: A summary of a war usually begins with a villain. Try four questions instead. What did each side **fear**? What did it **want**? What did it **believe** about the other, and was it true? And who inside the country **gained** from the war? About 431 BCE Thucydides had Athenian envoys name three motives for holding on to power: fear, honor and interest.
+I: Then separate three layers of cause. The **trigger**: a shot in Sarajevo. The **structure**: alliances, timetables, empires. And the **choice**: people who could have done otherwise, on certain days, in certain rooms. Whoever sees only the structure excuses everyone. Whoever sees only the choice will not see it coming next time.
+I: One more rule. Explaining is not excusing. It is possible to describe exactly why someone attacked and to say in the same breath that it was a crime.
+E: Take a conflict from the news. Write one line for each question and each side, in words that the side itself would accept. If you cannot do it for one of them, you know where to read next.
+O: Symmetry can be a lie. If one side invades and the other defends itself, then four equal questions make them look equal. Use the questions to understand and not to distribute guilt evenly.
+L: A method. Researchers do have findings, such as that established democracies have rarely fought each other, but the reasons for this are disputed.
+Q: What does the distinction between structure and choice prevent?
++ Both excusing everybody and being surprised once more
+- Both reading too much and taking too long to decide
+- Both the outbreak of a war and its becoming larger
+Y: Each half taken alone leads to one of the two mistakes.
+Q: What did Thucydides's Athenians name as motives?
++ Fear, honor and interest
+- Faith, blood and revenge
+- Land, slaves and silver
+Y: The list has lasted. Look for honor especially, since it is the one that modern reports leave out.
+Q: When is asking the same questions of both sides a mistake?
++ When it is used to share out the guilt in equal parts
+- When it is used to find out what each side is afraid of
+- When it is used by people from a third country only
+Y: Equal questions do not require equal answers.
+K: About which conflict are you most certain? Which of the four questions can you not answer for the other side?
+M: A strong answer picks the conflict that you care about most, admits the gap, and names one source from that side.
+T: Do the four lines for one war this week. Show them to someone who disagrees with you.
+S: War, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/war/
+S: Thucydides, History of the Peloponnesian War, Book I | https://www.gutenberg.org/ebooks/7142
+C: lippmann
+
+## nineteen-fourteen | 1914: the war nobody stopped | mixed
+G: See how sensible steps can add up to a catastrophe.
+I: On 28 June 1914 a nineteen-year-old Bosnian Serb shot the heir to the Austrian throne. Five weeks later most of Europe was at war. In between lay a chain: Austria wanted to punish Serbia, Germany promised support, Russia stood by Serbia, France stood by Russia, and Britain entered when Germany marched through Belgium. Each step looked to the person taking it like **defense**.
+I: Military plans made things worse. Whoever mobilized a few days later would lose, or so they thought. This left no time for talk. Whoever is afraid of being too late gives up the possibility of finding out whether it was necessary.
+I: In July 1914 a comfortable Londoner could order the goods of the whole earth by telephone while drinking his tea in bed. Keynes described him five years later. He thought that this state of affairs was **"normal, certain, and permanent"**. About nine to ten million soldiers died, and Wilfred Owen wrote what it looked like when gas did it.
+E: Two colleagues each expect the other to go to the boss. Both would rather keep quiet. Both go, "to be first". That is July 1914 in an office.
+O: Who was to blame? The Treaty of Versailles said: Germany and its allies. In the 1960s Fritz Fischer, a German historian, gave a good part of the blame to the German leaders. In 2012 Christopher Clark spoke of "sleepwalkers" in all capitals. The dispute continues, and it is not idle: whoever thinks everyone stumbled learns something different from someone who thinks that one side wanted it.
+L: Mixed. The events of those weeks are known almost hour by hour. How to weigh them is disputed.
+Q: Why was there so little time for talks in July 1914?
++ Every army feared losing if it mobilized later
+- Every government had already signed for war in 1913
+- Every telegraph line had been cut on the first day
+Y: The plans rewarded speed. That turned caution into a risk.
+Q: What does Keynes's Londoner teach?
++ People take a passing state of the world for permanent
+- People in rich cities knew very well what was coming
+- People with telephones had more to do with the war
+Y: He regarded militarism and rivalry as "little more than the amusements of his daily newspaper".
+Q: What is at stake in the dispute over blame?
++ What we should watch for in order to prevent the next one
+- What the losing side should still have to pay to the winners
+- What names the monuments in the capitals should carry
+Y: Stumbling calls for better brakes. Intention calls for deterrence.
+K: What about the present do you take to be "normal, certain, and permanent"?
+M: A strong answer lists three things so ordinary that you had to look for them, and picks the one with the weakest foundation.
+T: Read Dulce et Decorum Est aloud. Then find the Latin line on a monument, or a sentence today that does the same job.
+S: World War I, an overview | https://en.wikipedia.org/wiki/World_War_I
+S: The Economic Consequences of the Peace | https://www.gutenberg.org/ebooks/15776
+C: owen keynes-before
+
+## three-promises-lesson | Three promises for one land | mixed
+G: Understand the foundations of the modern Middle East from the documents themselves.
+I: While the war was going on, Britain made three promises about the lands of the Ottoman Empire. In **October 1915** it wrote to the Sharif of Mecca that it would recognize Arab independence, with exceptions. In **May 1916** it agreed secretly with France on zones of control, the Sykes-Picot agreement. In **November 1917** the Balfour Declaration spoke in favor of "a national home for the Jewish people" in Palestine, while nothing should be done to harm the rights of "existing non-Jewish communities".
+I: Were they compatible? To this day people argue over whether Palestine was among the exceptions in the first letter. The third text does not name the Arabs, who made up about nine tenths of the population. In 1920 the San Remo conference handed out **mandates**: Syria and Lebanon to France, Iraq and Palestine to Britain.
+I: From the same collapse came the murder of the Armenians, which most historians call genocide, and the exchange of populations between Greece and Turkey in 1923, which made more than a million people homeless and was at the time regarded as a solution.
+E: A manager promises the same position to two people and tells a third that the department will be closed. Each has it in writing. Whose anger is justified? And at whom is it directed later: at the manager, or at each other?
+O: "Sykes-Picot drew the borders" is a half truth. The map of 1916 was never carried out in that form, and many borders follow older provinces. If one blames everything on two diplomats, one takes away a hundred years of responsibility from everyone who has ruled since.
+L: Mixed. The documents are undisputed. What was meant by them is disputed.
+Q: What is missing from the Balfour Declaration, by name?
++ The Arab population, who formed the great majority
+- The Jewish people, for whom the text was intended
+- The British government, in whose name it was sent
+Y: They appear as "existing non-Jewish communities", with civil and religious rights. Political rights are not mentioned for them.
+Q: Why is "Sykes-Picot drew the borders" a half truth?
++ The plan was changed before the later borders appeared
+- The plan was invented by journalists many years later
+- The plan was about trade and never mentioned any land
+Y: It shaped the zones of influence and the mistrust. The lines came later and often followed older ones.
+Q: What did the mandate system do?
++ It put former Ottoman lands under British and French rule
+- It gave former Ottoman lands their complete independence
+- It returned former Ottoman lands to the sultan's family
+Y: The idea was that they would be guided to independence. How long that should take was decided by the guides.
+K: Which promise did you make to two people at once?
+M: A strong answer is honest about the moment when you noticed, and about who bore the cost of your not saying so.
+T: Read the three texts side by side. Underline each word that leaves something open.
+S: The Balfour Declaration, Avalon Project | https://avalon.law.yale.edu/20th_century/balfour.asp
+S: The Sykes-Picot Agreement, Avalon Project | https://avalon.law.yale.edu/20th_century/sykes.asp
+C: three-promises
+
+## how-democracies-die | Weimar, and how people came to consent | well
+G: Know how a democracy was handed over, step by step.
+I: Hitler did not win a majority in a free election. In July 1932 his party got 37 percent, and in November 33. He became chancellor in January 1933 because conservative politicians **believed that they could use him**. "We have hired him," one of them is supposed to have said. Then it went quickly. In February the parliament building burned, and basic rights were suspended. In March parliament gave its powers away. By July there was only one party.
+I: What had come before? A lost war with a legend of betrayal, an inflation which destroyed savings, and mass unemployment after 1929: about six million people were out of work. But other countries had a depression too and did not fall. It took people in high places who opened the door.
+I: Then came **the murder of six million Jews**, and of hundreds of thousands of Roma, disabled people and others. It began with words, registers and laws. It required railway timetables, doctors and people who looked away.
+E: The historian Christopher Browning studied a reserve police battalion of middle-aged men from Hamburg. In July 1942 their commander offered those who did not feel up to shooting the Jews of a village the chance to step out. Of about 500, only about a dozen did so at once.
+O: The comparison with Weimar is used against almost any opponent, and wears out. Take the mechanism and not the label: who believes that he can use whom? Which emergency has no end date? Which institution gives away its own power?
+L: Well supported. Why ordinary people took part is still discussed: Browning stresses conformity, and Daniel Goldhagen hatred of Jews.
+Q: How did Hitler come to power?
++ He was appointed by people who thought they could control him
+- He was elected by more than half of all German voters in 1932
+- He was brought in by the army after a short civil war in 1933
+Y: His party was the strongest, without a majority. The appointment was a decision by a few people.
+Q: Why does the depression not suffice as an explanation?
++ Other countries were hit hard and stayed democratic
+- Other countries were hardly touched by the depression
+- Other countries had already become dictatorships by then
+Y: The United States is one example. Hardship increases the danger. It does not decide the matter.
+Q: What does the offer by the commander show?
++ That there was a choice and that few people took it
+- That there was no choice for the men of the battalion
+- That the men had been selected for their convictions
+Y: That is what makes the case so hard to put aside. Those who stepped out were not punished severely.
+K: When did you last keep quiet in a group although you saw that something was wrong? What would have been the cost of stepping out?
+M: A strong answer describes the moment and the real cost, which is usually embarrassment, and says what you would need in order to step forward next time.
+T: Write down your own line in advance: "If I am asked to ..., I will step out." Make it concrete and give it to someone.
+S: Introduction to the Holocaust, United States Holocaust Memorial Museum | https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust
+S: Reserve Police Battalion 101, an overview | https://en.wikipedia.org/wiki/Reserve_Police_Battalion_101
+C: lippmann
+
+## partition | Two peoples, one land: 1947 to today | mixed
+G: Be able to tell the story of Israel and Palestine so that both sides recognize themselves in it.
+I: In November 1947 the United Nations recommended dividing Palestine. The Jewish leadership accepted, and the Arab side refused. War came, first within the country and then, from May 1948, with the neighboring states. For Israelis this is the **War of Independence**, three years after the Holocaust, won against several armies. For Palestinians it is the **Nakba**, the catastrophe: about 700,000 people fled or were driven out and were not allowed to return. In the following years hundreds of thousands of Jews left Arab countries, many of them under pressure or by expulsion.
+I: In 1967 Israel occupied the West Bank, Gaza, East Jerusalem, Sinai and the Golan. Settlements followed, which most states regard as illegal under international law; Israel disputes this. Peace with Egypt held. The Oslo agreements of the 1990s failed amid settlement building, suicide bombings and the murder of Prime Minister Rabin by a Jewish extremist.
+I: On **7 October 2023** Hamas killed about 1,200 people in Israel, most of them civilians, and took about 250 hostages. In the war that followed, almost 75,000 people had been killed in Gaza by December 2026 according to its health ministry, whose count does not separate fighters from civilians, and most of its buildings were damaged or destroyed. A United Nations commission of inquiry found in September 2025, and again in October 2026, that Israel had committed genocide. Israel rejects this, and the case before the International Court of Justice is not decided. A ceasefire was agreed in October 2025. At the end of 2026 it holds only in part.
+E: In the summer of 1947 the same instrument, partition, was used in India and Pakistan. Between ten and twenty million people were displaced, and up to a million or more died. A line on a map is not a peaceful thing.
+O: "Both sides" can become a way of avoiding every judgment. Power is distributed unequally here, and so is present suffering. But whoever tells only one of the two stories will not understand why the other side does not give in.
+L: Mixed. The basic facts are well documented. Responsibility for the flight of 1948, the number of civilians among the dead and the legal terms are disputed. This is the state of affairs in December 2026.
+Q: What do the two names for 1948 show?
++ One event can be rescue for some and ruin for others
+- One event can be understood only by those who took part
+- One event can have two names only if one side is lying
+Y: Neither name is a lie. They answer the question "what happened to us?"
+Q: Which sentence is fair about the number killed in Gaza?
++ It comes from the health ministry and counts fighters too
+- It comes from the Israeli army and counts only fighters
+- It comes from the United Nations and leaves out civilians
+Y: Naming source and definition is not the same as doubting the number. Later studies have mostly found it to be too low, if anything.
+Q: What is the danger in the phrase "both sides"?
++ It can hide the fact that power is unequally shared
+- It can persuade people to listen to too many voices
+- It can lead to the discovery of a solution too early
+Y: Hearing both and judging are two steps. The phrase is sometimes used so as to leave out the second.
+K: Which of the two stories did you hear first? Tell the other one in five sentences, without "but".
+M: A strong answer uses the words that its tellers use, includes what they have lost, and keeps your own judgment for a separate paragraph.
+T: Read one Israeli and one Palestinian writer this month. The lesson on Amichai and Darwish is a good beginning.
+S: History of the Question of Palestine, United Nations | https://www.un.org/unispal/history/
+S: Israeli-Palestinian conflict, an overview | https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict
+C: three-promises
+
+## empires-end | When the empires left | mixed
+G: See that most people in the world call the twentieth century by another name.
+I: In 1945 about a third of humanity, some 750 million people, lived in territories that were ruled from elsewhere. Within two generations more than eighty former colonies became states. For most people on earth this, and not the Cold War, is **the main event of the century**.
+I: How the empires left mattered. Some went after negotiations. Others fought: in Algeria from 1954 to 1962, in Kenya, in Indochina, and Portugal until 1974. They often left borders that had been drawn in European offices, economies built around a single raw material, and elites chosen by the colonial power. In Rwanda, Belgian officials had written "Hutu" or "Tutsi" on **identity cards**. In 1994 people were sorted at roadblocks by those cards. Hundreds of thousands were murdered within about a hundred days, most of them Tutsi; many estimates are around 800,000.
+I: Then there is the interference afterward. In the Congo, Prime Minister Patrice Lumumba was murdered in 1961, months after independence. A Belgian parliamentary inquiry later spoke of a moral responsibility of Belgium.
+E: When a former colony votes at the United Nations in a way that surprises a Western newspaper, look up the year of its independence and what happened in the twenty years after it.
+O: Colonial rule explains much, but not everything. Botswana and its neighbors had similar beginnings and very different histories. And people who have governed for sixty years have made decisions of their own. To deny this is a last form of condescension.
+L: Mixed. The events are documented. How much today's poverty and wars are due to colonial rule is much discussed, with serious evidence on both sides.
+Q: Why does the text speak of "the main event of the century"?
++ It changed who ruled over a third of all humanity
+- It cost more human lives than the two world wars did
+- It was planned and directed by the United Nations
+Y: It is a matter of whose century one is telling.
+Q: What do the identity cards in Rwanda show?
++ An administrative category can become a deadly weapon
+- An administrative category is always chosen by hatred
+- An administrative category disappears with its makers
+Y: The cards had another purpose at first. That is exactly the lesson about registers.
+Q: What does the example of Botswana warn against?
++ Explaining everything by the colonial past
+- Comparing countries that lie side by side
+- Trusting figures that come from governments
+Y: Similar beginnings and different results mean that other causes were at work too.
+K: Which country can you place on the map, but of whose last seventy years you know nothing?
+M: A strong answer chooses one, lists what you believe you know, and then checks it against one article by someone from there.
+T: Ask someone from a formerly colonized country what is celebrated on the national holiday, and what is not mentioned.
+S: The United Nations and Decolonization | https://www.un.org/en/global-issues/decolonization
+S: Rwandan genocide, an overview | https://en.wikipedia.org/wiki/Rwandan_genocide
+C: johnson-wife
+
+## cold-war | A cold war with hot edges | mixed
+G: Understand the logic of a rivalry that was fought in other people's countries.
+I: In February 1946 the diplomat George Kennan sent a telegram of several thousand words from Moscow. His diagnosis: behind the ideology stood an old **"sense of insecurity"**. His advice: be firm, stay calm, understand the other side as a doctor understands a patient, and put your own house in order. In Washington it was read as a call to arm. Kennan complained about this for the rest of his long life.
+I: The two powers never fought each other openly. The dead lay elsewhere. In **Korea** about two to three million, in **Vietnam** by common estimates between one and three and a half million, then Angola, Afghanistan, Central America. In Indonesia in 1965 and 1966 the army and its allies killed at least half a million people as communists, with Western knowledge. In October 1962 the world was nearer to nuclear war than most people knew at the time.
+I: In 1961 President Eisenhower, a general, took his leave with a warning against the "unwarranted influence" of the **military-industrial complex**. He did not say that the arms were unnecessary. He said that something which is necessary has begun to have interests of its own.
+E: Two neighbors in a quarrel each buy a bigger dog "for protection". Political scientists call this the security dilemma: what makes me safer makes you more afraid.
+O: Some say the balance of terror kept the peace. "Long peace" is what the historian John Lewis Gaddis called it. People in Korea or Angola might ask whose peace is meant. And what went well with luck is not proved to have been safe.
+L: Mixed. The archives of both sides are partly open. The numbers of dead in the wars are estimates with wide margins.
+Q: What did Kennan advise?
++ Firmness, calm and the strengthening of one's own society
+- Disarmament, trade and an early treaty with the Soviets
+- Surprise, speed and an attack before they were prepared
+Y: The last danger he names is that we become like those with whom we are coping.
+Q: What was Eisenhower's worry?
++ A necessary industry might gain power over politics
+- A necessary industry might turn out to be too small
+- A necessary industry might be bought up by foreigners
+Y: "Whether sought or unsought." It takes no conspiracy, only interests.
+Q: What does the security dilemma describe?
++ My defense looks like a threat to you, and the reverse
+- My defense costs so much that I will soon be defenseless
+- My defense works only if my allies stay loyal to me too
+Y: Nobody needs to be aggressive. It is enough that intentions cannot be seen.
+K: Where do you arm yourself in a way that frightens the other person?
+M: A strong answer shows how your protection, such as silence, sarcasm or documenting everything, looks from outside.
+T: Read the end of the long telegram. Replace "Soviet" with a present rival of your country. Which of the five pieces of advice are being followed?
+S: George Kennan's Long Telegram, National Security Archive | https://nsarchive2.gwu.edu/coldwar/documents/episode-1/kennan.htm
+S: Cold War, an overview | https://en.wikipedia.org/wiki/Cold_War
+C: long-telegram eisenhower
+
+## iran | One country, seen from both ends | mixed
+G: Follow one line of cause and memory from 1953 to the present war.
+I: In 1951 Iran's parliament nationalized its oil, which had until then been in British hands. In August **1953** Prime Minister Mosaddegh was overthrown in a coup which the British and American secret services had instigated. The CIA confirmed its role in 2013. The Shah ruled for another quarter of a century, with a feared secret police.
+I: Many Americans begin the story in **1979**: revolution, and 52 Americans held hostage for 444 days. Many Iranians ask why their neighbor's clock starts so late. In the 1980s Iraq attacked Iran; hundreds of thousands died, and Western states helped Iraq, which was using poison gas. The Islamic Republic in turn has imprisoned and executed its own critics, armed militias from Lebanon to Yemen, and called for the end of Israel.
+I: In 2015 there was an agreement on the nuclear program. The United States left it in 2018. In June 2025 Israel and Iran fought a twelve-day war. On **28 February 2026** the United States and Israel attacked Iran and killed its supreme leader. Iran fired on states around the Gulf and blocked the Strait of Hormuz, through which a large part of the world's oil passes. Ceasefires collapsed in the summer. As I write this, in December 2026, the war is not over.
+E: "They hate us for no reason" and "they have always wanted to destroy us" are sentences that you can hear in both languages.
+O: Does 1953 explain today? Critics of this account point out that Iranian clerics also turned against Mosaddegh, that the coup had local supporters, and that the present rulers use the memory to excuse their own repression. An old wrong can be real and also be a tool.
+L: Mixed, and unfinished. The older history is documented. What is said about the present war comes from an overview that is still being changed, and should be checked again. Written on 28 December 2026.
+Q: What do the years 1953 and 1979 stand for here?
++ For two peoples who begin the same story elsewhere
+- For two revolutions which had the very same leaders
+- For two treaties that both countries later cancelled
+Y: Where a story begins decides who started it.
+Q: How can an old wrong be real and a tool as well?
++ It happened, and rulers use it to cover their own acts
+- It happened, but so long ago that it is no longer true
+- It never happened, but many people have come to believe it
+Y: Both have to be said. Whoever leaves out one half becomes someone's propaganda.
+Q: What is the right way to treat statements about a war in progress?
++ Date them, name the source and look again later
+- Avoid them until historians have agreed on them
+- Trust those most which are repeated most often
+Y: Silence is not a solution, and repetition is no evidence. See the lesson on repetition in path 20.
+K: With whom do you have a quarrel in which each of you begins the story in a different year?
+M: A strong answer gives both starting points, and lets the other person's beginning stand for three sentences without correcting it.
+T: Look up the present state of this war today. What has changed since this lesson was written? What did you find hard to verify?
+S: 1953 Iranian coup, an overview | https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat
+S: 2026 Iran war, an overview that keeps changing | https://en.wikipedia.org/wiki/2026_Iran_war
+C: eisenhower
+
+## after-2001 | The long wars after a short morning | mixed
+G: Weigh what was done after September 11, by results and not by intentions.
+I: On 11 September 2001 nineteen men killed almost 3,000 people. The United States attacked Afghanistan, whose rulers had sheltered al-Qaeda. In March 2003 it invaded **Iraq**, on the ground that there were weapons of mass destruction. There were none. In 2021 the Taliban took Kabul again.
+I: The Costs of War project at Brown University estimates that more than 900,000 people were killed directly in the wars after 2001, among them more than 400,000 civilians, and that 38 million were displaced. Out of the ruins of the Iraqi state and of al-Qaeda in Iraq came the so-called **Islamic State**, which murdered Yazidis, Shia and others and took a third of Iraq in 2014.
+I: At home the emergency produced things that stayed: mass surveillance, secret prisons, torture under a different name, and a camp at Guantanamo that is still open.
+E: Ask of each measure after a shock: what is its aim, how would we notice that it does not work, and **when does it end**? The authorization to use force, passed three days after the attacks, was 60 words long. It was used for more than twenty years in many countries.
+O: There has been no attack on that scale in the United States since then. Defenders say that this is the success. It cannot be proved or disproved easily. Many Afghan women, too, had twenty years in schools and professions, and lost them when the troops left.
+L: Mixed. That there were no such weapons in Iraq is certain. The numbers of dead are estimates with careful methods. What would have happened without the wars, nobody knows.
+Q: Which three questions does the lesson put to emergency measures?
++ Aim, sign of failure, and date on which they end
+- Cost, popularity, and support from allied states
+- Author, legal form, and the language they are in
+Y: Without a sign of failure and without an end, a measure cannot be judged. It can only be continued.
+Q: What was connected with the rise of the Islamic State?
++ The collapse of the Iraqi state after the invasion
+- The peace talks which had been held before the war
+- The return of the king who had once ruled over Iraq
+Y: Dissolving the army and driving out officials left many armed people without a place. The war in Syria did the rest.
+Q: Why is "no further large attack" weak evidence?
++ We do not know how many there would have been otherwise
+- We do not know whether there were attacks in Europe too
+- We do not know who really carried out the first attack
+Y: The comparison is missing. That is the problem of the lesson on causes, on a terrible scale.
+K: What measure did you take after a shock, and is it still in force today although nobody has checked it?
+M: A strong answer finds a rule, private or at work, names the shock that produced it, and sets a date for deciding whether it is still needed.
+T: Find one emergency rule that is still in force where you live. When was it last voted on?
+S: Costs of War, Brown University, human costs | https://costsofwar.watson.brown.edu/costs/human
+S: Iraq War, an overview | https://en.wikipedia.org/wiki/Iraq_War
+C: lippmann
+
+## now-map | The map at the end of 2026 | mixed
+G: Put the present into proportion, with figures that you can check.
+I: The researchers of the Uppsala Conflict Data Program have been counting since 1946. For 2025 they registered **65 conflicts** in which a state took part, more than ever before. Eight of them were between states, twice as many as the year before. They counted about 244,600 deaths from organized violence, one of the worst years since the genocide in Rwanda in 1994.
+I: The deadliest war was that of **Russia against Ukraine**: at least 94,700 dead in 2025. Russia attacked in 2014 and with full force in February 2022. It holds about a fifth of the country. It speaks of NATO's expansion and of a common history. Ukraine speaks of a neighbor that denies its right to exist. The United Nations General Assembly has condemned the invasion by large majorities. In December 2026 there is no peace.
+I: In **Sudan**, fighting between two generals since April 2023 has caused one of the largest displacements in the world. After the capture of El Fasher in 2025 there were extensive massacres of civilians. How often did you hear of it? Attention is not distributed according to the number of the dead.
+E: Taiwan, Kashmir, eastern Congo, Myanmar: for each, make a card with four lines from the first lesson. After ten cards the news reads differently.
+O: Is the world more dangerous than ever? The population has tripled since 1950, and the great wars of the twentieth century killed far more. On the other hand the trend of recent years is upward, and nuclear weapons mean that averages from the past tell us little about the worst case.
+L: Mixed. The counts are careful and probably too low, since they include only deaths that can be documented. The figures come from a press release of 9 June 2026.
+Q: What is new in the figures for 2025?
++ More conflicts between states than since counting began
+- More conflicts within states than there ever were before
+- More deaths than in any other year since the last world war
+Y: Eight between states. The number of dead was very high, but not the highest.
+Q: Why is it unlikely that the counts are too high?
++ They include only deaths for which there is evidence
+- They include only soldiers and leave out all civilians
+- They include only wars that are reported in the press
+Y: Civilians are included. But a death that nobody records does not appear.
+Q: What does the example of Sudan say about the news?
++ Attention does not follow the number of people killed
+- Attention goes first to wars with the most casualties
+- Attention for distant wars has grown in recent years
+Y: Compare what you know about it with what you know about others, and ask why.
+K: How many of the 65 conflicts can you name? What do the ones you know have in common?
+M: A strong answer counts honestly, usually fewer than ten, and finds a pattern, such as distance, language, or one's own country's involvement.
+T: Choose one conflict that you could not have named, and follow it for a month, with one report a week.
+S: Uppsala Conflict Data Program, press release of 9 June 2026 | https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states
+S: Russo-Ukrainian war, an overview | https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)
+C: three-promises long-telegram

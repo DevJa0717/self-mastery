@@ -3,7 +3,7 @@ import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} f
 import library from '../content/src/library.mjs'; import challenges from '../content/src/challenges.mjs'; import mirror from '../content/src/mirror.mjs';
 const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'), src=path.join(root,'content/src'); const errs=[];
 const LABEL=new Set(['well','mixed','failed','philosophical']), paths=[], lessons=[];
-for(const n of [1,2,3,4,5,7,8,9,10,11,12,13,14,15]){
+for(const n of [1,2,3,4,5,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]){
   const f=path.join(src,`p${n}.txt`); let L=null,Q=null,p=null;
   for(const [i,raw] of fs.readFileSync(f,'utf8').split('\n').entries()){
     const l=raw.trimEnd(), at=`p${n}:${i+1}`; if(!l) continue;

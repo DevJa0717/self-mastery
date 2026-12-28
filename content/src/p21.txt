@@ -1,0 +1,299 @@
+# 21 | Fear and resilience | Staying clear, useful and human in hard times | hanukkah
+## fear-in-advance | More in imagination than in reality | mixed
+G: Separate what is happening from what you expect.
+I: "There are more things, Lucilius, likely to frighten us than there are to crush us; **we suffer more often in imagination than in reality**." Seneca wrote this to his friend Lucilius around the year 64. He knew what he was talking about. He lived at Nero's court, and a year later he was forced to kill himself.
+I: He distinguishes three mistakes: some things torment us **more** than they should, some **before** they should, and some that should not torment us at all. The second is the most expensive. Whoever suffers in advance pays twice if it comes, and for nothing if it does not.
+I: What does he recommend? Do not ask the people around you whether you are unhappy; ask yourself. Test the rumor. Ask whether you have evidence or only signs. And if nothing helps, he allows something surprising for a philosopher: fight one weakness with another and **lean toward hope**.
+E: Late at night: "I am going to lose my job." More, before, or not at all? What is there tonight, in this room? A sentence in an email. The rest is a film which you made yourself.
+O: Some fears are reports. People who saw what was coming in Germany in 1933 and left survived; many who told themselves not to exaggerate did not. The art lies in taking a fear seriously as information without living in it.
+L: Mixed. In one small study with people who suffer from anxiety disorder, about nine out of ten of their written worries did not come true. This was a small group, and it says nothing about politics.
+Q: What are Seneca's three mistakes?
++ To suffer too much, too early, and without any cause
+- To suffer alone, in silence, and in front of others
+- To suffer for money, for honor, and for our friends
+Y: The sorting is useful since each mistake needs a different answer.
+Q: What does the example of 1933 correct?
++ Some fear is information and has to be acted upon
+- Some fear is stronger than any advice that is given
+- Some fear passes away by itself if one simply waits
+Y: Seneca asks for evidence. Sometimes the evidence is there, and then it is time to leave.
+Q: What does he advise when evidence is lacking on both sides?
++ To decide in favor of hope, although it is a weakness too
+- To prepare for the worst, because this is always the wisest
+- To ask several friends for their opinion and then to vote
+Y: "Weigh carefully your hopes as well as your fears, and whenever all the elements are in doubt, decide in your own favor." That is roughly his advice.
+K: What are you suffering from at present that has not happened? Is it more, before, or not at all?
+M: A strong answer states the fear as a sentence with a date, gives the evidence for and against, and names one thing to do or decides to let it be.
+T: Write down each worry for one week, with a prediction. Go through the list after a month and count.
+S: Seneca, Moral Letters, Letter 13 | https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13
+S: Exposing worry's deceit, 2020, 29 participants | https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480
+C: seneca-fears
+
+## fear-politics | Who profits from your fear? | mixed
+G: Tell a leader who names a danger from one who lives on it.
+I: In March 1933, on the worst day of a bank crisis, Franklin Roosevelt said: "the only thing we have to fear is **fear itself**, nameless, unreasoning, unjustified terror". The sentence is often quoted without what comes next. He does not say that all is well: "Only a foolish optimist can deny the dark realities of the moment." Then he names them one by one.
+I: That gives us a test. Does the speaker make the fear **smaller and more exact**, or larger and more vague? Does he give you something to do, or only someone to hate? Does the danger ever end?
+I: The philosopher Martha Nussbaum, in The Monarchy of Fear, describes fear as the earliest of the feelings: a small child who can do nothing and wants everything. Under fear we look for someone to rescue us and someone to blame. Fear is **not a good citizen**, because it makes other people small.
+E: Take two speeches about the same danger. Count the sentences that contain a "we can", and the sentences that contain a "they".
+O: Nine years later the same Roosevelt signed the order under which about 120,000 people of Japanese descent, most of them citizens, were put into camps. A good sentence about fear does not protect against fear. It has to be applied when it is the others who are afraid of you.
+L: Mixed. The speech and the order are documents. That fear strengthens the wish for authority is supported by a number of studies, though not by all.
+Q: What does the usual quotation leave out?
++ That he named the dark facts immediately afterward
+- That he had borrowed the whole speech from Lincoln
+- That he recommended fear as a useful source of energy
+Y: Honesty about the situation is what separates courage from soothing talk.
+Q: Which sign speaks against a leader who warns of danger?
++ The danger becomes vaguer and never comes to an end
+- The danger is described with figures and with sources
+- The danger is accompanied by a plan which has costs
+Y: A danger that cannot end is a business model.
+Q: What does the order of 1942 add to the lesson?
++ Even someone who understands fear can give way to it
+- Even someone who gives way to fear is a good speaker
+- Even someone with power can do nothing against fear
+Y: It was not ignorance. That is the uncomfortable part.
+K: Whom do you fear as a group? When did you last speak to someone from it?
+M: A strong answer is honest about the group, separates a real danger from a picture, and names who profits from the picture.
+T: Listen to one speech by a politician whom you support. Put it through the three questions.
+S: First Inaugural Address, by Franklin D. Roosevelt | https://avalon.law.yale.edu/20th_century/froos1.asp
+S: Japanese American incarceration, an overview | https://en.wikipedia.org/wiki/Internment_of_Japanese_Americans
+C: fdr-fear
+
+## body-alarm | What helps an alarmed body | well
+G: Know what fear does and what has been shown to help.
+I: Fear is quick by design. The heart beats faster, attention narrows, and thoughts look for the danger. This is useful with a car and useless with an email. Someone who is alarmed **is not weak, and his judgment is worse all the same**. So: the big decision later.
+I: What works best against lasting fears is uncomfortable. It is **exposure**: going toward the feared thing in steps that you can manage, and staying until you learn that you can bear it. For phobias, panic and several other anxiety disorders this is among the best tested methods in psychology. Avoidance works at once and makes the fear larger in the long run.
+I: For the moment itself, slow breathing helps a little, with a longer out-breath. In a study from 2023, five minutes a day for a month improved mood somewhat more than the same time of mindfulness meditation. That is one study, with a little over a hundred people.
+E: Afraid of speaking up in meetings: on Monday ask one prepared question. On Wednesday ask one that is not prepared. The aim is not to feel no fear, but to ask with fear.
+O: Exposure is no remedy for real danger. Someone who lives with a violent person needs a way out, and not practice. After severe trauma it belongs in the hands of trained people. If fear has governed your days for weeks, talk to a doctor or therapist. That is a use of reason.
+L: Label: well supported for exposure. Mixed for breathing exercises: small effects, few large studies.
+Q: Why does avoidance make fear grow?
++ You never learn that you could have borne it
+- You lose the respect of people who saw you go
+- You use up the strength that you needed later
+Y: Relief is the reward for running away. So one learns to run away.
+Q: What is the aim of a step in exposure?
++ To act although the fear is there, and stay a while
+- To wait until the fear is gone and only then to act
+- To take on the greatest fear first, all in one go
+Y: Whoever waits for the absence of fear waits long. And the steps should be manageable.
+Q: When is exposure the wrong method?
++ When the thing that you are afraid of is really dangerous
+- When the thing that you are afraid of is embarrassing to you
+- When the thing that you are afraid of happens only rarely
+Y: Then fear is right, and the task is to get to safety.
+K: What have you been avoiding for months? What does this avoidance cost you?
+M: A strong answer names it, adds up the cost in time or in people, and breaks the first step down until it seems almost ridiculous.
+T: Take this first step within 48 hours. Write down beforehand how bad it will be, from 0 to 10, and afterward how bad it was.
+S: Exposure therapy, an overview | https://en.wikipedia.org/wiki/Exposure_therapy
+S: Cyclic sighing, Stanford Medicine, 2023 | https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html
+C: seneca-fears
+
+## resilience | Most people bend and come back | well
+G: Replace the myth of the strong character with what research shows.
+I: How do people react to a catastrophe? George Bonanno and his colleagues have followed people after losses, accidents, attacks and war. In a review of 54 studies the most common path was resilience: about **two thirds** kept functioning fairly steadily, with pain but without lasting breakdown. A smaller group suffered and recovered. About one in ten suffered for a long time.
+I: So resilience is not a rare quality of heroes. It is common. And it is **hard to predict**: each single factor, optimism, money, support, explains only a little. Bonanno draws the conclusion that no one strategy is good in itself. What helps is flexibility: looking at what the situation demands, having several tools, and noticing when one does not work.
+I: Talking about it is not always better, and distracting yourself is not always worse. Laughing at a funeral is not a sign of illness.
+E: After a separation: on Monday work helps. On Wednesday work is an escape, and you need a friend. The question is the same each day: what is needed today, and is it working?
+O: "Resilience" can be used as an insult: be more resilient, and we do not have to change anything. If a hospital sends its nurses to a resilience workshop and does not fill the vacancies, it has moved the problem onto them. Bending is a quality of the reed. The wind has causes too.
+L: Label: well supported that lasting functioning is common. How common depends on how one measures it and how severe the event was; some researchers think that the statistics exaggerate the share.
+Q: What was the most frequent path in the 54 studies?
++ Fairly steady functioning, although it did hurt
+- Long suffering, which finally led to more strength
+- A short collapse, followed by complete forgetting
+Y: Steady does not mean that nothing was felt.
+Q: What does Bonanno mean by flexibility?
++ To choose the means that suits this day and check it
+- To hold on to a single method until it finally works
+- To give in to the wishes of others as far as possible
+Y: Context, repertoire, feedback. It sounds simple, and it needs practice.
+Q: When does talk of resilience become an insult?
++ When it takes the place of changing bad conditions
+- When it is based on studies with too few people
+- When it is used by people who had an easy life
+Y: Both are needed: support for people, and work on the causes.
+K: What got you through the worst time so far? Would the same thing help today?
+M: A strong answer names two or three things that really helped, including the ones that do not look good, and says what kind of situation they suit.
+T: Make a list of five means that work for you, from "go for a walk" to "call so and so". Write beside each one when it does **not** help.
+S: George Bonanno on resilience, Association for Psychological Science | https://www.psychologicalscience.org/observer/bonanno
+S: Psychological resilience, an overview | https://en.wikipedia.org/wiki/Psychological_resilience
+C: frankl
+
+## frankl-lesson | The last freedom, and its critics | philosophical
+G: Take Frankl seriously enough to disagree with him.
+I: Viktor Frankl was a psychiatrist in Vienna. He survived four camps, among them Auschwitz. His mother, his brother and his wife Tilly were murdered or died there. In 1946 he published a book that has sold many millions of copies. One can take everything from a person, he says, except **the freedom to choose one's attitude** to what happens.
+I: He draws from this a psychology in which the search for meaning matters more than that for pleasure or power. Meaning is found in three ways: by something you do, by someone you love, and, when nothing else is possible, by **how you bear** what cannot be changed. He says expressly: only when it cannot be changed. To suffer without need is masochism and not heroism.
+E: A nurse sits with a dying man who has no visitors. He asks what the point is now. Frankl would not answer for him. He would ask: is there anything that is still waiting for you, a person, a sentence, a farewell?
+O: The critic Lawrence Langer accused him of turning the camps into a story with a moral. Most of the murdered never had a chance to choose an attitude. They died in the first hours. And survival depended on luck, health and work, much more than on meaning. Primo Levi went further: the worst survived, and the best did not come back. Whoever praises the inner strength of the survivors says something about the dead without wanting to.
+L: A testimony with a philosophy. In studies a sense of meaning goes together with better health, but this does not show what causes what. Historians have also pointed out that he was in Auschwitz for only a few days before he was sent on, which the book does not make clear.
+Q: Which condition does Frankl attach to meaning in suffering?
++ That the suffering cannot be avoided or changed
+- That the suffering is recognized by other people
+- That the suffering lasts for quite a long time
+Y: Otherwise the meaningful thing is to remove the cause.
+Q: What is Langer's objection?
++ It gives a moral to events that did not have one
+- It gives too much detail about the life in the camps
+- It gives the guards too large a share of the story
+Y: He fears that comfort falsifies what took place.
+Q: What does Primo Levi add?
++ That survival was no proof of inner strength
+- That survival was a result of a firm belief
+- That survival was possible only for the young
+Y: Otherwise the dead would have failed. That must not be said.
+K: What would still be waiting for you if your work were taken away from you?
+M: A strong answer gives a name, a task or a place, and does not take refuge in large words.
+T: Ask someone over 75 what kept them going at their worst time. Do not add a moral.
+S: Viktor Frankl, an overview | https://en.wikipedia.org/wiki/Viktor_Frankl
+S: The Meaning of Life, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/life-meaning/
+C: frankl
+
+## living-in-truth | The greengrocer's sign | philosophical
+G: Find the point at which you take part in something in which you do not believe.
+I: In 1978 the playwright Václav Havel wrote an essay under a dictatorship, for which there was no legal publisher. A greengrocer puts a sign in his window among the onions and carrots: "Workers of the world, unite!" He does not believe it. Nobody reads it. What it really says is: **I am obedient, leave me in peace**. But if he wrote that, he would be ashamed. The slogan helps him to hide this from himself.
+I: Then one day he takes the sign away. He has broken the game, and shown that it is a game. For Havel the system lives by such signs. It does not need belief, only **that everyone behaves as if**. That is why a harmless act can be so dangerous, and why "living in truth" is a form of power for people without any.
+I: He paid for it with years in prison. In 1989 he became president of his country.
+E: What is the sign in the window today? A phrase in the email signature, applause at a meeting, a post you share because silence would be noticed. The content may even be right. The question is why it hangs there.
+O: The greengrocer has a daughter who wants to go to university. Havel says so himself. It is easy to demand courage from people whose price you do not pay. And whoever sees a dictatorship behind every rule of politeness has not understood what one is.
+L: An essay from experience. Political scientists have a related idea: many people hide their true opinion and then are all surprised at once when a regime falls.
+Q: What does the sign in the window really say?
++ That the man obeys and would like to be left alone
+- That the man believes in the unity of all the workers
+- That the man wants to annoy the other shopkeepers
+Y: The noble wording protects him from having to see this.
+Q: Why is taking the sign away dangerous to the system?
++ It shows everybody that it is possible not to join in
+- It takes away an important source of news from people
+- It leads to a shortage of vegetables in the whole city
+Y: The power rested on everybody playing along, and on everybody believing that the others meant it.
+Q: Which objection does Havel himself know?
++ The refusal costs something, and others pay as well
+- The refusal is useless as long as only one man does it
+- The refusal is allowed only for writers and for priests
+Y: He names the loss of position and the children's education. He does not call the greengrocer a coward.
+K: What sign hangs in your window?
+M: A strong answer finds a real one, translates it into its honest sentence, and decides whether it stays there, and why.
+T: Take one sign down this week, or leave it hanging and admit to yourself what it is for.
+S: The Power of the Powerless, an overview | https://en.wikipedia.org/wiki/The_Power_of_the_Powerless
+S: Václav Havel, an overview | https://en.wikipedia.org/wiki/V%C3%A1clav_Havel
+C: havel orwell-politics
+
+## burnout-society | When you are your own overseer | philosophical
+G: Test a contemporary diagnosis on yourself.
+I: Byung-Chul Han, born in Seoul, came to Germany to study metallurgy, so he told his parents, and became a philosopher. His thesis from 2010: formerly people were told "you must not". Today they are told **"you can"**. That sounds like freedom. But whoever can do everything has only himself to blame if he fails. We exploit ourselves, and we take it for self-realization. The result is not rebellion. It is exhaustion.
+I: The sociologist Hartmut Rosa asks what the opposite would be. Not slowness, he says, but **resonance**: that something touches you, that you answer, and that you are changed. It cannot be forced. A concert, a conversation, a piece of work can have it or not, even if everything was arranged perfectly.
+E: Han's test for a free evening: could you use it for nothing at all without explaining it as "recharging"? If rest is there so that you will work better, then it is still work.
+O: Many people are very well told "you must": the driver by the app, the cleaner by the clock. Han describes a problem of people with careers, say his critics, and offers hardly any evidence. Exhaustion is also older than he suggests. A hundred and fifty years ago it was called neurasthenia.
+L: A philosophical interpretation, without data. That long hours and little control go together with burnout is supported by research. That "you can" is the cause is a thesis.
+Q: What does Han regard as new?
++ That the command comes from inside and feels like freedom
+- That the command comes from outside and is hard to refuse
+- That the command comes from machines and not from people
+Y: One cannot strike against oneself. This makes it so hard to resist.
+Q: What does Rosa mean by resonance?
++ To be reached by something and to answer to it
+- To slow down one's life as far as is possible
+- To agree with the people who are close to one
+Y: Slowness can be empty, and agreement can be mere echo. Resonance needs an other voice.
+Q: Which objection weighs most against Han?
++ For many workers the pressure comes from very real bosses
+- For many readers his books are too short to be convincing
+- For many people the freedom to choose is a pure pleasure
+Y: The diagnosis fits some lives. Taken for everyone, it makes the others invisible.
+K: Who orders you to do what you will do on Sunday?
+M: A strong answer listens for the tone of the command and separates what you want from what you want to have done.
+T: Do something for an hour that you will not mention, improve or measure. That includes this course.
+S: Byung-Chul Han, an overview | https://en.wikipedia.org/wiki/Byung-Chul_Han
+S: Hartmut Rosa, an overview | https://en.wikipedia.org/wiki/Hartmut_Rosa
+C: epicurus
+
+## testimony | Who is believed | philosophical
+G: Notice when you do not believe someone because of who they are.
+I: In 2007 the philosopher Miranda Fricker gave a name to an old wrong. **Testimonial injustice**: someone is believed less because of who they are. A patient says that she is in pain, and the note says "claims to be in pain". There is a second kind, **hermeneutical injustice**: something happens to you for which there is no word yet. Before the 1970s women had no common expression for what is now called sexual harassment. So they could not explain it well, not even to themselves.
+I: This is more than a question of politeness. Whoever is not believed loses something as a knower, and the rest of us lose what they know. It is a mistake about **evidence**, and it can cost lives.
+I: In a hospital you can see it in small words: "refuses", "denies", "difficult". They decide how the next person will listen before he has entered the room.
+E: Two people report the same thing. You believe one at once and want proof from the other. Exchange the two in your mind. What changes?
+O: One cannot believe everyone, and suspicion is sometimes right. To believe someone on account of the group is only the reversed mistake. Fricker does not ask for blind trust. She asks you to correct your measure when you notice that it is wrong.
+L: A philosophical concept. There is much research showing that pain is treated differently according to group, for example in American emergency rooms.
+Q: Which case is testimonial injustice?
++ A report counts for less because of who is giving it
+- A report is wrong because the memory is not reliable
+- A report comes too late for anything to be done about it
+Y: The person is judged in place of the evidence.
+Q: What is missing in hermeneutical injustice?
++ A shared word for what somebody has gone through
+- A witness who was there and could confirm the story
+- A judge who is prepared to listen to the two sides
+Y: Naming is the first step. The lessons on alexithymia and on Du Bois touch the same point.
+Q: What does Fricker ask of a listener?
++ To notice a bias in the measure and to correct for it
+- To believe each story until it has been proved false
+- To leave the judgment to somebody from the same group
+Y: It is calibration, applied to people.
+K: Whose complaints do you no longer hear, because "they always say that"?
+M: A strong answer names a person, quotes the last complaint fairly, and examines whether it was correct.
+T: Read one note or email that you wrote about someone. Replace each judging word by what you observed.
+S: Feminist Epistemology, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/feminism-epistemology/
+S: Epistemic injustice, an overview | https://en.wikipedia.org/wiki/Epistemic_injustice
+C: king-letter
+
+## epicurus-lesson | How little it takes | philosophical
+G: Examine what you need, and what you are afraid of losing.
+I: Epicurus has a bad name as a glutton. He lived on bread and water and thought a little pot of cheese was a feast. His pleasure is **the absence of pain in the body and of turmoil in the soul**. In the letter to Menoeceus he sorts desires: natural and necessary, natural and not necessary, and those which rest on empty opinion. The last kind, such as fame, has no limit. That is why it never brings peace.
+I: Then he deals with the greatest fear in one sentence. "When we exist, death is not present to us; and **when death is present, then we have no existence**." So it concerns neither the living nor the dead.
+I: His garden was a community. Women and slaves were admitted, which was unusual. Friendship was for him the greatest of the goods that wisdom provides. He advised against politics.
+E: Make a list of what has worried you in the last month. Beside each point: necessary, natural but not necessary, or empty opinion? Most people find the third column longer than they had expected.
+O: Many people are not afraid of being dead but of dying, or of leaving someone behind, or that something will be left undone. His argument does not reach these. And a garden behind a wall is a fine thing as long as others defend the city.
+L: A philosophical argument that has been debated for 2,300 years. The philosopher Thomas Nagel answers that death takes something from us even if no one is there to miss it.
+Q: What does Epicurus mean by pleasure?
++ To be free from pain in body and turmoil in mind
+- To be able to buy anything that one may desire
+- To enjoy as many feasts as possible while young
+Y: He says so in so many words, since people were misunderstanding him already then.
+Q: What is wrong with the third kind of desire?
++ It has no limit at which it would be satisfied
+- It is forbidden by the gods and by the customs
+- It costs more than most people are able to earn
+Y: Hunger ends with bread. The wish to be admired does not end.
+Q: What does Nagel answer?
++ Death can rob us even if we do not feel the loss
+- Death is painful, whatever the philosophers may say
+- Death is not the end, so there is nothing to fear
+Y: Something can be bad for you without your noticing it, such as a betrayal that you never discover.
+K: What do you fear about death, exactly: being dead, dying, or leaving?
+M: A strong answer separates the three and treats the one that is really meant, for instance with a letter, a will or a conversation.
+T: Spend a day on what is natural and necessary. Invite one person to eat with you.
+S: Epicurus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/epicurus/
+S: Death, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/death/
+C: epicurus mn-night
+
+## hope | Hope without a forecast | philosophical
+G: Find a reason to act that does not depend on the outcome.
+I: "Hope is not the conviction that something will turn out well, but **the certainty that something makes sense**, regardless of how it turns out." That is Havel's thought, from conversations published in English in 1990 as Disturbing the Peace. The essayist Rebecca Solnit puts it differently: hope is an axe with which you break down doors in an emergency. It lives in the uncertainty. Optimists and pessimists both believe that they know the end, and **both excuse themselves** from acting.
+I: James Baldwin, asked about the future in 1963, said that he could not be a pessimist because he was alive. To be a pessimist means that you have agreed that human life is an academic matter.
+I: The rabbis say it in the shortest way: it is not up to you to finish the work, nor are you free to leave it.
+E: On the ward, in the family, in the city: what would you do if you knew that it will not be enough and that it is right all the same? That is what this lesson calls hope.
+O: Hope keeps people quiet, says the other side. Whoever hopes is waiting. The climate activist Greta Thunberg said to the powerful: I do not want your hope, I want you to panic. And the Stoics counted hope and fear as a pair, since both live in the future.
+L: Philosophy. What is supported by research is something related: people act more often if they think that their action makes a difference. See the lesson on self-efficacy.
+Q: What sets hope apart from optimism here?
++ It does not claim to know how things will end
+- It is found in people who have a happy nature
+- It becomes stronger when the figures are good
+Y: Optimism is a forecast. Hope is a decision about what makes sense.
+Q: What do optimists and pessimists have in common, for Solnit?
++ Both feel released from the duty of doing something
+- Both have carefully studied the history of movements
+- Both see their fears confirmed by what they have read
+Y: If the end is certain, my contribution makes no difference.
+Q: What is the best objection?
++ Hope can turn into waiting and so replace the deed
+- Hope is a feeling which not all people have known
+- Hope is a Christian idea that others need not share
+Y: The answer of this lesson: count as hope only what makes you do something.
+K: What do you do although you do not know whether it helps?
+M: A strong answer names something small and regular, and gives the reason for it without the word "someday".
+T: Choose one thing this week that would be right even without success. Do it, and tell one person.
+S: Hope, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/hope/
+S: Václav Havel on hope, The Marginalian | https://www.themarginalian.org/2019/09/22/vaclav-havel-hope/
+S: Rebecca Solnit, an overview | https://en.wikipedia.org/wiki/Rebecca_Solnit
+C: king-letter havel avot
