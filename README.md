@@ -21,10 +21,10 @@ Edit `content/src/`, then run `node tools/build.mjs`. It checks every lesson and
 - `CHROME=/path/to/chrome node test/app.test.mjs [screenshot folder]` (needs `playwright`)
 
 ## GitHub Pages
-Every push to `main` builds `site/` with `tools/pages.mjs` and deploys it to https://devja0717.github.io/self-mastery/.
+This repository is private, because it holds the Mirror notes. The public site has its own repository, `DevJa0717/self-mastery-course`, which holds only the contents of `site/`. To update it, run `node tools/pages.mjs`, copy `site/` over that repository and push. It is served at https://devja0717.github.io/self-mastery-course/.
 The site is public, so it leaves out the personal part of the Mirror page. It saves progress on one device only. The private app keeps one record across devices.
 
-**Use it with Claude on any device:** say "Teach me today's session from https://devja0717.github.io/self-mastery/llms.txt". That page lists every lesson, problem and text as plain text, with teaching instructions.
+**Use it with Claude on any device:** say "Teach me today's session from https://devja0717.github.io/self-mastery-course/llms.txt". That page lists every lesson, problem and text as plain text, with teaching instructions.
 
 `mcp/` holds the same content as a full MCP connector. It is not deployed, because GitHub Pages cannot run a server. If it is ever wanted, import the repository at Vercel with Root Directory `mcp`.
 

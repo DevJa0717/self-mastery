@@ -23,6 +23,6 @@ Private collection `data/users/<id>`: `l_` lesson, `d_` day, `f_` forecast, `t_`
 Files: `index.html app.js app.css widgets.js`, `content/*.json`, `content/readings/*`, `img/*`. Not `content/src`, `mcp`, `test` or `tools`. Run both test files first.
 App: https://claude.ai/artifact/TQfZp7Wuv4kTxwNBxM6qBY (slug `d5db7a95-9060-4d7e-89d2-e75330ae3d8b`, declares `db`, `user`, `sample`). Republish with patch mode so unchanged files stay.
 
-GitHub Pages: `.github/workflows/pages.yml` deploys `site/` (made by `tools/pages.mjs`) on each push. It is public. The build fails if Mirror text or the learner's name gets in. Devon chose Pages over Vercel on 2026-12-27.
+GitHub Pages: this repository is private and must stay so, because its files and history hold the Mirror notes. The public site lives in `DevJa0717/self-mastery-course`, which gets only the contents of `site/` (made by `tools/pages.mjs`). Never push anything else there. The build fails if Mirror text or the learner's name gets in. Devon chose Pages over Vercel on 2026-12-27, and this split on 2026-12-28.
 
 PDF companions: `tools/pdf.mjs` (see README). Rebuild the PDFs of the paths that changed. Finished copies are in the project's shared folder under `pdf-companions/`. Lessons must start on page 3 so that each stays on one sheet. Look at both sides of a sheet before handing them over: ruled lines once printed through onto the lesson text.
