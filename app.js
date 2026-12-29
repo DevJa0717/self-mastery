@@ -49,50 +49,75 @@ function draft(el, key) {
 const undraft = (...keys) => keys.forEach(k => local.set('draft:' + k, ''));
 
 /* ---------- saved record ---------- */
+// Every change is kept on this device until the account has confirmed it. The account can take more than a minute
+// to answer, and nothing may be written to it before its own copy has been read, because a write replaces a whole document.
+const SCHEDULE = ['stage', 'due', 'miss', 'last'];
+function merge(id, theirs, mine) {
+  if (!theirs || !mine) return mine;
+  const d = {...theirs, ...mine};
+  if (id === 's_main' && theirs.start) d.start = theirs.start;
+  if (id.startsWith('l_') && mine.stage && theirs.stage > mine.stage) for (const f of SCHEDULE) d[f] = theirs[f] ?? null; // a pass made without the record does not undo the ladder
+  return d;
+}
 const store = {
-  docs: new Map(), col: null, busy: new Set(), next: new Map(),
+  docs: new Map(), col: null, busy: new Set(), unsent: new Map(),
   get(id) { return this.docs.get(id); },
   all(prefix) { return [...this.docs].filter(([k]) => k.startsWith(prefix)).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([id, d]) => ({id, ...d})); },
   put(id, patch) { const d = {...this.docs.get(id), ...patch}; this.docs.set(id, d); this.queue(id, d); return d; },
   remove(id) { this.docs.delete(id); this.queue(id, null); },
-  queue(id, d) {
-    if (!this.col) { local.set('docs', JSON.stringify([...this.docs])); return; }
-    this.next.set(id, d); this.flush(id);
-  },
+  queue(id, d) { this.unsent.set(id, d); this.keep(); if (this.col) this.flush(id); },
+  keep() { local.set('docs', this.unsent.size ? JSON.stringify([...this.unsent]) : ''); },
   async flush(id) {
     if (this.busy.has(id)) return;
     this.busy.add(id);
-    while (this.next.has(id)) {
-      const d = this.next.get(id); this.next.delete(id);
-      try { d ? await this.col.doc(id).set(d) : await this.col.doc(id).delete(); if (saveFailed) { saveFailed = false; notice(''); } }
-      catch { if (!this.next.has(id)) this.next.set(id, d); saveFailed = true; notice('Your last change is not saved yet. Trying again.'); await new Promise(r => setTimeout(r, 5000)); }
+    while (this.unsent.has(id)) {
+      const d = this.unsent.get(id);
+      try {
+        d ? await this.col.doc(id).set(d) : await this.col.doc(id).delete();
+        if (this.unsent.get(id) === d) this.unsent.delete(id);
+        this.keep(); if (saveFailed) { saveFailed = false; notice(''); }
+      } catch { saveFailed = true; notice('Your last change is kept on this device and not yet in your account. Trying again.'); await new Promise(r => setTimeout(r, 5000)); }
     }
     this.busy.delete(id);
   },
-  async open() {
-    const within = (p, ms) => Promise.race([p, new Promise(r => setTimeout(() => r(undefined), ms))]);
-    const [db, user] = await within(Promise.all([window.claude?.use('db'), window.claude?.use('user')]), 10000) || [];
-    const uid = db && user && await within(user.id().catch(() => null), 5000);
-    if (!uid) {
-      try { this.docs = new Map(JSON.parse(local.get('docs') || '[]')); } catch { /* start empty */ }
-      notice('Saving on this device only. Open the course while signed in to Claude to keep one record everywhere.');
-      return;
+  overlay(snap, first) { // The account's copy, with the changes it has not confirmed yet on top.
+    const m = new Map(snap.docs.map(d => [d.id, d.data()]));
+    for (const [id, mine] of this.unsent) {
+      const d = first ? merge(id, m.get(id), mine) : mine;
+      if (first) this.unsent.set(id, d);
+      d ? m.set(id, d) : m.delete(id);
     }
-    this.col = db.collection('data/users/' + uid);
-    await new Promise(done => {
-      const t = setTimeout(() => { notice('Your record is slow to load. What you see may be incomplete.'); done(); }, 10000);
-      this.col.onSnapshot(snap => {
-        clearTimeout(t);
-        const first = !this.ready, m = new Map(snap.docs.map(d => [d.id, d.data()]));
-        for (const id of [...this.busy, ...this.next.keys()]) { const mine = this.docs.get(id); mine ? m.set(id, mine) : m.delete(id); }
-        const changed = JSON.stringify([...m].sort()) !== JSON.stringify([...this.docs].sort());
-        this.docs = m; this.ready = true; done();
-        if (first) { if (!saveFailed) notice(''); }
-        else if (changed && /^(paths|path-.*|library|)$/.test(route())) render();
-      }, () => { clearTimeout(t); notice('Your saved record could not be opened. Reload the page before you write anything long.'); done(); });
+    return m;
+  },
+  open() { // Resolves when there is something to show: the record, or after ten seconds what this device has.
+    try { this.unsent = new Map(JSON.parse(local.get('docs') || '[]')); } catch { /* start empty */ }
+    this.docs = new Map([...this.unsent].filter(([, d]) => d));
+    return new Promise(done => {
+      let shown = false;
+      const show = t => { if (t !== undefined) notice(t); shown = true; done(); };
+      const offline = () => show('Saving on this device only. Open the course while signed in to Claude to keep one record everywhere.');
+      const timer = setTimeout(() => show('Your account has not answered yet. What you write is kept on this device and moves to your account as soon as it does.'), 10000);
+      const stop = f => { clearTimeout(timer); f(); };
+      (async () => {
+        const [db, user] = await Promise.all([window.claude?.use('db'), window.claude?.use('user')]);
+        const uid = db && user && await user.id();
+        if (!uid) return stop(offline);
+        const col = db.collection('data/users/' + uid);
+        col.onSnapshot(snap => {
+          const first = !this.col, sure = !snap.metadata?.fromCache;
+          if (!sure && !first) return;
+          const m = this.overlay(snap, first && sure), changed = JSON.stringify([...m].sort()) !== JSON.stringify([...this.docs].sort());
+          this.docs = m;
+          if (first && sure) { this.col = col; this.keep(); clearTimeout(timer); if (!saveFailed) notice(''); [...this.unsent.keys()].forEach(id => this.flush(id)); }
+          if (!shown) { if (sure) show(); }
+          else if (changed && calm()) render();
+        }, () => stop(() => show('Your saved record could not be opened. What you write is kept on this device. Reload the page to try again.')));
+      })().catch(() => stop(offline));
     });
   }
 };
+// Redraw by itself only where nobody can lose their place or half a sentence.
+const calm = () => /^(paths|path-.*|library|today|)$/.test(route()) && !document.activeElement?.matches('input,textarea,select') && ![...$main.querySelectorAll('input[type=text],input:not([type]),textarea')].some(x => x.value);
 let saveFailed = false, course, library, problems, mirror, L = {}, sample = null;
 
 /* ---------- progress ---------- */

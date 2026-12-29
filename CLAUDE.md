@@ -20,6 +20,7 @@ Pass at 80 percent, review after 7 days, then 30 days, then mastered. A miss ret
 
 ## Saved record
 Private collection `data/users/<id>`: `l_` lesson, `d_` day, `f_` forecast, `t_` time, `a_` asked a person, `k_` claim, `c_` library item, `q_` problem, `h_` Mirror mark, `g_` gap test, `s_main` settings. Never write to it from a build.
+Changes stay in `localStorage` (`sm:docs`) until the account confirms them, and nothing is written before the account's own copy has been read (the platform can take over a minute to answer). Keep it that way: `set` replaces the whole document.
 
 ## Publishing
 Files: `index.html app.js app.css widgets.js`, `content/*.json`, `content/readings/*`, `img/*`. Not `content/src`, `mcp`, `test` or `tools`. Run both test files first.

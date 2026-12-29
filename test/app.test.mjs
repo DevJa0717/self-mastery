@@ -54,6 +54,30 @@ const shot = async (p, n, full) => shots && p.screenshot({path: `${shots}/${n}.p
   await go(p, 'gaps'); for (let i = 0; i < 40 && await p.locator('text=How sure are you?').count(); i++) { await p.locator('.opts button').first().click(); await p.click('text=70%'); await p.click('button.main'); } await p.waitForSelector('text=What you found'); await go(p, 'mirror'); await p.locator('summary').first().click(); await shot(p, 'mirror-390', 1); await fits(p, 'mirror');
   await go(p, 'problem-root2'); await p.fill('textarea', 'Suppose a over b is in lowest terms. Then a squared is two b squared so a is even, write a equals two c, so b is even too, contradiction with lowest terms here.'); await p.click('text=Show the solution'); await p.waitForSelector('h3:text("A solution")'); await shot(p, 'problem-390', 1);
 }
+{ // The account answers late, holds an older record, and refuses the first write. Nothing written meanwhile may be lost.
+  const c = await b.newContext({viewport: {width: 390, height: 844}}), p = await c.newPage(); p.setDefaultTimeout(4000); await p.route(/fonts\.g/, r => r.abort()); p.on('pageerror', e => errors.push(e.message));
+  await p.clock.install({time: new Date('2026-12-28T09:00:00')});
+  await p.addInitScript(() => {
+    const K = '__acc', all = () => JSON.parse(localStorage[K]); let refuse = 1, cb;
+    localStorage[K] ||= JSON.stringify({s_main: {k: 'settings', start: '2026-12-01', cut: 'Old'}, l_x: {k: 'lesson', stage: 2, due: '2027-01-20', last: '2026-12-20'}, l_y: {k: 'lesson', stage: 2}});
+    const snap = fromCache => ({docs: fromCache ? [] : Object.entries(all()).map(([id, d]) => ({id, data: () => Object.freeze(d)})), metadata: {fromCache}});
+    const write = async (id, d) => { window.__writes = (window.__writes || 0) + 1; if (!window.__sure) window.__early = true; if (refuse-- > 0) throw {code: 'unavailable'}; const a = all(); d ? a[id] = d : delete a[id]; localStorage[K] = JSON.stringify(a); cb(snap(false)); };
+    const db = {collection: () => ({doc: id => ({set: d => window.__hang ? new Promise(() => {}) : write(id, JSON.parse(JSON.stringify(d))), delete: () => write(id)}), onSnapshot: f => { cb = f; f(snap(true)); window.__answer = () => { window.__sure = true; f(snap(false)); }; }})};
+    const wait = new Promise(r => { window.__connect = r; });
+    if (!localStorage.__seeded) { localStorage.__seeded = 1; localStorage['sm:docs'] = JSON.stringify([['l_x', {k: 'lesson', stage: 1, due: '2027-01-04', last: '2026-12-28', open: 'my words'}], ['l_y', {k: 'lesson', stage: 0, due: '2026-12-29'}], ['f_1', {q: 'late', due: '2027-01-09', p: 60}]]); } // work from an earlier day that stayed on the device
+    window.claude = {use: n => n === 'db' ? wait.then(() => db) : n === 'user' ? wait.then(() => ({id: async () => 'u1'})) : Promise.resolve(null)};
+  });
+  await p.goto(url); await p.waitForFunction(() => window.__connect); await p.waitForTimeout(200); await p.clock.runFor(10500); await p.waitForSelector('main h1');
+  assert.match(await p.locator('body').textContent(), /has not answered yet/);
+  await p.click('text=Begin >> nth=-1').catch(() => {}); await p.fill('#cut', 'New'); await p.click('form button.main'); // written while the account is still silent
+  await p.evaluate(() => window.__connect()); await p.waitForFunction(() => window.__answer); assert.ok(!await p.evaluate(() => window.__writes), 'no write before the account has been read');
+  await p.evaluate(() => window.__answer()); await p.waitForTimeout(100); await p.clock.runFor(6000); await p.waitForTimeout(200);
+  const acc = await p.evaluate(() => JSON.parse(localStorage.__acc));
+  assert.equal(acc.s_main.start, '2026-12-01'); assert.equal(acc.s_main.cut, 'New'); assert.equal(acc.l_x.stage, 2); assert.equal(acc.l_x.due, '2027-01-20'); assert.equal(acc.l_x.open, 'my words'); assert.equal(acc.l_y.stage, 0, 'a miss still counts'); assert.equal(acc.f_1.q, 'late');
+  assert.ok(!await p.evaluate(() => window.__early)); assert.equal(await p.evaluate(() => localStorage.getItem('sm:docs')), null, 'device copy is cleared once the account has everything');
+  await p.evaluate(() => { window.__hang = 1; }); await go(p, 'problem-root2'); await p.fill('textarea', 'cut off'); await p.click('text=Save for later'); await p.reload(); await p.waitForFunction(() => window.__connect); await p.evaluate(() => window.__connect()); await p.waitForFunction(() => window.__answer); await p.evaluate(() => window.__answer()); await p.waitForTimeout(100); await p.clock.runFor(6000); await p.waitForTimeout(200);
+  assert.equal(await p.evaluate(() => JSON.parse(localStorage.__acc).q_root2?.text), 'cut off', 'a save cut off by closing the page is sent next time');
+}
 for (const [w, hh, s] of [[360, 740, 'dark'], [700, 900, 'light'], [1280, 860, 'dark'], [1280, 860, 'light']]) { // Every page fits, and every image loads.
   const p = await open(w, hh, s); if (w >= 1280) await shot(p, `begin-${w}-${s}`); const pages = ['paths', 'problems', 'library', 'mirror', 'logbook', ...course.paths.map(x => 'path-' + x.n), ...(w === 360 ? [...course.lessons.map(x => 'lesson-' + x.id), ...lib.map(x => 'item-' + x.id), ...prob.map(x => 'problem-' + x.id)] : ['lesson-wason', 'item-birds', 'item-avot'])];
   for (const h of pages) { await go(p, h); if (/^lesson/.test(h)) await p.click('text=know where to start'); await fits(p, h + ' ' + w); assert.equal(await p.locator('text=That page is not here').count(), 0, h); }
