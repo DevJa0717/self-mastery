@@ -1,0 +1,424 @@
+# 22 | Camus | How do you live well in a world that does not answer? | sisyphus
+## camus-sun | Poverty and sunlight | philosophical
+G: See where a philosophy comes from before you judge its conclusions.
+I: Albert Camus was born in 1913 in French Algeria. His father died of wounds from the first battle of the Marne before the boy was one. His mother cleaned houses. She was partly deaf, could not read, and hardly spoke. The flat in Algiers had no running water and no electricity. A teacher, Louis Germain, gave him free lessons and got him a scholarship.
+I: So the philosopher of the absurd did not begin in a Paris café. He began with **two facts at once**: people around him were poor and died early, and the sea and the light were free. In his early essays, called Nuptials, he describes swimming, wind and Roman ruins. He says that he wants no other world, because this one is enough and will be taken away.
+I: At seventeen he fell ill with tuberculosis, for which there was no reliable cure. The boy who kept goal could no longer play. From then on, "you are going to die" was for him not a sentence in a logic book. Keep the two facts together when you read him. If you leave out the death, he is a holiday brochure. If you leave out the sun, he is a man in a black coat, and he never was.
+E: Think of the best hour of last summer. It did not have a purpose and it did not last. Did either of these make it worth less? Camus would say that they are part of why you noticed it.
+O: This may explain why Camus thought as he did, but it cannot show that he was right. A happy childhood on a beach is not an argument. And sunlight was free for the Arab children too, who did not get the scholarship.
+L: Philosophy and biography. The facts of his life are well documented.
+Q: Why does his childhood matter for reading his philosophy?
++ It shows that joy and death came together for him from the start
+- It shows that his ideas are only the complaint of a poor man
+- It shows that he learned his philosophy from his mother's books
+Y: The two belong together in everything he wrote. His mother could not read.
+Q: What does he conclude in Nuptials from the fact that this life ends?
++ That it is enough, and that no other world is wanted
+- That it is worthless, and that another world is needed
+- That it is short, and that one should work without rest
+Y: The limit does not cancel the value. In his view it sharpens it.
+Q: What is the weak point of explaining a thinker by his life?
++ Where an idea comes from does not settle whether it is true
+- The life of a thinker is always too poorly documented to use
+- An idea never has anything to do with the person who has it
+Y: Logicians call the mistake the genetic fallacy. Origins can tell you what to look for, but not what to conclude.
+K: Name two facts from your own early life that shaped what you think is worth having. Do they point in the same direction?
+M: A strong answer names facts and not feelings, and shows how each one still acts on a choice you made this year.
+T: Spend twenty minutes outside today with nothing to improve. Write down one thing you would miss.
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+S: Albert Camus | https://en.wikipedia.org/wiki/Albert_Camus
+C: camus-firstman
+
+## camus-reasoning | Does it follow? | philosophical
+G: Test the step from "life has no given meaning" to "life is not worth living".
+I: The lesson on Sisyphus showed you the picture. This one is about the argument. Camus opens The Myth of Sisyphus, in 1942, by saying that judging whether life is or is not worth living is the fundamental question of philosophy. Many people think that it follows at once: no meaning, therefore no worth. Camus replies that these are **two different sentences**, and that no one has shown the step between them.
+I: His own reasoning goes like this. The absurd is a relation between a mind that asks and a world that does not answer. If you hold on to that relation as the one thing you are sure of, you must not remove either side. To end your life removes the one who asks. To believe in an answer without evidence removes the silence. He calls the second **philosophical suicide**, and he accuses Kierkegaard of it with respect.
+I: What remains? He draws three consequences: revolt, which means not agreeing to the situation while staying in it; freedom, since no script has been written for you; and passion, to live as much of it as possible. He proves only the negative part. The rest is a proposal.
+E: A man plays with his daughter in the evening. Someone asks what it is for. He has no answer that goes further than the game. It would be strange to conclude that he should stop. The question "what is it for?" has an end somewhere, and the game may be that end.
+O: The philosopher Thomas Nagel objects that Camus is too solemn. If nothing matters, then that does not matter either, and shaking one's fist is out of place. Believers have a different objection. The leap is only a mistake if we already know that nobody is there, and Camus never proves that.
+L: Philosophy. If the opening question is a live one for you and not a thought experiment, a text is the wrong partner. Talk to a person today, a friend or a doctor. In the United States you can call or text 988 at any hour.
+Q: Which step does Camus say has never been shown?
++ From "life has no given meaning" to "life has no worth"
+- From "the world is silent" to "the mind asks questions"
+- From "everyone will die" to "everyone is afraid of dying"
+Y: He accepts the first sentence and refuses the jump to the second.
+Q: Why does he call the leap of faith philosophical suicide?
++ It gives up the clear view of the problem in order to end it
+- It leads people to care less for their body and their health
+- It was invented by philosophers who had lost their religion
+Y: For him it removes one side of the relation, just as death removes the other.
+Q: What do the three consequences, revolt, freedom and passion, amount to?
++ A way of living he proposes, which goes beyond what he proved
+- A strict proof, since each of them follows from the one before
+- A rule of religion that he took over from Kierkegaard's books
+Y: Seeing where the argument stops and the invitation begins is most of what it means to read him fairly.
+K: Which activity of yours has no further purpose, and would you give it up for that reason?
+M: A strong answer picks something real, resists inventing a purpose for it, and says what the missing purpose does or does not change.
+T: Take one "it is pointless" that you said this month. Write what the point would have had to be. Was it ever promised?
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+S: The Meaning of Life, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/life-meaning/
+C: camus-myth nagel-absurd
+
+## camus-stranger | The man who did not cry | philosophical
+G: Notice when you judge a person for a feeling they did not show.
+I: The Stranger appeared in 1942. Meursault, an office clerk in Algiers, buries his mother and does not weep. The next day he goes swimming, sees a comedy and begins an affair. Some weeks later, on a beach, half blinded by the sun, he shoots a man. After a pause he fires four more times into the body.
+I: The second half is the trial, and there something odd happens. The court hardly asks about the dead man. It asks why the accused **did not cry at the funeral**, why he drank coffee with milk beside the coffin, and why he went to a film. Camus later said, half as a joke, that in our society any man who does not weep at his mother's funeral risks being condemned to death. He called Meursault a man who refuses to lie.
+I: The style does the thinking. The sentences are short and flat, and one stands beside the next without a "because". You keep supplying the reasons yourself. By the end you may notice that you have been doing what the prosecutor does: you have made a character out of gaps.
+E: At a memorial a cousin checks her phone twice and laughs in the car park. In the evening the family has a theory of her. Nobody knows that she nursed him through the last three nights and is waiting for the call from the crematorium.
+O: Is Meursault honest, or is he just empty? He writes a letter that helps a violent man to lure and hurt a woman, and it does not trouble him. "He refuses to lie" is a generous name for a person who does not ask what he is part of.
+L: A reading of a novel. That people judge guilt partly from displayed emotion is an old complaint of lawyers. How strong the effect is depends on the case, and I give no figure here.
+Q: What does the court mostly talk about?
++ His behavior at the funeral and his lack of visible grief
+- The life of the dead man and what his family has suffered
+- The revolver, the distance and the exact course of events
+Y: That is the satire. He killed a man, and he is condemned for not having wept.
+Q: What do the flat sentences without "because" do to the reader?
++ They make us fill in his motives, as the prosecutor does
+- They make us believe that nothing much happens in the book
+- They make us trust him, since simple style means honesty
+Y: The style sets a small trap. You learn something about your own habit of explaining.
+Q: What speaks against calling Meursault simply honest?
++ He helps a violent man without asking what he takes part in
+- He tells the court several lies in order to save his life
+- He pretends to be sad whenever his neighbors look at him
+Y: Honesty about one's feelings is not the same as honesty about one's acts.
+K: When did somebody's missing reaction make you think worse of them? What did you actually know?
+M: A strong answer separates what you saw from what you concluded, and finds at least two other explanations.
+T: Read the first chapter. Mark each place where you supplied a motive that is not on the page.
+S: The Stranger | https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+C: camus-stranger-book
+
+## camus-arab | The man without a name | philosophical
+G: Learn to ask of any story who in it has no name.
+I: The man whom Meursault kills is called "the Arab", again and again. He has no name and says nothing. His sister, who was beaten, has none either. Generations of readers did not notice, and wrote essays about the absurd. The critic Edward Said argued in Culture and Imperialism that this **silence is part of the book's meaning**: it takes French rule in Algeria for granted, like the weather.
+I: In 2013 the Algerian journalist Kamel Daoud answered with a novel, The Meursault Investigation. An old man sits in a bar in Oran and talks. The dead man was his brother. He had a name, Musa. There was a mother who never stopped looking for the body. The old man is angry with the murderer, with the famous book, and also with what became of independent Algeria.
+I: Did Camus see it? There are two honest readings. In the first, he copied the blindness of his world without noticing. In the second, he **shows** it: a court that does not ask about the victim is the best picture of a colony that one can draw. The text supports both. What cannot be said any more is that the point does not matter.
+E: Listen to how an accident is told at work. "Mike was hurt, and two agency people as well." Who has a name, and who has a category? Nobody meant any harm, and that is what makes it informative.
+O: A novel in the first person can only show what the narrator sees, and this narrator hardly gives anyone a history. To blame the author for the narrator's blindness is a beginner's mistake. It is also true that Camus had reported on the misery of the Kabyles in 1939, more sharply than nearly anyone else in the French press.
+L: Philosophical, a dispute among critics. The facts, that the Arab characters have no names and that Daoud replied in 2013, are certain.
+Q: What did Edward Said criticize?
++ That the novel treats French rule as if it were natural
+- That the novel was written in French and not in Arabic
+- That the novel invents crimes which never took place
+Y: His point is about what a book does not think it needs to mention.
+Q: What does Kamel Daoud do in his novel?
++ He gives the dead man a name, a brother and a mother
+- He proves in court that Meursault was not guilty at all
+- He continues the life of Meursault after the last page
+Y: The reply is a story and not an essay. It fills the empty place.
+Q: What is the strongest defense of Camus here?
++ A court that ignores the victim may be what he meant to show
+- Nobody at that time could have known that Arabs had names
+- A great writer should not be judged by what he leaves out
+Y: This reading takes the gap seriously. The other two explain it away.
+K: Think of a story that you like to tell about your life. Who in it has only a function, and no name?
+M: A strong answer finds a real person, gives the name if you know it, and tells one sentence of the story from their side.
+T: Retell one episode of your week from the point of view of the person who had the smallest part.
+S: The Meursault Investigation | https://en.wikipedia.org/wiki/The_Meursault_Investigation
+S: Albert Camus, role in Algeria | https://en.wikipedia.org/wiki/Albert_Camus
+C: camus-stranger-book achebe-things
+
+## camus-caligula | The logic that went too far | philosophical
+G: Recognize the point at which a correct thought becomes a license.
+I: In his play Caligula, first performed in 1945, a young emperor loses the sister he loved and makes a discovery: people die, and they are not happy. It is true. But he has unlimited power, and so he decides to **teach** it. If nothing has meaning, then everything is permitted. He kills at random, starves the city, and calls it a lesson in freedom.
+I: Camus wrote the first version in his twenties, at the same time as he was working on the absurd. The play is the counter-test. It asks: what happens if someone takes my own starting point and thinks it through without other people? The answer is a mass murderer with excellent logic. His opponent Cherea does not refute him. He says in effect: I understand you too well, and I want to live, so you must go.
+I: What is Caligula's mistake? He treats the absurd as a **permission**. But from "nothing is forbidden from above" it does not follow that everything is allowed among us. Other people are still there. They are also in the same situation, and they did not ask for the lesson.
+E: Someone discovers that promotions at work are mostly luck. The thought is not bad. Then he uses it: so I need not prepare, need not thank anyone, and may take what I can. He has made a rule out of an insight, and it happens to suit him.
+O: If there are no values built into the world, then what exactly is Caligula doing wrong? "The others want to live" is a fact and not yet a reason. Camus felt this gap. He needed another book, The Rebel, to try to close it, and many philosophers think that he did not manage it.
+L: Philosophy in the form of a play.
+Q: What is Caligula's reasoning?
++ Nothing has meaning, so everything must be allowed to me
+- Everything has meaning, so I must punish all the guilty
+- Nothing has meaning, so I should withdraw and do nothing
+Y: The first half is Camus's own starting point. That is why the play is a test of himself.
+Q: How does Cherea answer him?
++ He understands the logic, and he decides for living together
+- He finds an error in the logic and proves it to the emperor
+- He denies the facts and says that people are quite happy
+Y: He gives no refutation. He takes a stand, and he admits it.
+Q: Which question does the play leave open?
++ How a world without given values can still forbid murder
+- Whether the historical emperor really was mentally ill
+- Whether power makes people more intelligent than others
+Y: The Rebel is the attempt at an answer.
+K: Which true insight have you used as an excuse?
+M: A strong answer states the insight fairly, shows where the excuse began, and names who paid for it.
+T: Complete the sentence three times: "It is true that ..., but it does not follow that ..."
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+C: camus-rebel-book
+
+## camus-plague | Doing your job in a plague | philosophical
+G: Find out what decency means when nobody can win.
+I: The Plague came out in 1947. Rats die in the streets of Oran, then people. The authorities argue about the word. The gates are shut. Dr. Rieux gets up each morning and goes to the sick, though he has almost nothing that helps. When a friend asks what keeps him going, he says that it is not heroism. It is a matter of **common decency**, and in his case that means doing his job.
+I: Around him Camus places other answers. A journalist wants to get out to the woman he loves, finds a way, and then stays, because he would be ashamed to be happy alone. A minor clerk, Grand, keeps the lists in the evenings and has been rewriting the first sentence of his novel for years. The narrator says that if there must be a hero, let it be him.
+I: The book was read as a picture of the German occupation, and Camus wanted it to be. But he also meant every calamity that is larger than those who fight it. The last page warns that the bacillus **never dies**. It waits in linen chests and in papers. That is meant politically and not medically.
+E: On a night shift in a bad winter three beds are missing. The nurse cannot repair the system. She can turn the man in bed four every two hours so that his skin does not break. Nobody will ever know that it did not.
+O: Roland Barthes and Sartre's circle objected that a plague has no culprits. Nazis are people with names and interests, and one does not fight them with serum. Whoever describes oppression as an illness spares himself the question of who profits from it. And again one asks where the Arab inhabitants of Oran are.
+L: A novel. As a source Camus used a cholera epidemic that killed many people in Oran in 1849. The sales of the book rose sharply in 2020.
+Q: What does Rieux call the reason for his work?
++ Common decency, which for him means doing his job
+- Heroism, which lifts some people above the others
+- Obedience, since the authorities have ordered it so
+Y: He rejects the big word. What he does can be done by anybody.
+Q: What was the objection of Barthes and others?
++ A plague has no culprits, and oppression does have them
+- A plague cannot be described by one who has not had it
+- A plague is too sad a subject for a postwar audience
+Y: The picture makes one thing visible, solidarity, and hides another, responsibility.
+Q: What does the last page mean by the bacillus that never dies?
++ What was defeated can come back when people forget it
+- Medicine will never be able to treat this one disease
+- The city of Oran will be hit again in the next winter
+Y: It is a warning to a crowd that is celebrating.
+K: Where in your life is a problem that you cannot solve, and in which there is still something to do?
+M: A strong answer names the small act exactly, says who benefits, and does not turn it into heroism.
+T: Do one piece of work today carefully that nobody will check.
+S: The Plague | https://en.wikipedia.org/wiki/The_Plague_(novel)
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+C: camus-plague-book
+
+## camus-child | Two sermons and a dying child | philosophical
+G: Follow an argument about innocent suffering without looking for a quick exit.
+I: In The Plague a Jesuit, Father Paneloux, preaches twice. The first time he says **you**: you have deserved this, it is a punishment. Then he joins the volunteers and stands for a whole night at the bed of a child who dies in agony. The new serum has only made the dying longer.
+I: After it Rieux turns on him: that one, at least, was innocent. The priest says that perhaps we should love what we cannot understand. Rieux answers that he has a different idea of love, and that to the last he will refuse to love a creation in which children are tortured. Then he adds that they are working side by side for something that unites them, beyond prayer and blasphemy.
+I: In the second sermon Paneloux says **we**. He no longer explains. He says that one must accept all or deny all, and who would dare to deny all? Camus does not make fun of him. The atheist gives his opponent the better second speech, and lets the two work together without having settled the question.
+E: At a bedside someone says, "Everything happens for a reason." It is meant to comfort. Try to hear it with the mother's ears. Now compare: "I do not know why. I will be here tomorrow at eight."
+O: Believers can object that Camus has set up the contest: a priest who first threatens and then demands blind acceptance is not the whole of theology. The Book of Job already rejects the friends who explain. And in Judaism there is an old tradition of taking God to court. Rieux's refusal has religious ancestors.
+L: Philosophy and literature. This is the old problem of evil in the form of a scene.
+Q: What changes between the first sermon and the second?
++ He stops explaining, and says "we" in place of "you"
+- He stops believing, and leaves the church and the city
+- He stops accusing people, and blames the doctors instead
+Y: One small word shows that he now stands inside what he is talking about.
+Q: What does Rieux refuse to do?
++ To love a creation in which children are tortured
+- To work with somebody who still believes in God
+- To treat a child when there is no more hope for it
+Y: He refuses the explanation, and not the man who gives it.
+Q: What unites the priest and the doctor in the end?
++ The work, although the question between them stays open
+- A shared belief, which the doctor discovers that night
+- Their anger at the authorities who sent the bad serum
+Y: This is Camus's idea of solidarity: agreement on what has to be done, without agreement on why.
+K: What do you say when someone suffers for no reason? Whom does the sentence help?
+M: A strong answer quotes your own usual sentence, tests it from the other side of the bed, and offers a truer one.
+T: Write to somebody who is having a hard time. No explanation, no silver lining, and one definite offer.
+S: The Plague | https://en.wikipedia.org/wiki/The_Plague_(novel)
+S: The Problem of Evil, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/evil/
+C: camus-plague-book
+
+## camus-rebel | I rebel, therefore we are | philosophical
+G: Understand how a No can contain a Yes.
+I: The Rebel, from 1951, starts with a scene. A slave who has taken orders all his life suddenly finds one that he will not obey. He says no. Camus looks at what is inside the no: **up to here, and no further**. Whoever draws a line says that something on this side of it is worth defending. So the rebel, without having studied philosophy, has just affirmed a value.
+I: And now the decisive step. The slave may accept death sooner than give in. So the value is worth more to him than his own life, and it cannot be only his private property. It belongs to everyone, and even in a sense to the master, who insults it in himself. From this comes the sentence that echoes Descartes: **I rebel, therefore we are**. In the experience of the absurd, suffering is individual. In revolt it becomes something shared.
+I: Compare it with resentment. The resentful person wants what the other one has. The rebel, Camus says, defends what he **is**, and does not want to humiliate anyone in return.
+E: In a meeting the boss mocks a trainee. Someone who is not affected says, "Please don't talk to her like that." He gains nothing by it. In the silence that follows the room has changed: everybody has noticed that there was a limit.
+O: Does the shared value really follow? Somebody can risk his life for a very private thing, or for something monstrous. Fanatics also say, "Up to here and no further." Camus describes the noble case and takes it for the structure. And do we need the rebellion in order to know that slavery is wrong?
+L: Philosophy. The book was attacked for bold jumps, and its admirers do not deny them.
+Q: What does Camus find inside the slave's no?
++ A yes to something that the slave thinks worth defending
+- A wish to change places with the master and give orders
+- A calculation that obeying costs more than disobeying
+Y: Drawing a line means having something on this side of it.
+Q: Why "we are", and not "I am"?
++ A value worth more than my life cannot be mine alone
+- A rebellion can succeed only if many people take part
+- A slave has no right to speak of himself in the singular
+Y: It is a claim about the kind of value, and not about the chances of success.
+Q: How does revolt differ from resentment?
++ It defends what one is, and does not envy what others have
+- It is quieter, and never leads to any open conflict at all
+- It is older, and was already known to the ancient Greeks
+Y: Test it on yourself: would you be content if the other person lost it and you gained nothing?
+K: Where did you last say "this far and no further"? What were you defending?
+M: A strong answer names the value in one word, and checks whether you would defend it for a person you dislike as well.
+T: Find a no that you owe someone. Write down first the yes that it contains.
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+S: The Rebel | https://en.wikipedia.org/wiki/The_Rebel_(book)
+C: camus-rebel-book
+
+## camus-limits | The bomb that was not thrown | philosophical
+G: Think about whether an end can justify means, with a case that hurts.
+I: Moscow, February 1905. Ivan Kalyayev waits with a bomb for the Grand Duke Sergei. The carriage comes, and he sees that the Duke's wife and two children are sitting beside him, his niece and nephew. He does not throw. Two days later he kills the Duke and his coachman, is arrested, refuses a pardon and is hanged. Camus made a play of it, The Just Assassins.
+I: He admired two things in these terrorists. They saw a **limit**. And they did not believe that killing was made right by the cause: they thought that they had to pay for it with their own lives. Murder was for them necessary and inexcusable at once. He contrasted this with the officials of the twentieth century, who sign death lists in the name of History and go home to dinner.
+I: In November 1946 he had written a series in the newspaper Combat, Neither Victims nor Executioners. He called his century the century of fear. His rule was modest: he did not expect a world without murder, only one in which murder is **not made legitimate**. He asked for fewer dead and for more dialogue, and not for paradise.
+E: "We have to be hard now so that it will be better later." Ask three questions. Who decides when later is? Who is being asked to pay? And what would have to happen for you to say that it was wrong?
+O: The historical Kalyayev, as the scholars point out, held back mainly for tactical reasons: dead children would have hurt the cause. And does it make a murder any better that the murderer is ready to die? Suicide bombers say the same. The coachman died as well.
+L: Philosophical, with history. The assassination is well documented. What Kalyayev felt is partly Camus's invention.
+Q: What did Camus respect in these assassins?
++ They saw a limit, and did not call their killing innocent
+- They succeeded, and by that they shortened the revolution
+- They were young, and could not know what they were doing
+Y: He does not approve of them. He uses them as a measure for the bureaucrats of murder.
+Q: What does he ask for in Neither Victims nor Executioners?
++ A world in which murder is no longer declared legitimate
+- A world in which there will never be any murder again
+- A world in which only the guilty are ever put to death
+Y: The modesty is the program. Promises of a world without evil had filled the camps.
+Q: What spoils the noble picture of Kalyayev?
++ He seems to have held back mostly out of tactical concern
+- He seems never to have carried a bomb on that afternoon
+- He seems to have asked for a pardon and to have got it
+Y: Camus made him into a better man than the sources show. It is worth asking why he needed that.
+K: What means would you refuse even for your most important goal?
+M: A strong answer names a goal that you really have, a means that would really work, and a reason that is not only disgust.
+T: Take a decision at work or at home that is justified with "later". Ask the three questions from the example.
+S: The Just Assassins | https://en.wikipedia.org/wiki/The_Just_Assassins
+S: Neither Victims nor Executioners | https://en.wikipedia.org/wiki/Neither_Victims_nor_Executioners
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+C: camus-rebel-book
+
+## camus-sartre | The end of a friendship | philosophical
+G: Follow a famous quarrel so exactly that you could argue for either side.
+I: Camus and Sartre met in 1943 and were friends for almost ten years. In May 1952 Sartre's journal printed a harsh review of The Rebel by Francis Jeanson. Camus did not reply to Jeanson. He wrote to the "Editor", over the head of the reviewer, and complained of being lectured by people who had only ever placed their **armchairs in the direction of history**. Sartre answered in public, and it was brilliant and cruel. They never spoke again.
+I: What was it about? Camus said: you find excuses for the Soviet camps because they do not fit your picture. Whoever justifies present murder by a future happiness has a religion and does not know it. Sartre said: I find the camps as inadmissible as you do, but I also find the use that the bourgeois press makes of them inadmissible. You want **clean hands**. You stand above history, and so in practice you side with things as they are.
+I: Each saw the weak point of the other with great clarity. Camus was right about Stalin sooner than most of the French left. Sartre was right that it is easy to condemn violence in general while one is silent about the violence from which one's own side profits. When Camus died, Sartre wrote of his "stubborn humanism", and it sounds like respect.
+E: A colleague criticizes the methods of a campaign whose goal you share. Do you say, "You are helping the other side"? Or do you say, "Thank you, let us look at it"? Your first reflex tells you which of the two is sitting inside you.
+O: Told like this, it looks like a draw. Perhaps it is not one. On the question of whether the camps should be named loudly and at once, there is little to be said today for Sartre's side. And on Algeria, the next lesson, there is little to be said for Camus's caution.
+L: Philosophical, with well-documented history. The standard account is a book by Ronald Aronson.
+Q: What did Camus accuse the left around Sartre of?
++ Excusing present crimes in the name of a future happiness
+- Taking too little interest in the history of philosophy
+- Working secretly for the government of the Soviet Union
+Y: For him the belief in History had taken the place of the belief in heaven.
+Q: What did Sartre reply?
++ Whoever only keeps his hands clean supports what exists
+- Whoever criticizes the camps is telling lies about them
+- Whoever comes from a poor family must be a communist
+Y: He granted the camps. The argument is about what a criticism does when it is spoken.
+Q: What was the immediate occasion of the break?
++ A harsh review of The Rebel in Sartre's own journal
+- The Nobel Prize, which both of them wanted to receive
+- A dispute over who had been the first existentialist
+Y: The review was by Jeanson. Camus addressed his answer to Sartre as the "Editor".
+K: Which of the two would you have sided with in 1952? What would have annoyed you about your own side?
+M: A strong answer chooses, gives the best reason, and then states an uncomfortable fact for the side chosen.
+T: Write three sentences for the person whom you argue with most, in words that he or she would sign.
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+S: Jean-Paul Sartre, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/sartre/
+C: camus-rebel-book
+
+## camus-mother | Justice, and his mother | mixed
+G: See how a sentence becomes a quotation, and what an honest person does when both sides are his own.
+I: In 1954 the war of independence began in Algeria. The French army tortured. The National Liberation Front planted bombs in cafés and trams. Camus's mother lived in Algiers. In January 1956 he went there and called for a **civil truce**: both sides should at least spare the civilians. Outside a crowd shouted for his death. The plan failed.
+I: In December 1957, in Stockholm for the Nobel Prize, an Algerian student challenged him about his silence. The sentence went around the world as "Between justice and my mother, I choose my mother." What he said, according to the report, was closer to this: bombs are being planted in the trams of Algiers now. My mother might be on one of those trams. **If that is justice**, I prefer my mother. That is a different sentence. The first gives up justice. The second disputes that this is what justice looks like.
+I: He wanted a federation in which both peoples would live with equal rights. Independence he rejected to the end. He had fallen between all the stools. After 1958 he kept silent in public, while behind the scenes he asked for mercy for condemned Algerians.
+E: Two parts of your family stop speaking. You see what each has done. Each asks: whose side are you on? The answer "on the side of the children" is true, and neither of them will thank you for it.
+O: Neutrality is not the same thing between unequal sides. Algerians had been ruled without equal rights for more than a century. Whoever calls only for restraint asks the weaker one to give up the only weapon he has. Simone de Beauvoir and later Said saw in his silence the loyalty of a settler.
+L: Mixed. The gist of the remark is documented, but there are different versions of the wording. How many people died in the war is disputed between French and Algerian accounts.
+Q: What is the difference between the two versions of the sentence?
++ The full one disputes that bombs in trams are justice at all
+- The full one shows that he did not care about his mother
+- The full one supports the bombs, although with a bad feeling
+Y: One word, "if", carries the whole thought. It was the first thing to be lost.
+Q: What did he call for in Algiers in 1956?
++ A truce for civilians, which both of the sides should keep
+- An immediate independence under the Liberation Front
+- A military victory, after which there should be reforms
+Y: It was the smallest demand he could think of, and it too was refused.
+Q: What is the strongest objection to his position?
++ Between unequal sides, calling for restraint is not neutral
+- Writers should never speak about any question of politics
+- He knew nothing about Algeria, since he lived in France
+Y: He knew the country well. The question is what his call for moderation did in that situation.
+K: Where are you loyal to people on both sides of a conflict? What do you say, and what do you keep silent about?
+M: A strong answer admits what your silence protects, and whom it leaves alone.
+T: Take a quotation that you like to use against somebody. Look for the full context.
+S: Albert Camus, role in Algeria and the Stockholm remark | https://en.wikipedia.org/wiki/Albert_Camus
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+C: camus-nobel camus-firstman
+
+## camus-guillotine | What his father saw | mixed
+G: Examine an argument about the state's right to kill without hiding behind abstract words.
+I: One of the few things Camus knew about his father was this. Lucien Camus got up at night to see the execution of a man who had murdered a family. He thought that the man deserved it. He came home, said nothing, lay down and vomited. With this Camus opens his essay Reflections on the Guillotine, in 1957. A punishment meant to calm a decent man **had made him sick**.
+I: Then he argues. If it is to deter, why is it done at dawn behind a prison wall? A society that believed in deterrence would show the picture. He says that the state hides it because it does not believe in it. Most killers do not plan to be killers when they get up in the morning. And the death penalty is not equal to the crime: the condemned man is told, and then waits for months. No private murderer does this.
+I: Behind it stands his basic idea. Nobody is so innocent as to be the **final** judge. A punishment that cannot be taken back presumes a judge who cannot be wrong. France executed for the last time in 1977 and abolished the death penalty in 1981.
+E: Think of the worst thing someone has done to you. Would you want to be told the date and the hour, and to be there? The question is not a trick. Camus thinks that we should be able to answer it before we vote.
+O: There are serious arguments on the other side. Kant held that justice demands it, whether it deters or not. Families of victims may say that a prison sentence does not measure what was done. And a feeling of disgust does not refute anything: many people feel sick at surgery too.
+L: Mixed. Whether the death penalty deters is a much studied question. A panel of the United States National Research Council concluded in 2012 that the studies so far tell us nothing reliable in either direction.
+Q: What does the story of his father show, in Camus's view?
++ Even someone who approved of it could not bear to see it
+- His father had known the murderer and had pitied the man
+- People in those days had weaker nerves than people today
+Y: The word "deserved" survived until he saw what it stood for.
+Q: How does he turn the deterrence argument around?
++ If the state believed in it, it would not hide executions
+- If the state believed in it, it would punish more quickly
+- If the state believed in it, it would need fewer prisons
+Y: He takes the reason at its word and shows that the practice does not match it.
+Q: What does the National Research Council say about deterrence?
++ That existing studies do not allow a conclusion either way
+- That the studies prove clearly that executions save lives
+- That the studies prove clearly that they increase murder
+Y: Whoever cites a number on this, for either side, is claiming more than is known.
+K: Which punishment do you approve of whose execution you would not be able to watch?
+M: A strong answer stays with one concrete case, and says what the wish to look away proves and what it does not.
+T: Find a euphemism in today's news. Write beside it what one would see.
+S: Reflections on the Guillotine | https://en.wikipedia.org/wiki/Reflections_on_the_Guillotine
+S: Deterrence and the Death Penalty, National Research Council, 2012 | https://nap.nationalacademies.org/catalog/13363/deterrence-and-the-death-penalty
+S: Albert Camus, Internet Encyclopedia of Philosophy | https://iep.utm.edu/albert-camus/
+C: camus-nobel
+
+## camus-fall | The man who confesses in order to judge | philosophical
+G: Notice when self-criticism is a way of staying on top.
+I: The Fall, from 1956, is one long monologue. In a sailors' bar in Amsterdam a former Paris lawyer, Clamence, talks to a stranger, and the stranger is you. He was a good man: he helped the blind across the street, and he defended widows. He loved it, because he was **always the one above**.
+I: One night on a bridge he passed a young woman in black who was leaning over the railing. He walked on. Then he heard a body hit the water, and a cry. He stood still, and he told no one. Years later, on another bridge, just as he was feeling pleased with himself, he heard someone laugh behind him. There was nobody there. From then on he could no longer believe in his own goodness.
+I: Now he has found a trick, and he calls himself a **judge-penitent**. He accuses himself of everything, elegantly and at length. The portrait that he shows gradually turns into a mirror. When the listener has admitted that he is no better, Clamence is on top again. Confession is his new form of superiority.
+E: "I'm just terrible at this, I know, I'm the worst." The friend must now comfort. The matter itself, that you forgot her for three weeks, has disappeared from the table. Compare: "I forgot you for three weeks. I'm sorry. How was the operation?"
+O: One can go too far with the suspicion. If each confession is a trick, no one can apologize any more. Perhaps that is Clamence's last victory: he has infected you with his mistrust. There is a plain way out, and he never takes it. He could go and do something for somebody.
+L: Philosophical, a novel. Many readers have also seen in it Camus's settling of accounts with Sartre's circle, and with himself.
+Q: What was wrong with Clamence's good deeds?
++ They served above all to let him feel that he was above
+- They harmed the people for whom he claimed to do them
+- They were invented, since he never helped anybody at all
+Y: The blind man did get across the street. The deed was good, and the enjoyment was suspicious.
+Q: How does the judge-penitent get back on top?
++ By confessing until the listener has to accuse himself too
+- By confessing until the listener forgives him completely
+- By hiding his guilt until the listener takes him for a saint
+Y: Who accuses himself first has the right to judge the others. That is his whole invention.
+Q: What would be the plain way out for him?
++ To stop talking about himself and do something for somebody
+- To find a better listener who understands him more deeply
+- To prove that the woman on the bridge had wanted to die
+Y: The book never says it. It lets you notice what is missing.
+K: When did you last criticize yourself in front of someone? What did it make the other person do?
+M: A strong answer describes the reaction of the other person exactly, and says whether the matter itself was repaired.
+T: Make one apology today without an adjective for yourself: what I did, that I am sorry, and what I will do.
+S: The Fall | https://en.wikipedia.org/wiki/The_Fall_(Camus_novel)
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+C: camus-fall-book
+
+## camus-first-man | Mud, a manuscript and a teacher | philosophical
+G: Gather what remains of Camus when the slogans are gone.
+I: On January 4, 1960, the car of his publisher hit a tree. Camus was forty-six. In the mud lay a bag with 144 handwritten pages, the beginning of The First Man. His family held it back for a long time, and it was published only in 1994. A man looks for his father at a military cemetery and does the sum: the father under the stone was **younger than he is now**.
+I: The book is different from the others. The sentences are long and warm. He describes the silent mother at the window, the grandmother with the whip, and the teacher. After the Nobel Prize Camus had written to his real teacher, Louis Germain, that his first thought, after his mother, had been of him: without your teaching and your example, none of all this would have happened.
+I: In the speech in Stockholm he described his generation's task: not to remake the world, but to **keep it from destroying itself**. For this one needs an art of living in times of catastrophe. In his notebooks he had planned a third series of works after the absurd and revolt. Its subject was to be love. So what we call Camus's philosophy is two thirds of a plan.
+E: A project remains unfinished because someone dies or a company closes. In the folder lie three good chapters. You can be sorry for what is missing. You can also read the three chapters.
+O: It is easy to be moved by an early death, and to read into the third part everything that we miss in the first two. We do not know what he would have written. Those who revere him are inclined to finish his sentences for him.
+L: Biography and literature. The letter to Germain and the speech are documented.
+Q: What does the son notice at his father's grave?
++ That he is now older than his father ever became
+- That the name on the stone has been spelled wrongly
+- That the father had fought on the side of the enemy
+Y: One sum turns the relationship around. He feels pity as one does for a child.
+Q: How does he describe his generation's task in Stockholm?
++ To prevent the world from destroying itself
+- To rebuild the world from the ground upward
+- To withdraw from a world that cannot be saved
+Y: It is the program of limits once more. He thought that it was perhaps the greater task.
+Q: What was to be the subject of the third series?
++ Love, after the absurd and after revolt
+- Death, after youth and after the war
+- History, after nature and after religion
+Y: Whoever knows only Sisyphus knows the first step of three.
+K: Who was your Louis Germain? Does this person know it?
+M: A strong answer names one thing that would not exist without this person, and whether you have said so.
+T: Write the letter. Five sentences are enough.
+S: The First Man | https://en.wikipedia.org/wiki/The_First_Man
+S: Banquet speech, December 10, 1957, Nobel Prize | https://www.nobelprize.org/prizes/literature/1957/camus/speech/
+S: Albert Camus | https://en.wikipedia.org/wiki/Albert_Camus
+C: camus-firstman camus-nobel
