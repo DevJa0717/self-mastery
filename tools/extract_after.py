@@ -134,3 +134,19 @@ def verse(s):
 save("iqbal-selfhood", "The secret of the self", "Muhammad Iqbal, 1915", "From The Secrets of the Self, translated from the Persian by R. A. Nicholson, 1920. A selection", G+"57317",
      [verse(between(t, "The form of existence is an effect of the Self", "to be other than itself.")), verse(between(t, "Subject, object, means, and causes", "Burns, shines, walks, and flies.")), verse(between(t, "‘Tis the nature of the Self to manifest itself", "on the sea’s back.")),
       verse(between(t, "By asking, poverty is made more abject", "from thine own side!")), verse(between(t, "Happy the man who thirsting in the sun", "in the midst of the sea!"))], True)
+
+# Path 27, the brain
+t = raw("ws-harlow.txt")
+one = lambda s: " ".join(s.split()).replace("m-", "m-")
+save("harlow-gage", "The passage of an iron bar through the head", "John M. Harlow, 1868", "From Recovery from the Passage of an Iron Bar through the Head, read before the Massachusetts Medical Society. A selection", "https://en.wikisource.org/wiki/Recovery_from_the_passage_of_an_iron_bar_through_the_head",
+     [one(p) for p in [between(t, "The case occurred nearly twenty years ago", "variously explained away."), between(t, "The subject of it was Phin. P. Gage", "to the date of this injury."), between(t, "He was engaged in charging a hole", "smeared with blood and\nbrain."), between(t, "The patient was thrown upon his back", "\"the iron entered there and passed through my head.\""), between(t, "At 10, P.M., same evening", "at work in a few days.\""), "* * *",
+      between(t, "The friends and attendants are in hourly expectancy", "native place in New Hampshire.") + " " + between(t, "One of the attendants implored me", "killing the man"), "* * *", between(t, "Oct. 20th", "very childish."), between(t, "Yesterday he walked half a mile", "money to meet it."), "* * *",
+      between(t, "Applied for his situation as foreman", "\"no longer Gage.\""), between(t, "His mother, a most excellent lady", "a year and a half."), between(t, "In August, 1852, nearly four years", "drawn \nby six horses."), between(t, "\"Had been ploughing the day before", "in every place he tried.\""), "* * *",
+      between(t, "This case is chiefly interesting to me", "recuperative powers of nature."), between(t, "Mentally the recovery certainly was only partial", "degree or quantity."), between(t, "I can only say, in conclusion", "God healed him.")]])
+t = raw("g-psych.txt").replace("=Ethical and Pedagogical Importance of the Principle of Habit.=--", "")
+t = t[t.index("The phenomena of habit" if "The phenomena of habit" in t else "HABIT."):]
+b = lambda a, z: one(between(t, a, z))
+save("james-habit", "Habit", "William James, 1892", "From Psychology: Briefer Course, chapter X. A selection", G+"55262",
+     [b('"Habit a second nature!', "man's nervous structure.\""), b("Riderless cavalry-horses", "secured."), b("Habit is thus the enormous fly-wheel", "never soften again."), b("The great thing, then, in all education", "set the matter right."), "* * *",
+      b("The first is that in the acquisition of a new habit", "occurring at all."), b("The second maxim is", "infallibly right."), b("A third maxim may be added", "'set' to the brain."), b("No matter how full a reservoir", "to their use."), b("When a resolve or a fine glow", "manly concrete deed."), b("The weeping of the Russian lady", "less glaring scale."), b("The remedy would be, never to suffer", "take place."), "* * *",
+      b("These latter cases make us aware", "same psychic fact."), b("As a final practical maxim", "in the blast."), b("The hell to be endured hereafter", "wiped out."), b("Of course this has its good side", "all other causes put together.")])

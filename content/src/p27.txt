@@ -1,0 +1,378 @@
+# 27 | The brain | What does neuroscience know, and what do people only say it knows? | vesalius
+## neuron-doctrine | Two men, one prize, one quarrel | well
+G: See how we found out what the brain is made of, and why the evidence did not settle it at first.
+I: In 1873 Camillo Golgi, a doctor in northern Italy, found a way to stain brain tissue with silver. For reasons that are still not clear, only a few cells take on the color, and these completely, black on a yellow ground. For the first time one could see a nerve cell with all its branches. Golgi looked at it and concluded: it is all **one single net**.
+I: Santiago Ramón y Cajal, a Spanish country doctor's son who had wanted to be a painter, saw such a slide in a friend's house in Madrid in 1887. He improved the method, drew thousands of pictures, and concluded the opposite. The branches come very close to each other, but they do not grow together. The nervous system consists of **separate cells that pass something on to one another**.
+I: In 1906 they shared the Nobel Prize and met in Stockholm. Golgi used his lecture to attack Cajal's theory. Only the electron microscope in the 1950s showed the gap between the cells. Cajal had been right in the main, and he had never seen it.
+E: Two people look at the same photo of a quarrel in the street. One says "a fight", the other says "someone is being helped up". Neither of them is lying. The picture did not come with a caption.
+O: Golgi was not simply blind. There really are places at which nerve cells are connected directly, and signals run through them without a gap. They are in the minority. His mistake was not stupidity but holding on for too long.
+L: Well supported. That the brain consists of separate cells is the foundation of the whole field.
+Q: What did Golgi and Cajal disagree about?
++ Whether nerve cells are separate or form a single net
+- Whether the brain or the heart is the place of thought
+- Whether the silver stain harms the tissue of the brain
+Y: They used the same method and saw almost the same pictures.
+Q: What is remarkable about Cajal's conclusion?
++ He inferred a gap that no one was able to see at the time
+- He inferred a net that Golgi had found long before he did
+- He inferred a chemical that others had already described
+Y: Proof came about half a century later, with the electron microscope.
+Q: What does the case teach about evidence?
++ The same picture can be read in two ways by good observers
+- The better known of two researchers is right in most cases
+- The older of the two theories should be kept while in doubt
+Y: Compare the lesson on motivated reasoning. Even a Nobel Prize does not protect you.
+K: What do you see in a situation that somebody else, with the same facts, would describe differently?
+M: A strong answer gives the other description so well that its owner would agree, and names an observation that could decide between them.
+T: Take a photo from the news. Write two honest captions that contradict each other.
+S: Life and discoveries of Santiago Ramón y Cajal, Nobel Prize | https://www.nobelprize.org/prizes/medicine/1906/cajal/article/
+S: Santiago Ramón y Cajal | https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal
+
+## brain-numbers | Ten percent, ten to one, a hundred billion | well
+G: Check three famous numbers about the brain.
+I: The human brain has a hundred billion nerve cells. That was in all the textbooks. In the 2000s the Brazilian neuroscientist Suzana Herculano-Houzel asked colleagues where the number came from. **No one could name a source.** So she counted. She dissolved brains into a kind of soup in which the nuclei of the cells float evenly, and counted samples. The result was about 86 billion.
+I: The second number: ten times as many glial cells, the cells that support and supply the others. It stood in the best textbooks. In fact it is about one to one.
+I: The third: we use only ten percent of our brain. No researcher has ever shown that. The brain is about 2 percent of your weight and uses about **20 percent of your energy**. Evolution does not feed an organ like this for the sake of a tenth of it. In a healthy person there is no silent ninety percent, and a stroke in almost any place does damage.
+E: At work everyone says that "seventy percent of all such projects fail". Ask who counted. Often one person says that he has it from another, and the last one has it from a slide.
+O: Is it important whether it is 86 or 100? Hardly, for most purposes. What is important is how a number becomes a fact by being copied. And a count from a few male brains from Brazil is not the last word either.
+L: Well supported for the size of the numbers. The exact figure varies from person to person.
+N: The brain weighs about 2 percent of the body and uses about 20 percent of the energy. How many times more energy does it use per pound than the average of the body? | 10 | 0.5 | times
+Y: 20 divided by 2 is 10. An organ this expensive is not kept nine tenths empty.
+Q: How did the number of a hundred billion get into the textbooks?
++ It was copied from book to book, without a known source
+- It was measured in 1906 and then rounded to a full number
+- It was agreed on at a congress, so that all used the same
+Y: The same thing happened with the ten glial cells per neuron.
+Q: What speaks most clearly against the ten percent?
++ Damage in almost any place of the brain has consequences
+- Every person has already forgotten far more than he knows
+- Brain cells are the smallest cells of the whole human body
+Y: If ninety percent were spare, most strokes would go unnoticed.
+K: Which number do you use often without knowing where it comes from?
+M: A strong answer names the number, looks for its source, and reports what it found, even if it is nothing.
+T: Follow one statistic from a talk or an article back to the original. Note how many steps it took and what changed on the way.
+S: The human brain in numbers, Herculano-Houzel, 2009 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2776484/
+S: The search for true numbers of neurons and glial cells, 2016 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5063692/
+S: Ten percent of the brain myth | https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth
+
+## spike | A frog's leg and the speed of thought | well
+G: Understand how a nerve cell speaks, in five minutes.
+I: Until 1849 many thought that a nerve signal was immeasurably fast, perhaps as fast as light. Hermann von Helmholtz took a frog's leg with its nerve, stimulated it once near the muscle and once farther away, and measured the difference. It came out at about the speed of a fast train. **Thinking takes time.**
+I: The cell works like this. It pumps charged particles out through its skin, so that the inside is negative, like a battery. Other cells tickle it. If enough comes together, gates open, the charge flips over for about a thousandth of a second, and this wave runs down the fiber. A strong stimulus does not make a bigger wave, only **more waves**. All or nothing.
+I: At the end the wave cannot jump over the gap. So the cell pours out a chemical substance, and this opens or closes gates in the next one. Some cells say "yes", others say "no". Almost all drugs for the mind, and caffeine and alcohol as well, work at this place.
+E: You touch the stove. Your hand is back before it hurts. The reflex takes the short way through the spinal cord, and the message "hot!" is still on the way up.
+O: That we know the letters does not mean that we can read. How thought, or a memory, or red comes about from billions of such pulses is not known. Whoever says "it is all just electricity" has described the ink.
+L: Well supported. The mechanism of the pulse was worked out by Hodgkin and Huxley around 1950, on the giant nerve fiber of the squid.
+N: A signal runs at 50 meters per second over the 1 meter from the hand to the spinal cord. How many milliseconds does this take? | 20 | 1 | milliseconds
+Y: 1 divided by 50 is 0.02 seconds. The fastest fibers manage over 100 meters per second, the slowest about 1.
+Q: How does a nerve cell report a stronger stimulus?
++ With more pulses in the same time
+- With pulses that are much larger
+- With pulses that run much faster
+Y: Each pulse is all or nothing. The strength is in the number.
+Q: What happens at the gap between two cells?
++ A chemical substance carries the message across
+- The electric wave jumps across like a spark does
+- The two cells grow together for a short moment
+Y: That is the rule. There are also a few direct electrical connections.
+K: What do you explain with "that is just chemistry", and what does it leave unexplained?
+M: A strong answer says what the chemistry really does explain, and which question is still there afterward.
+T: Test your reaction time: let someone drop a ruler between your fingers ten times. What changes when you count aloud meanwhile?
+S: Action potential | https://en.wikipedia.org/wiki/Action_potential
+S: Hermann von Helmholtz | https://en.wikipedia.org/wiki/Hermann_von_Helmholtz
+
+## gage | What happened to Phineas Gage? | mixed
+G: See how a man became a legend, and what is left when one checks.
+I: Vermont, September 13, 1848. Phineas Gage, twenty-five, a foreman on a railroad, is tamping powder into a hole. It explodes. An iron bar more than three feet long goes in under his cheek and out through the top of his skull, and lands many yards away. He sits up, talks, and rides to town on a cart. He lives for another eleven and a half years.
+I: The textbook tells the rest like this. Before, he was reliable and pleasant. After, he was a liar, drinker, drifter, who never held a job. Proof: the front of the brain is the seat of character. The doctor John Harlow really did write in 1868 that he was fitful, irreverent and stubborn, and that his friends said he was **"no longer Gage"**.
+I: The historian Malcolm Macmillan looked at everything there is. It is a few hundred words. No drinking, no lying. Instead there is something that the textbooks leave out: for about seven years Gage **drove stagecoaches in Chile**, with six horses, passengers and a timetable. So he had probably recovered to a good degree. Every theory of the brain has since found in him what it was looking for.
+E: In your family there is a story about an uncle who "was never the same again after the accident". Ask three relatives. Notice who saw him, and who only knows the story.
+O: One must not turn the myth over completely either. Something had clearly changed, his employers would not take him back. That damage in the front of the brain can alter judgment and behavior has been shown since in many other patients. The claim is right in general. Gage is just a bad proof of it.
+L: Mixed. The accident is documented, the change of character was described by one doctor, twenty years later, and the recovery is supported by the evidence from Chile.
+Q: What do most textbooks leave out?
++ That he worked for years as a coach driver in Chile
+- That he survived the accident by only a few days
+- That he had been a foreman working on a railroad
+Y: It does not fit the story of the ruined man.
+Q: Why is Gage a weak piece of evidence?
++ There are few first-hand reports, and they were later embroidered
+- There are doubts as to whether the accident ever really happened
+- There are no longer any traces, since the skull has been lost
+Y: The skull and the iron are in a museum in Boston. What is thin are the words about his character.
+Q: What is well supported all the same?
++ That damage in the front of the brain can change behavior
+- That damage in the front of the brain turns people to crime
+- That damage in the front of the brain never heals in adults
+Y: That comes from many cases and not from this one.
+K: Which story about a person do you pass on because it explains so much?
+M: A strong answer separates what was seen from what was added, and asks what the person has done since.
+T: Read Harlow's report in the library. Underline what he saw himself.
+S: Phineas Gage | https://en.wikipedia.org/wiki/Phineas_Gage
+S: Recovery from the Passage of an Iron Bar through the Head, John Harlow, 1868 | https://en.wikisource.org/wiki/Recovery_from_the_passage_of_an_iron_bar_through_the_head
+C: harlow-gage sacks-hat
+
+## hm-memory | The man who lived in the present | well
+G: Learn from one patient that "memory" is several things.
+I: In 1953 Henry Molaison was twenty-seven, and epileptic fits had taken everything from him. A surgeon removed a piece of brain the length of a finger from each side of his head, including most of the hippocampus. The fits became rarer. But from that day on, Molaison could keep **almost nothing new**. He greeted the doctors who had been testing him for decades as strangers. If he heard of a death, he heard it for the first time.
+I: In 1962 the psychologist Brenda Milner had him trace a star that he could see only in a mirror. That is hard. On the third day he did it almost without a mistake. And each time he said that he had **never done this before**. His hand had learned something that he did not know.
+I: From this came a map that holds to this day. Knowing how is different from knowing that. What one keeps for a few seconds is different from what one keeps for years. And old memories lie somewhere else than the place that new ones have to go through.
+E: You cannot explain to a child how to ride a bicycle, although you can do it. Two memories, and one of them does not speak.
+O: Everything on a single patient? His injury was bigger and different from what had been assumed for decades, as the slices of his brain showed after his death. The map has been confirmed by others, but it has become more complicated. And one should ask what he could agree to, if he had forgotten the question the next day.
+L: Well supported, by many patients and by animal experiments. He is only the most famous case.
+Q: What did the experiment with the mirror show?
++ That he could learn a skill without remembering the practice
+- That he could remember the practice without learning the skill
+- That he could do neither the one nor the other after a while
+Y: Milner was surprised herself. She was there when a whole field was being born.
+Q: What was particularly damaged in him?
++ The making of new lasting memories of facts and events
+- The memory of his childhood and of his mother's face
+- The ability to understand sentences and to answer them
+Y: He was polite, liked crossword puzzles, and knew who he had been before the operation.
+Q: Which question of ethics does the case raise?
++ How someone can consent who soon forgets what he agreed to
+- How someone can be paid who has never had a real profession
+- How someone can be examined who refuses each time he is asked
+Y: He was studied for more than fifty years, and said that he was glad if it helped others.
+K: What can you do that you cannot explain?
+M: A strong answer tries to explain it, and marks the place at which the words run out.
+T: Trace a star that you can see only in a mirror, five times today and five times tomorrow. Compare the time.
+S: Henry Molaison | https://en.wikipedia.org/wiki/Henry_Molaison
+S: The cognitive neuroscience of human memory since H.M., 2011 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3192650/
+
+## split-brain | Two halves and one storyteller | mixed
+G: Learn from a rare operation how readily we make up reasons.
+I: Between the halves of the brain there is a thick bundle of fibers. In some patients with severe epilepsy it was cut. In daily life one hardly noticed anything. In the laboratory Roger Sperry and Michael Gazzaniga did. What the left eye's side of space shows goes to the right half, and what the right side shows goes to the left, and in most people it is the left half that talks.
+I: The best-known test: the left half is shown a chicken's foot, the right half a snowy landscape. The hands choose matching pictures: one a chicken, the other a shovel. "Why the shovel?" The speaking half has not seen the snow. It does not say "I do not know." It says without hesitation: **"You need a shovel to clean out the chicken coop."** Gazzaniga calls this the interpreter.
+I: For a long time people concluded that there were now two persons in one head. In 2017 a group in Amsterdam tested two patients again: they could not compare things between the halves, but they could report everything they had seen, with either hand and in words. **Divided seeing, but perhaps not a divided person.** The question is open.
+E: You snap at someone. Asked why, you say: "Because you are always late." In fact you have not eaten. The reason came quickly, it fits, and you believe it yourself.
+O: It is tempting to say: we are all like this. But this is about a handful of severely ill people, and from them one cannot simply infer something about everyone. The popular talk of a logical left half and a creative right half has very little to do with this research.
+L: Mixed. The basic findings are solid. Whether there is one consciousness or two is disputed, and there are hardly any new patients.
+Q: What does the speaking half do when it does not know the reason?
++ It invents a fitting explanation and believes in it
+- It admits openly that it does not know the reason
+- It asks the other half by means of the free hand
+Y: The most unsettling thing about it is that it does not feel like inventing.
+Q: What did the study of 2017 find?
++ The patients could report on both sides of the visual field
+- The patients could compare the two sides better than others
+- The patients could no longer see anything in the left field
+Y: It contradicts the old picture of two separate people in one head.
+Q: What does the research not show?
++ That people are either left-brained or right-brained
+- That speech lies mostly on the left in most of us
+- That the halves exchange messages through fibers
+Y: Nearly every task involves both sides.
+K: When did you last give a reason of which you were not sure that it was the real one?
+M: A strong answer finds the moment, offers at least one less flattering reason, and leaves open which one is right.
+T: For one day, when somebody asks you why: say "one reason is" instead of "because".
+S: Split-Brain: What We Know Now, 2020 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7305066/
+S: Split brain: divided perception but undivided consciousness, Brain, 2017 | https://academic.oup.com/brain/article/140/5/1231/2951052
+S: The Nobel Prize in Physiology or Medicine 1981, press release | https://www.nobelprize.org/prizes/medicine/1981/press-release/
+
+## seeing | A cat, a crack and a window in time | well
+G: Find out that seeing is work, and that part of it has a deadline.
+I: In the late 1950s David Hubel and Torsten Wiesel were showing black dots to a cat and recording from one of its brain cells. Nothing. Then they pushed a glass slide into the projector, and the cell went off like a machine gun. It was not the dot. It was the **moving edge of the slide**. This cell did not want a dot, it wanted a line, at one particular angle.
+I: So the brain does not receive a picture like a screen. It takes it apart: one cell for this slant, one for that, others for movement or for depth. From these pieces something is put together that you experience as a room, without a seam.
+I: Then came the second discovery. If one closes one eye of a kitten in the first weeks of its life, it remains practically blind in this eye for good, although the eye itself is healthy. In a grown cat the same thing does nothing. There is **a window in time** in which the brain is waiting for the world. That is why doctors today operate on babies with a clouded lens as early as possible.
+E: Look at the corner of the room. You "see" that it is the same white everywhere. Hold a card with a hole in front of it: one side is gray. The brain has calculated the shadow away and did not tell you.
+O: Is the window really shut? Not quite. Some adults have got back a little depth vision with training, and children in India who were operated on late learned to see more than theory had allowed. "Too late" is a word to be used with care.
+L: Well supported. The experiments caused suffering to animals, and without them many children would be blind today. Both belong in the picture.
+Q: What did the cell in the cat's brain respond to?
++ To an edge of light at one particular angle
+- To a dark dot in the middle of the picture
+- To every sort of light, as long as it is bright
+Y: They found it by accident, when the slide itself cast its edge.
+Q: What happens when a kitten's eye is closed in the first weeks?
++ It stays nearly blind in it, though the eye is healthy
+- It sees better in it later, since the eye was rested
+- It loses the eye itself, because it stops growing then
+Y: The eye is fine. What did not come about is the place for it in the brain.
+Q: What does this mean for seeing in general?
++ The brain builds the picture, and it has to learn how
+- The eye takes the picture, and the brain only keeps it
+- The picture is complete at birth, and only fades later
+Y: Compare the lesson on Kant's spectacles. Here they have a date of manufacture.
+K: What did you learn so early that you take it for the world itself?
+M: A strong answer finds something from childhood, a language, a tone, a distance between people, and someone who learned it differently.
+T: Look at your blind spot: find an online test or draw a cross and a dot. Notice what the brain puts in its place.
+S: The Nobel Prize in Physiology or Medicine 1981, press release | https://www.nobelprize.org/prizes/medicine/1981/press-release/
+S: David H. Hubel | https://en.wikipedia.org/wiki/David_H._Hubel
+
+## plasticity | The map in the taxi driver | mixed
+G: Separate what is true about "your brain can change" from what is only being sold.
+I: Whoever wants to drive a black cab in London has to know some 25,000 streets by heart. It takes three to four years, and many fail. In 2000 Eleanor Maguire showed that a part of the hippocampus, important for finding one's way, was **larger** in these drivers than in others. Perhaps such people simply become taxi drivers? So she followed trainees over four years. In those who passed, this part had grown. In those who failed, it had not.
+I: So a grown brain can change its shape with use. But look at the rest of the finding. The front part of the hippocampus was smaller in the drivers, and in some memory tests for other things they did worse. **You pay for it somewhere.**
+I: And practice makes you good at what you practice. For years companies sold brain games that were said to make you cleverer in general. In 2016 one of them had to pay 2 million dollars to the American trade commission because of claims like these. The players became better, at the games.
+E: You learn Greek for a year. You will know Greek, and will perhaps find it easier to learn another language. You will not remember your keys better.
+O: Pictures of brains impress people. "The brain changes" is true of everything that you learn, and so it says little: where else should learning leave a trace? What counts is whether you can do something, and you can check that without a scanner.
+L: Mixed. The taxi studies are among the best of their kind, with small groups. The far transfer of brain games has largely not been confirmed. Whether new nerve cells form in the adult human hippocampus is disputed.
+Q: Why was the second study with trainees important?
++ It showed that the growth came with the learning itself
+- It showed that only men pass the test in most of the years
+- It showed that maps on a telephone are better in the end
+Y: The first study could have been explained by who chooses the profession.
+Q: What is often left out when the taxi drivers are mentioned?
++ That another part was smaller, and other tests went worse
+- That they had been paid a great deal for the whole training
+- That their brains were quite normal when they were children
+Y: Capacity seems to be shifted rather than given away for free.
+Q: What is a sober view of brain games?
++ They make you better at the games, and hardly at other things
+- They make you better at everything, if you keep at it for years
+- They make you worse at the games, once the novelty wears off
+Y: Learn what you really want to be able to do.
+K: What do you practice every day without having decided on it?
+M: A strong answer names something like scrolling, complaining or interrupting, and what skill it is building.
+T: Replace fifteen minutes of a "useful" app this week with the thing itself that you want to be able to do.
+S: Navigation-related structural change in the hippocampi of taxi drivers, 2000 | https://pmc.ncbi.nlm.nih.gov/articles/PMC18253/
+S: Acquiring "the Knowledge" of London's layout, 2011 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3268356/
+S: Lumosity, with the case before the Federal Trade Commission | https://en.wikipedia.org/wiki/Lumosity
+C: james-habit
+
+## predicting-brain | A brain that guesses | mixed
+G: Get to know the idea that has shaped the field most in the last twenty years, and its limits.
+I: Around 1030, in Cairo, Ibn al-Haytham noticed that seeing happens too fast for us to notice that we are **inferring**. We recognize a familiar thing from a few signs, and the mind fills in the rest. In 1867 Helmholtz called this unconscious inference. The light on the eye is always ambiguous, and the brain settles on what is most probable.
+I: Today many researchers have made a theory of everything out of it. The brain is not waiting for the world. It is constantly sending **predictions** downward, and what comes up from the senses is above all the error, the difference. If all goes as expected, you notice nothing. You notice your watch when you put it on, and then no more. Learning means changing the prediction, acting means changing the world so that it fits.
+I: This explains a good deal. Why you cannot tickle yourself. Why the same wine tastes better from an expensive bottle. Why pain becomes less when a doctor you trust gives you a pill without any active substance, and why patients with Parkinson's released dopamine of their own when they expected help.
+E: You hear your name in a noisy pub. No one said it. Your brain was listening for it, and has heard it.
+O: A theory that explains everything ought to make you suspicious. What result would refute it? Critics say that it is a language in which one can retell every finding afterward. There are strong single results, and for the big picture the proof is missing.
+L: Mixed. That expectation shapes perception is well supported. That the whole brain is a machine for reducing error is a research program.
+Q: What does the brain mainly pass upward, according to this theory?
++ The difference between what it expected and what came
+- The complete picture that the eyes have taken so far
+- The memory that is most similar to the present moment
+Y: That is why the familiar becomes invisible, and why a missed step gives you such a fright.
+Q: Which old thought is behind it?
++ That seeing is a quick inference which we do not notice
+- That seeing is a ray that the eye sends out to things
+- That seeing is a gift that cannot be explained at all
+Y: Ibn al-Haytham had refuted the ray from the eye. You know him from path 8.
+Q: What is the strongest doubt about the theory?
++ It can perhaps explain any result after the event
+- It can perhaps explain only what happens in cats
+- It can perhaps explain why we dream, but no more
+Y: Compare the lesson on Popper and his critics.
+K: Which expectation about yourself makes you overlook what does not fit?
+M: A strong answer names an expectation, and a piece of evidence against it that you had explained away.
+T: Before three conversations, write down in one sentence how each will go. Afterward note the largest error.
+S: Whatever next? Predictive brains, situated agents, Andy Clark, 2013 | https://pubmed.ncbi.nlm.nih.gov/23663408/
+S: Unconscious inference | https://en.wikipedia.org/wiki/Unconscious_inference
+
+## dopamine | Not the pleasure molecule | well
+G: Replace the most popular sentence about the brain with a better one.
+I: "That gives you a hit of dopamine." In the 1990s Wolfram Schultz recorded from dopamine cells in monkeys. A drop of juice: the cells fire. So it is reward? Then a light came on each time before the juice. After a while the cells fired **at the light**, and at the juice they did nothing any more. And if the juice failed to come after the light, they fell silent, just at the moment when it should have come.
+I: So the signal does not say "good". It says **"better than expected"** or "worse than expected". It is a teacher that corrects. A raise that you had counted on is, for these cells, nothing. A coin on the pavement is something.
+I: And there is a second correction. Kent Berridge took away the dopamine of rats. They still showed by their faces that sugar tasted good. They just did not go and get it any more. Wanting and liking are two systems. In addiction the wanting grows, while the liking gets less.
+E: You are waiting for a message. The ring tone gives you a jolt. The message itself: "Ok." Notice in which second the kick was.
+O: Dopamine does more than this, for instance in movement, as Parkinson's disease shows. And some cells also respond to surprise or threat. The clean story of the error signal is the best one, but not the whole one. A "dopamine fast" of a weekend is based on none of it.
+L: Well supported for the error signal, in many species. How far it explains human addiction is a matter of research.
+Q: When do the dopamine cells fire most?
++ When something turns out better than was expected
+- When something pleasant is repeated for the tenth time
+- When something bad has finally come to its end at last
+Y: With a fully expected reward they stay at their basic level.
+Q: What happens when the announced juice fails to come?
++ The cells become quieter just at the moment it was due
+- The cells fire twice as strongly as they did with juice
+- The cells do not react, for nothing at all has happened
+Y: The missing reward is information too. It says: change your expectation.
+Q: What did Berridge's rats show?
++ That one can like something without going to get it
+- That one can go and get something only if one is hungry
+- That one can no longer taste anything without dopamine
+Y: Wanting and liking can come apart, in both directions.
+K: What do you want again and again without liking it much?
+M: A strong answer separates the moment of wanting from the moment of having, and describes both honestly.
+T: Choose one habit with a screen. For three days, rate twice from 0 to 10: how much you want it before, how much you like it during.
+S: Dopamine reward prediction error coding, Wolfram Schultz, 2016 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767/
+S: Liking, wanting, and the incentive-sensitization theory of addiction, 2016 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5171207/
+
+## lizard-brain | There is no lizard in your head | failed
+G: Drop a picture that excuses a great deal.
+I: In the 1960s the doctor Paul MacLean described the brain as three layers, one from each age of evolution: at the bottom the reptile, for instinct, above it the old mammal, for feeling, on top the new one, for reason. It is in thousands of books and seminars: "That was your lizard brain." Among people who study the evolution of brains the idea has been given up for decades.
+I: Evolution does not put new floors on old houses. It **rebuilds the whole house** each time. Lizards have the same main parts as we do, in other proportions. Crows, which according to MacLean should be mostly reptile, make tools. And a good deal of human feeling takes place in the supposedly rational cortex.
+I: The amygdala fares in a similar way. It is called the fear center. There is a woman, known as SM, in whom it was destroyed on both sides. She held snakes in her hand and laughed in a haunted house. So that was that? Then she was given air with a great deal of carbon dioxide to breathe. She had **a panic attack**. Fear has more than one door.
+E: Someone shouts and says afterward: "I was not myself, that was the amygdala." It was him. It was he who had slept badly and not left the room.
+O: As a picture it is useful to some people. It helps them not to feel ashamed of a sudden fear. If a picture helps, why take it away? Because it also says: feeling is the animal and reason is the human being. This is an old philosophy in a white coat.
+L: The three layers have failed as science. That there are fast and slow ways of reacting is supported independently of them.
+Q: What is wrong with the picture of the three layers?
++ Evolution changed the whole brain and did not stack parts
+- Evolution began with mammals and only then came to lizards
+- Evolution has never changed the brain of humans in any way
+Y: The main parts are common to all vertebrates.
+Q: What did the experiment with carbon dioxide show?
++ Panic can also arise without the amygdala
+- Panic cannot arise without the amygdala
+- Panic is made in the lungs of the person
+Y: From "important for" it does not follow that it is "the place of".
+Q: Why is it worth dropping even a helpful picture?
++ It carries with it the claim that feeling is lower than reason
+- It carries with it the danger that people get afraid of lizards
+- It carries with it a word that is too difficult for most people
+Y: Compare the lesson on emotions as judgments.
+K: Which part of you do you like to blame, as if it were an animal of its own?
+M: A strong answer tells what happened in the first person, without a lizard, an autopilot or a demon.
+T: Rewrite one apology so that no part of the brain appears in it.
+S: Your Brain Is Not an Onion With a Tiny Reptile Inside, 2020 | https://journals.sagepub.com/doi/10.1177/0963721420917687
+S: Triune brain | https://en.wikipedia.org/wiki/Triune_brain
+S: Fear and panic in humans with bilateral amygdala damage, 2013 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3739474/
+
+## brain-scans | The salmon that was thinking | well
+G: Learn five questions that you can put to every colorful picture of a brain.
+I: Around 2009 Craig Bennett put a salmon in a scanner, showed it photos of people, and asked it what they were feeling. In the salmon's brain a small area lit up. **The salmon was dead**, bought at the market. If one tests many thousands of tiny cubes of brain, some will light up by chance. Whoever does not correct for this finds thoughts in fish.
+I: That was a joke with a purpose, and it helped. But other problems remain. A scanner does not see thoughts, and does not even see nerve cells. It sees where more blood is flowing, a few seconds late. "The area for fear is active" does not mean that someone is afraid: the same area takes part in a hundred other things. And most studies were too small. An analysis from 2022 with 50,000 people showed that links between features of the brain and traits of character become reliable only with **thousands** of participants. The usual number was about 25.
+I: And yet we believe the pictures. Deena Weisberg gave people bad explanations. If a superfluous sentence about the brain was added, laypeople found them better.
+E: A headline: "Scientists find the brain area for love." Replace "brain area" with "place in the city where people are when they are in love". You will find cafés. And also stations.
+O: One must not become cynical. Scans have shown a great deal reliably: where language lies in this patient before an operation, how seeing is organized. The method is good. What is weak is often the jump from the spot to the headline.
+L: Well supported. The criticism comes mostly from neuroscientists themselves.
+Q: What did the dead salmon show?
++ With enough tests, some hits come about by chance alone
+- With enough patience, fish too can recognize a feeling
+- With enough current, dead tissue can be brought to life
+Y: Compare the lesson on calibration. The remedy is to correct for the number of tests.
+Q: What does the scanner actually measure?
++ Changes in the flow of blood with a delay
+- The electrical pulses of single nerve cells
+- The meaning that lies in a train of thought
+Y: From there to the thought there are several inferences, and each one can fail.
+Q: What did Weisberg find?
++ Bad explanations seem better with a sentence on the brain
+- Good explanations seem worse with a sentence on the brain
+- All explanations seem the same to people without training
+Y: Experts were not taken in. Practice helps.
+K: When did a colorful picture or a technical word last convince you?
+M: A strong answer names it, crosses out the technical word, and judges what is left.
+T: Find a headline with "brain" in it. Ask: how many people, compared with what, was it repeated, how large is the effect, and does the brain add anything?
+S: The seductive allure of neuroscience explanations, 2008 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2778755/
+S: Reproducible brain-wide association studies require thousands of individuals, 2022 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8991999/
+S: The dead salmon study, Scientific American, 2012 | https://blogs.scientificamerican.com/scicurious-brain/ignobel-prize-in-neuroscience-the-dead-salmon-study/
+
+## libet | Did your brain decide before you did? | mixed
+G: Examine the experiment that is said to have abolished free will.
+I: In the 1980s Benjamin Libet asked people to move their wrist whenever they felt like it, and to note on a fast clock when they had felt the urge. At the same time he recorded brain waves. The result: about half a second before the movement a wave rises. The urge comes about 200 milliseconds before. So the brain begins **about a third of a second before you want to**. In the newspapers this became: free will is an illusion.
+I: In 2012 Aaron Schurger had another idea. The activity of the brain goes up and down all the time, like the sea. If you are to move "at some time", you move when a wave happens to be high. If one then looks back from the moment of the movement, one always sees a rise. It would then not be **a decision, but weather**. His model fits the data.
+I: And what kind of choice is this, anyway? To move a finger, now or in a second, for no reason. The choices that matter to us, whom to marry, whether to speak up, take weeks and have reasons. No one has ever measured them with a wave.
+E: You are standing at the lake and want to jump in "at some point". Then you are in. Nobody would say that this is how you chose your profession.
+O: Even if Libet proves nothing, the old question remains. Everything that happens in your brain has causes, and these have causes. Where is there a place for "I could have done otherwise"? Many philosophers answer: free is not what has no cause, but what comes from your own reasons. Others find this a trick.
+L: Mixed. The wave has been measured many times. What it means has been disputed since 2012 more than ever.
+Q: What did Libet's data seem to show?
++ The brain begins before the person reports the urge
+- The person reports the urge before the brain begins
+- The hand moves before the brain or the person knows
+Y: The reported time is itself uncertain, for one is watching a fast clock.
+Q: What is Schurger's explanation of the wave?
++ Looking back, one always finds a rise that was mere fluctuation
+- Looking back, one always finds a decision that had been made
+- Looking back, one always finds an error in the running clock
+Y: One picks out exactly those moments at which the threshold was reached.
+Q: Why does the experiment say little about important choices?
++ It is about a movement for which there are no reasons at all
+- It is about a movement that only trained people can carry out
+- It is about a movement that every animal does in its own way
+Y: With real choices we ask about reasons and not about milliseconds.
+K: For which of your decisions would you say "I had no choice", and who would disagree?
+M: A strong answer separates being forced, having causes, and having good reasons.
+T: Take back one small decision today that you had already made. Notice what it takes.
+S: An accumulator model for spontaneous neural activity prior to self-initiated movement, 2012 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3479453/
+S: Neuroscience of free will | https://en.wikipedia.org/wiki/Neuroscience_of_free_will
