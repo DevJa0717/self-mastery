@@ -77,3 +77,60 @@ save("clifford-ship", "The shipowner's sincere belief", "W. K. Clifford, 1877", 
 t = raw("26659.txt")
 save("james-will", "When faith helps to make the fact", "William James, 1896", "From The Will to Believe. A selection", G+"26659",
      paras(between(t, "Next, let us call the decision", "forced, living, and momentous kind.") + "\n\n" + between(t, "Next, if I say to you: \"Choose between", "of this forced kind.") + "\n\n" + between(t, "The thesis I defend is, briefly stated, this", "losing the truth_") + ".\n\n* * *\n\n" + between(t, "Turn now from these wide questions of good", "regulate our lives!") + "\n\n* * *\n\n" + between(t, "We stand on a mountain pass", "we cannot meet death better.")))
+
+# THINKERS THE CANON LEFT OUT
+save("wang-ghosts", "On ghosts, and why they should be naked", "Wang Chong, about 80 CE", "From Balanced Inquiries (Lun-heng), chapter On Death, translated by Alfred Forke, 1907. A selection", "https://archive.org/details/lunheng01wang", paras("""
+People say that the dead become ghosts, are conscious, and can hurt men. Let us examine this by comparing men with other beings.
+
+The dead do not become ghosts, have no consciousness, and cannot injure others. How do we know this? We know it from other beings. Man is a being, and other creatures are likewise beings. When a creature dies, it does not become a ghost, for what reason then must man alone become a ghost, when he expires? In this world you can separate man from other creatures, but not on the ground that he becomes a ghost.
+
+Man lives by the vital fluid. When he dies, this vital fluid is exhausted. It resides in the arteries. At death the pulse stops, and the vital fluid ceases to work; then the body decays, and turns into earth and clay. By what could it become a ghost?
+
+The fluid becomes man, just as water turns into ice. The water crystallises to ice, and the fluid coagulates, and forms man. The ice melting becomes water, and man dying becomes spirit again.
+
+From the time when heaven and earth were set in order, and the reign of the "Human Emperors" downward people died at their allotted time. Of those, who expired in their middle age, or quite young, millions and millions might be counted. The number of the persons actually living would be less than that of those who died. If we suppose that after death a man becomes a ghost, there would be a ghost on every road, and at every step. Should men appear as ghosts after death, then tens of thousands of ghosts ought to be seen. They would fill the halls, throng the courts, and block the streets and alleys, instead of the one or two which are occasionally met with.
+
+Sick people see ghosts, and say that So-and-So has come to them. At that time So-and-So was not yet dead, but the fluid perceived resembled him. If the dead become ghosts, how is it that sick people see the bodies of the living?
+
+The nature of heaven and earth is such, that a new fire can be lighted, but an extinguished fire cannot be set ablaze again. A new man can be born, but a dead one cannot be resurrected. If burnt-out ashes could be kindled again into a blazing fire, I would be very much of opinion that the dead might take a bodily form again. Since, however, an extinguished fire cannot burn again, we are led to the conclusion that the dead cannot become ghosts.
+
+Ghosts are considered to be the vital spirits of the dead. If this were really the case, people seeing ghosts ought to see their bodies naked only, but not wearing dresses, or covered with garments, because garments have no vital spirits. When men die, their clothes become decomposed together with their bodies, how could they be put on again?
+
+Since the dead cannot become ghosts, they cannot have any consciousness either. We infer this from the fact that before their birth men have no consciousness.
+"""))
+save("sorjuana-kitchen", "What I learned while they forbade me books", "Sor Juana Inés de la Cruz, 1691", "From the Reply to Sister Filotea, translated from the Spanish for this course. A selection", "https://www.ensayistas.org/antologia/XVII/sorjuana/sorjuana1.htm", paras("""
+I was not yet three years old when my mother sent a sister of mine, older than I, to learn to read at one of those schools for little girls. Affection and mischief took me along after her. When I saw that she was being given lessons, such a desire to know how to read caught fire in me that I deceived the teacher, or so I thought, and told her that my mother wished her to give me lessons too. She did not believe it, because it was not believable. But to humor the joke she gave me one. I went on going and she went on teaching me, now no longer as a joke, because experience had shown her otherwise. And I learned to read in so short a time that I already knew how when my mother found out.
+
+I remember that in those days, though I had the sweet tooth that is usual at that age, I kept from eating cheese, because I had heard it said that it made people slow-witted. The wish to know was stronger in me than the wish to eat, powerful as this is in children. Later, when I was six or seven and already knew how to read and write, along with all the other skills of needle and sewing that women learn, I heard that there was a University in Mexico City, with schools where the sciences were studied. No sooner had I heard it than I began to pester my mother to death, begging her again and again to change my dress and send me to Mexico City, to the house of some relatives she had there, to study at the University. She would not do it, and she was quite right. But I satisfied my wish by reading many different books that my grandfather had, and neither punishments nor scoldings were enough to stop me.
+
+I began to learn Latin grammar, in which I believe I did not take even twenty lessons. And so intense was my effort that, although women, and most of all in the flower of their youth, so greatly value the natural ornament of their hair, I used to cut off four or six finger widths of mine. I measured how far it had reached before, and made it a law for myself that if, by the time it had grown back to there, I did not know such and such a thing that I had set myself to learn while it grew, I would have to cut it again as a punishment for being so slow. And so it happened that it grew and I did not know what I had set myself, for the hair grew fast and I learned slowly. And I did cut it as a punishment for my slowness, for it did not seem right to me that a head should be dressed in hair that was so naked of knowledge, which was the more desirable ornament.
+
+* * *
+
+Once they managed it, through a very holy and very simple prioress, who believed that study was a matter for the Inquisition, and ordered me not to study. I obeyed her, for the three months or so that her power to command lasted, as far as not picking up a book. But as for not studying at all, since that does not lie within my power, I could not do it. For although I did not study in books, I studied in all the things that God created. They served me as letters, and this whole machine of the universe as a book.
+
+I saw nothing without reflecting on it, I heard nothing without considering it, even in the smallest and most material things.
+
+I used sometimes to walk up and down at the front of one of our dormitories, which is a very large room, and I noticed that although the lines of its two sides are parallel and its ceiling is level, the eye pretends that its lines lean toward each other, and that its ceiling is lower in the distance than nearby. From this I inferred that lines of sight run straight, but not parallel, and that they come together in the figure of a pyramid. And I wondered whether this might be the reason that made the ancients doubt whether the world was a sphere or not. For although it seems so, it could be a deception of the eye.
+
+Two little girls were playing with a top in front of me, and hardly had I seen the movement and the shape when I began, with this madness of mine, to consider how easily a round form moves, and how the impulse lasted once it had been given, independent of its cause, since the top went on dancing when the girl's hand, which was the moving cause, was far away. Not content with this, I had flour brought and sifted, so that when the top danced on it, one could tell whether the circles that it drew with its movement were perfect or not. And I found that they were only spiral lines, which lost their roundness little by little as the impulse grew weaker.
+
+And what could I not tell you, my lady, of the secrets of nature that I have discovered while cooking? I see that an egg holds together and fries in butter or oil, and on the contrary falls to pieces in syrup; that for sugar to stay liquid it is enough to add the smallest amount of water in which there has been a quince or some other sour fruit; that the yolk and the white of one and the same egg are so opposed that for sugar each of the two serves by itself, and both together do not. I do not want to tire you with such trifles, which I tell only to give you a full account of my nature, and I believe that they will make you laugh. But, my lady, what can we women know except kitchen philosophies? Lupercio Leonardo said it well: one can very well philosophize and prepare supper. And I often say, when I see these little things: if Aristotle had cooked, he would have written a great deal more.
+"""))
+t = raw("3420.txt")
+save("wollstonecraft-cage", "The gilded cage", "Mary Wollstonecraft, 1792", "From A Vindication of the Rights of Woman, chapters II to IV. A selection", G+"3420",
+     paras(between(t, "As a philosopher, I read with indignation", "amiable weaknesses, etc.?") + "\n\n" + between(t, "Women are every where in this deplorable", "with surprise.") + "\n\n" + between(t, "Ah! why do women, I write", "given in exchange.") + "\n\n" + between(t, "I am fully persuaded, that we should hear of none of these", "but over themselves.")))
+t = raw("g-cooper.txt")
+save("cooper-enter", "When and where I enter", "Anna Julia Cooper, 1892", "From A Voice from the South. A selection", G+"61741",
+     [" ".join(p.split()) for p in [between(t, "One muffled strain in the Silent South", "expectant Black Woman") + ".", between(t, "Not by pointing to sun-bathed mountain tops", "Negro race enters with me_.”"), between(t, "The colored woman of to-day occupies", "unacknowledged factor in both."), between(t, "The cause of freedom is not the cause of a race", "birthright of humanity."), between(t, "woman’s lesson is taught and woman’s cause is won", "under a mighty wrong.").replace("woman’s lesson", "Then woman’s lesson", 1), between(t, "Her wrongs are thus indissolubly", "government of the nation.")]])
+t = raw("57317.txt")
+def verse(s):
+    out = []
+    for l in s.splitlines():
+        l = re.sub(r"\[\d+\]|\s{3,}\d+\s*$", "", l.rstrip())
+        if re.match(r"^ {5,}\S", l) and out: out[-1] += " " + l.strip()
+        elif l.strip(): out.append(l.strip())
+    return "\n".join(out)
+save("iqbal-selfhood", "The secret of the self", "Muhammad Iqbal, 1915", "From The Secrets of the Self, translated from the Persian by R. A. Nicholson, 1920. A selection", G+"57317",
+     [verse(between(t, "The form of existence is an effect of the Self", "to be other than itself.")), verse(between(t, "Subject, object, means, and causes", "Burns, shines, walks, and flies.")), verse(between(t, "‘Tis the nature of the Self to manifest itself", "on the sea’s back.")),
+      verse(between(t, "By asking, poverty is made more abject", "from thine own side!")), verse(between(t, "Happy the man who thirsting in the sun", "in the midst of the sea!"))], True)

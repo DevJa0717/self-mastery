@@ -162,4 +162,11 @@ export default [
 ['read','hume-backgammon','The despair of a philosopher, and how it ended','David Hume, 1739',4,'Limits of reason','A young man has taken apart every certainty, and is frightened. Then he goes to dinner.','What is your backgammon?'],
 ['read','clifford-ship','The shipowner\'s sincere belief','W. K. Clifford, 1877',7,'Limits of reason','A man talks himself into believing that his ship is safe, and means it.','Which of your beliefs have you earned?'],
 ['read','james-will','When faith helps to make the fact','William James, 1896',4,'Limits of reason','The answer to Clifford: sometimes waiting for proof is the mistake.','Where is your caution a reason, and where is it fear?'],
+// THINKERS THE CANON LEFT OUT
+['look','pareja','Juan de Pareja','Diego Velázquez, 1650',12,'European art','A painter looks at you. He was enslaved by the man who is painting him, who signed the paper for his freedom in the same year. Later he painted for himself.','Who is in charge of this look, the painter or the man who is painted?',M+'437869','The Metropolitan Museum of Art, 1971.86'],
+['read','wang-ghosts','On ghosts, and why they should be naked','Wang Chong, about 80 CE',3,'Left out','A poor man in Han China follows a superstition one step further than its believers.','What else would we have to see if it were true?'],
+['read','sorjuana-kitchen','What I learned while they forbade me books','Sor Juana Inés de la Cruz, 1691',5,'Left out','A nun in Mexico tells how she learned to read, cut off her hair, and studied the egg.','What would you study if your books were taken away?'],
+['read','wollstonecraft-cage','The gilded cage','Mary Wollstonecraft, 1792',3,'Left out','What a compliment can cost, and what women should have power over.','Which praise keeps you where you are?'],
+['read','cooper-enter','When and where I enter','Anna Julia Cooper, 1892',2,'Left out','A teacher, born a slave, says where one must begin if everyone is to come along.','Who enters with you?'],
+['read','iqbal-selfhood','The secret of the self','Muhammad Iqbal, 1915',2,'Left out','A Persian poem from Lahore, against the wish to dissolve. The drop wants to become a pearl.','What do you beg for?'],
 ].map(([kind,id,title,by,min,theme,about,ask,link,credit])=>({kind,id,title,by,min,theme,about,ask,link,credit}));
