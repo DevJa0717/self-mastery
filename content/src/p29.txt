@@ -1,0 +1,480 @@
+# 29 | Mathematics from Sumer onward | Who first counted, who first proved, and what were they after? | tablet
+## clay-counters | Counting before there was writing | mixed
+G: See that numbers did not begin with thinkers. They began with bookkeeping.
+I: From about 7500 BCE people in the Near East were shaping small things out of clay: cones, balls, disks. The archaeologist Denise Schmandt-Besserat collected thousands of them, and drew the conclusion that they were **counters**. A cone meant a small measure of grain, a ball a larger one. Whoever owed something laid the counters down.
+I: Then people closed the counters up in balls of clay, as a seal on a contract. So that one could see what was in there, they pressed the counters into the outside first. And at some point it dawned on someone: if the marks are on the outside, one no longer needs the counters. A pressed mark on a flat piece of clay. According to this account, **writing came out of counting**. The oldest tablets from Uruk in Sumer, from about 3300 BCE, are nearly all accounts: barley, beer, sheep, workers.
+I: At first there was no "three". There were three sheep and three jars, and other signs for each. That one may take the three away from the sheep and keep it by itself is the first abstract thought in this story. We no longer notice it, because we learned it at the age of four.
+E: A small child counts five bears: one, two, three, four, five. You ask: "How many are there?" The child counts again. The number is still a song. One day it is a property of the heap.
+O: Not everything about this is certain. That tokens developed neatly into signs is doubted by some, because the earliest signs often have no matching token. And people were cutting notches into bones long before. Counting is probably older than any clay.
+L: Mixed. That the early tablets are accounts is certain. The straight line from token to script is one scholar's account, and disputed in parts.
+Q: What is written on the oldest tablets from Uruk?
++ Mostly lists of goods, animals and workers
+- Mostly songs about gods, heroes and floods
+- Mostly laws that a king had given his city
+Y: Gilgamesh came more than a thousand years later. First came the barley.
+Q: What was the first step of abstraction?
++ To separate the number from the thing that is being counted
+- To separate the clay from the water that was used to mix it
+- To separate the owner from the field which he had bought
+Y: Three sheep and three jars have something in common that one cannot see.
+Q: Why were the counters pressed into the outside of the ball?
++ So that one could tell the contents without breaking it
+- So that the clay ball would dry more evenly in the sun
+- So that the ball would look more beautiful as a present
+Y: The mark made the thing superfluous. That is what a sign is.
+K: What do you count, and what has disappeared from your sight because of it?
+M: A strong answer names a number in your life, steps, money, likes, and what it was once supposed to stand for.
+T: For one day keep accounts with pebbles instead of numbers, one for every cup of coffee or interruption. What is different?
+S: Tokens: their significance for the origin of counting and writing, Denise Schmandt-Besserat | https://sites.utexas.edu/dsb/tokens/tokens/
+C: tablet
+
+## base-sixty | Why an hour has sixty minutes | well
+G: Calculate for a moment like a pupil in Babylon.
+I: In Sumer people counted in sixties, and we still do so with every look at the clock and with every circle. Why sixty is not known. It is practical: 60 can be divided by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30. Whoever has to share out bread is glad of that.
+I: More important than the sixty is a second idea. Around 2000 BCE scribes began to let **the place decide the value**. The same wedge means 1, or 60, or 3,600, depending on where it stands. So two signs are enough for all numbers in the world. The Romans never had this. Try to multiply XLVII by XIX.
+I: One thing was missing, though: a sign for an empty place. 1 and 60 looked the same, and one had to work out from the context which was meant. For more than a thousand years this was good enough for them. On a small round tablet, probably the exercise of a pupil from about 1700 BCE, the diagonal of a square is given correctly **to the equivalent of six decimal places**.
+E: 1:30 on the oven. An hour and a half or a minute and a half? You know from the cake. That is exactly how the Babylonians read.
+O: "Pupil" and "exercise" are guesses based on the shape of the tablet, which fits into the palm of a hand. And we look at these clay tablets with our eyes: we praise what is like our mathematics, and pass over what was important to them, for instance omens in the liver of a sheep.
+L: Well supported. The tablets are there, by the thousands, and can be read.
+N: On a Babylonian tablet the first place counts sixties and the second counts ones. What number is written as 2, 15? | 135 | 0 | 
+Y: 2 times 60 plus 15 is 135. You do the same when you say that a film lasts two hours and fifteen minutes.
+Q: What is the great idea in the Babylonian way of writing numbers?
++ The place of a sign decides how much it is worth
+- The size of a sign decides how much it is worth
+- The color of a sign decides how much it is worth
+Y: The same principle is at work in our 1, 10 and 100.
+Q: What was their system lacking for a long time?
++ A sign that shows that a place is empty
+- A sign that shows a number above sixty
+- A sign that shows half of a whole number
+Y: The gap was not a number for them. That came later, and elsewhere.
+K: Which convention around you do you take for nature?
+M: A strong answer finds something like the week, the sixty minutes or the school year, and asks who profits from it.
+T: Work out how old you are in base sixty. Then divide a pizza by 60 and by 10, for three guests each time.
+S: Babylonian numerals, MacTutor History of Mathematics | https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_numerals/
+S: YBC 7289, the tablet with the square root of 2 | https://en.wikipedia.org/wiki/YBC_7289
+
+## plimpton | The most argued-over tablet in the world | mixed
+G: Practice how far one may go from a piece of evidence.
+I: Plimpton 322 is nine centimeters high and thirteen wide, a corner is broken off, and it was written around 1800 BCE in the south of what is now Iraq. On it there are fifteen rows of numbers. In each row there are two sides of a right triangle, such as 119 and 169. What we call the theorem of Pythagoras was known here **more than a thousand years before Pythagoras**.
+I: What for? In 1945 Neugebauer and Sachs saw pure number theory in it. In 2017 two Australian mathematicians called it the oldest and most accurate trigonometric table in the world, and it was in newspapers everywhere. The historian Eleanor Robson had already asked other questions in 2001: who wrote such things? For whom? What do other tablets from the same place look like? Her answer: probably **a teacher who needed problems that come out neatly**.
+I: That sounds smaller. It is better. The first readings ask: what would this be in our mathematics? The last one asks: what would this be in their life? A text does not say what it is for. For this one needs the neighborhood.
+E: In two thousand years someone finds your shopping list and concludes that people in your day worshipped a being called Oat Milk. The list is genuine, the numbers are right.
+O: Even the reading as a teacher's aid is a guess, only a well-built one. According to today's state the purpose is simply not known. It is a skill to be able to leave that standing.
+L: Mixed. The numbers are certain, the purpose is not. The trigonometry of 2017 is rejected by most historians, because the Babylonians seem not to have had the concept of an angle that one measures.
+Q: What is certain about the tablet?
++ The rows contain sides of right-angled triangles
+- The rows contain the angles of stars in the sky
+- The rows contain the prices of plots of building land
+Y: Everything else is interpretation of these rows.
+Q: How did Robson proceed?
++ She compared it with other tablets from the same milieu
+- She recalculated all of it once more with a computer
+- She translated the name of the author from the margin
+Y: Context instead of cleverness. Compare the lesson on thick description.
+Q: Why was the reading of 2017 so successful in the newspapers?
++ It made an old thing into a forerunner of our own things
+- It made an old thing into a riddle that no one can solve
+- It made an old thing into a forgery from the last century
+Y: "They were already like us" is always a good headline.
+K: What do you interpret by asking what it would mean if you had done it?
+M: A strong answer finds a gesture or a message, and looks for its neighborhood.
+T: Take an object from a flea market or a drawer. Write down three uses, and next to each what else one would have to find.
+S: Plimpton 322 | https://en.wikipedia.org/wiki/Plimpton_322
+
+## ahmes | Bread, beer and seven cats | well
+G: Look at how a scribe in Egypt calculated, and why it is no worse, only different.
+I: Around 1550 BCE a scribe called Ahmes copied an older book. He promises "accurate reckoning" and "the knowledge of all things, mysteries, all secrets". What follows are 84 problems about loaves, beer, fields and pyramids. It is **the oldest book about mathematics whose copyist we know by name**.
+I: The Egyptians wrote almost only fractions with a one on top. Three quarters is a half and a quarter. That seems clumsy. Now divide 7 loaves among 8 workers. We say: seven eighths each. How do you cut that? The Egyptian says: a half, a quarter and an eighth. Four loaves into halves, two into quarters, one into eighths, done, and **every person has the same pieces in front of them**. Nobody has to trust anyone.
+I: And they multiplied by doubling. 13 times 7: 7, 14, 28, 56. 13 is 8 and 4 and 1, so 56 and 28 and 7. Every computer does it like this today.
+E: Among all the bread there is a problem in which there are seven houses. In every house seven cats, each cat eats seven mice, each mouse seven ears of grain, each ear would have given seven measures. What for? Presumably for fun. The riddle of the man from St. Ives with his seven wives is very similar.
+O: There is hardly a word in the papyrus on why a method is right. It says "do it like this", and then "it is so". Is it mathematics if no one proves anything? Whoever says no is putting the Greeks' yardstick on everyone else. But something does change when people begin to ask why.
+L: Well supported. The papyrus is in London and can be read in full.
+N: Seven houses, in every house seven cats, and every cat eats seven mice. How many mice are eaten? | 343 | 0 | mice
+Y: 7 times 7 times 7. Ahmes adds everything up, houses, cats, mice, ears and measures, and gets 19,607.
+Q: What is the advantage of dividing 7 loaves by 8 as a half, a quarter and an eighth?
++ Each person gets visibly the same pieces as all the others
+- Each person gets a little more than exactly seven eighths
+- Each person gets one whole loaf and gives back the crust
+Y: Fairness that one can see needs no explanation.
+Q: How did the Egyptians multiply?
++ By doubling again and again and then adding what fits
+- By learning a large table for all numbers up to a hundred
+- By laying out pebbles and counting all of them at the end
+Y: Doubling and adding is all that a computer chip can do as well.
+K: Which "clumsy" way of doing things in your surroundings may have a reason that you do not see?
+M: A strong answer finds the problem which this way solves better than yours.
+T: Multiply 23 by 17 by doubling. Then explain to someone why it works.
+S: Rhind Mathematical Papyrus | https://en.wikipedia.org/wiki/Rhind_Mathematical_Papyrus
+
+## proof | The day it no longer sufficed that it works | well
+G: Carry out a proof that is 2,300 years old, and feel what is new about it.
+I: Babylon and Egypt knew that it works. In Greece, from about the fifth century before our era, some people wanted something else: to show that it **cannot be otherwise**. Around 300 BCE Euclid put it in order, in Alexandria in Egypt. A few assumptions, and then nothing that has not been derived.
+I: Try it. A prime number can be divided only by itself and 1: 2, 3, 5, 7, 11. Do they ever stop? Suppose that you had them all in a sack. Multiply them all together and add 1. If you divide this number by any prime in the sack, **1 is always left over**. So it has a prime factor that is not in the sack. The sack was not full. It never is.
+I: You have just learned something about infinitely many numbers without looking at a single one. No king can forbid it, and no later discovery will overthrow it. Why in Greece? One guess: in cities in which free men argued in the marketplace, one wanted arguments to which no one can say no. That is a guess.
+E: "Our bus is always late." You have a hundred examples. That is good evidence and no proof. "The sum of two odd numbers is even." You can check it a hundred times, or understand it once.
+O: The legend says: the Greeks invented proof, everyone else had recipes. In China Liu Hui gave reasons in the third century for why his procedures are right, and Indian commentators did so too. In Greece the form with axioms was new, not thinking. And Euclid's own proofs have gaps that were noticed only in the nineteenth century.
+L: Well supported. The proof is in Book IX of the Elements. The explanation by way of the marketplace is a guess.
+Q: Why is there always another prime number?
++ The product of all known ones plus 1 leads to a new one
+- The product of all the known ones is always itself prime
+- The even numbers become ever more frequent farther out
+Y: Take care: the new number need not be prime itself. It only has a prime factor that was missing.
+Q: What distinguishes a proof from a hundred examples?
++ It also holds for all the cases that no one has looked at
+- It is longer, and so it is more difficult to contradict it
+- It was written by someone who was famous for being right
+Y: Examples can make you confident. A proof makes it impossible for it to be otherwise.
+Q: What is unfair about "only the Greeks proved things"?
++ Reasons were given in China and India too, in another form
+- Reasons were not given in Greece either, only the results
+- Reasons were forbidden in Greece, and so were kept secret
+Y: Axioms and long chains were Greek. The why was not.
+K: What do you believe because it has always been so, and what because it cannot be otherwise?
+M: A strong answer finds many of the first kind and very few of the second.
+T: Explain the proof about the prime numbers to someone aloud, without a note. At the place where you get stuck you have not understood it yet.
+S: Euclid's Elements | https://en.wikipedia.org/wiki/Euclid%27s_Elements
+
+## diagonal | The number that must not exist | mixed
+G: Experience how a school of thought is shaken by its own method.
+I: The Pythagoreans, a community in southern Italy from the sixth century on, are said to have taught that **everything is number**, that is, whole numbers and their ratios. A string half as long sounds an octave higher. The world is a harmony of small numbers.
+I: Then someone looked at the diagonal of a square with side 1. How long is it? Suppose it were a fraction, reduced as far as possible. From this it follows that the top is even. From this it follows that the bottom is even too. Then it was not reduced. **The assumption destroys itself.** There is no fraction that fits. And yet the line is there, you can draw it with one stroke.
+I: One Hippasus is said to have given it away, and to have been drowned at sea for it. A good story. Look at the sources: they were written centuries later, some do not give any name, others say that he drowned because of something else. **No ancient writer says that Hippasus discovered it.** The legend was put together from pieces. It shows what we want to believe about people who guard a doctrine.
+E: You believe in fairness: whoever works more gets more. Then your sister looks after your parents and gets nothing. Your principle has a diagonal.
+O: Was it a crisis at all? Many historians today doubt it. The Greeks went on working calmly and built a clever theory of ratios for it. The "crisis" was perhaps experienced only by those who told about it afterward.
+L: Mixed. The proof is unassailable. The crisis and the drowning are later stories.
+Q: What does the proof show about the diagonal of the square?
++ No fraction of whole numbers gives its length exactly
+- No one can draw it exactly with a ruler and a pencil
+- No square in nature is built so that it has a diagonal
+Y: The line exists. Only the list of allowed numbers was too short.
+Q: How does the proof work?
++ One assumes the opposite, and this runs into a contradiction
+- One measures many squares, and then one takes the average
+- One asks an authority, and it confirms what was suspected
+Y: Aristotle already mentions it as the standard example.
+Q: What is known about Hippasus?
++ No ancient source names him as the one who discovered it
+- An inscription confirms that he was drowned by his friends
+- He described his discovery in a letter that still exists
+Y: The better a story is, the more often one should ask who told it first.
+K: Which principle of yours has a case that it cannot deal with?
+M: A strong answer keeps both, the principle and the case, and does not explain the case away.
+T: Read the scene with the slave boy and the double square in the library, with a pencil. Stop where he says "I do not know".
+S: Hippasus | https://en.wikipedia.org/wiki/Hippasus
+C: meno-square
+
+## archimedes | What was under the prayers | well
+G: Find out how a genius really found things, and how we nearly did not learn it.
+I: In 1229 a monk needed parchment for a prayer book. He scraped the writing off an old book, cut the leaves, and wrote prayers across it. The old book contained works by Archimedes, among them **one that is not preserved anywhere else**. In 1906 a Danish scholar read parts of it with a magnifying glass. Then it disappeared for decades. In 1998 it was auctioned in New York, and with special light one could read through the prayers.
+I: The lost text is a letter: The Method. In it Archimedes tells a colleague something that he does not say in his published works. He found his results by **weighing shapes in his mind**: cut a solid into thin slices, hang them on a scale, see where it balances. And then he says: this is not a proof. But it is easier to find the proof when one already has an idea of what one is looking for.
+I: This is a rare gift. Finished mathematics hides how it came about. Whoever reads only the proof believes that the other person is a different kind of being. Behind it there were pictures, tricks, and playing around with scales.
+E: Someone gives a brilliant talk without notes. You think: I could never do that. You do not see the eleven versions in the wastebasket.
+O: Plutarch reports that Archimedes looked down on all practical things. That fits badly with the man who built cranes and war machines and thought with scales. Plutarch was a Platonist, and he perhaps drew the mathematician that he wished for.
+L: Well supported for the book and its content. What Archimedes thought of technology we have from Plutarch, three hundred years later.
+Q: What is special about the letter called The Method?
++ He shows in it how he found his results before he proved them
+- He proves in it that all the earlier mathematicians were wrong
+- He explains in it how one can scrape writing off a parchment
+Y: The finished proof is the outside. Here you see the workshop.
+Q: How did he regard weighing in thought?
++ As a way of finding things that still have to be proved
+- As a proof that is better than those found in Euclid
+- As a toy with which one can keep children occupied
+Y: Compare Poincaré, two thousand years later: first the idea, then the checking.
+Q: How was the text preserved?
++ Under a prayer book for which its parchment was reused
+- In a clay jar that shepherds discovered inside a cave
+- In the memory of pupils who recited it to one another
+Y: The monk destroyed it and saved it. He did not know either.
+K: Of what do you show only the finished version?
+M: A strong answer says what a beginner would gain by seeing the wastebasket.
+T: Show someone a draft this week, with the mistakes in it.
+S: Archimedes Palimpsest | https://en.wikipedia.org/wiki/Archimedes_Palimpsest
+C: archimedes-death
+
+## nine-chapters | Red rods, black rods | well
+G: Get to know a mathematics that grew out of administration and got further in some things than Greece.
+I: The Nine Chapters on the Mathematical Art took shape in China over centuries and were complete around the first century of our era. 246 problems, sorted by what an official needs: measuring fields, exchanging grain, sharing according to rank, building canals, **distributing taxes fairly**. In 263 Liu Hui wrote a commentary in which he explains why the procedures work.
+I: People calculated with little rods on a board. In the eighth chapter there are several unknowns at once. One lays out the numbers in columns and subtracts one from another until only one unknown is left. This is the method that every student today learns under the name of **Gauss**, who lived 1,800 years later.
+I: And in between, amounts below zero turn up. No drama. Red rods for plus, black ones for minus, and rules for how to combine them. In Europe such numbers were still being called absurd in the sixteenth century. Someone who thinks about debts and assets does not find them absurd. Someone who thinks about lengths of lines does.
+E: You owe your brother 20 and have 5 in your pocket. How much do you have? If you say "minus 15" without hesitating, you are thinking like a Chinese official and not like a Greek geometer.
+O: It would be cheap to make a race of this. China had no axioms and did not look for any. Greece had no elimination and did not miss it. What someone finds depends on what he is asked for.
+L: Well supported. The text and Liu Hui's commentary are preserved.
+N: A problem from the Nine Chapters. A good runner covers 100 paces in the time in which a poor one covers 60. The poor one has a start of 100 paces. After how many paces does the good runner catch up? | 250 | 1 | paces
+Y: For every 100 paces he gains 40. He has to gain 100, so 2.5 times: 250 paces. The answer in the book is the same.
+Q: Why did negative numbers seem natural in China?
++ People were thinking of gains and debts, and not of lengths
+- People were thinking of temperatures, which are often below 0
+- People were thinking of the underworld, where all is reversed
+Y: The question from which one starts decides what seems absurd.
+Q: What is found in the eighth chapter?
++ A method for solving several equations with several unknowns
+- A method for predicting eclipses of the sun and of the moon
+- A method for proving that there are infinitely many primes
+Y: Matrices, in other words, laid out in rods.
+K: Which "absurd" idea becomes normal if one approaches it from another trade?
+M: A strong answer names the idea and the trade, and what the other person needs it for.
+T: Lay out a problem of your own with two colors, one for what you have and one for what you owe. Include favors.
+S: Nine Chapters on the Mathematical Art, MacTutor | https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/
+S: The Nine Chapters on the Mathematical Art | https://en.wikipedia.org/wiki/The_Nine_Chapters_on_the_Mathematical_Art
+
+## zero | How nothing became a number | well
+G: Understand why the zero is an achievement and not a gap.
+I: There are two zeros. The first is a **placeholder**: in 205 there is nothing in the tens. Late Babylonian scribes had a sign for that. The Maya had one as well, independently of everyone else, a shell, in a system of twenties with which they calculated dates over thousands of years.
+I: The second zero is a **number**, with which one calculates. In 628 the Indian astronomer Brahmagupta wrote down the rules. A debt minus zero is a debt. A fortune subtracted from zero is a debt. The product of two debts is a fortune. Whoever still thinks today that minus times minus is a trick by teachers has here a sentence almost 1,400 years old.
+I: He got stuck at one point. Zero divided by zero is zero, he wrote. Two hundred years later Mahavira thought that a number divided by zero remains unchanged. Both were wrong. The answer, that it is not defined, that the question has no meaning, took a very long time. **Even a good rule has a place at which one may not ask it.**
+E: How often does nothing fit into twelve? The child says: infinitely often. Then nothing times infinity would have to be twelve. And also thirteen. You see that something here is breaking.
+O: Is it by chance that the zero became a number in India, where philosophers spoke of emptiness, shunya? The same word is used for both. It is an appealing thought, and there is no source in which Brahmagupta says so. He was an astronomer and needed to calculate.
+L: Well supported for the rules. The connection with Buddhist emptiness is a guess.
+Q: What is the difference between the two zeros?
++ One holds a place open, and with the other one calculates
+- One comes from India, and the other comes from Greece
+- One is written round, and the other is written square
+Y: In 205 it is a placeholder. In 5 minus 5 it is a result.
+Q: What did Brahmagupta do in 628?
++ He gave rules for calculating with zero and with debts
+- He gave the round form to the sign that we use today
+- He gave a proof that nothing can come from nothing
+Y: Debt and fortune are his words for minus and plus.
+Q: What happens when one divides by zero?
++ The question has no meaning, for no answer fits it
+- The result is zero, as Brahmagupta already had found
+- The number stays as it is, for nothing was done to it
+Y: Two great mathematicians got it wrong. It is allowed to find this difficult.
+K: Where in your life would the honest answer be "the question is not defined"?
+M: A strong answer finds a question at which you have been working for a long time and shows what is wrong with it.
+T: Find out what "nothing" costs: an empty evening, an empty shelf. Leave one empty place this week and do not fill it.
+S: A history of zero, MacTutor | https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/
+S: Brahmagupta | https://en.wikipedia.org/wiki/Brahmagupta
+
+## al-jabr | Setting bones, solving equations | well
+G: Solve an equation by drawing it.
+I: Baghdad, around 820. The caliph al-Mamun has books collected from Greece, Persia and India. Muhammad ibn Musa al-Khwarizmi writes a short book on calculating "by completion and balancing", in Arabic **al-jabr**. The word was also used for the setting of broken bones. From his name, in Latin Algoritmi, comes our "algorithm".
+I: He says what it is for: inheritance, legacies, division, lawsuits, trade, the digging of canals. Islamic law of inheritance is complicated. About half of the book consists of such cases. What was new was not that people solved equations. In Babylon they had been able to do that. New was that he **sorted all of them into six kinds**, and gave for each a method and a reason.
+I: There are no letters, everything is in words. "A square and ten roots are equal to thirty-nine." And then he draws. A square of unknown side. On two sides of it a rectangle 5 wide, because half of ten is 5. A corner is missing, 5 by 5, that is 25. So the whole big square is 39 plus 25, which is 64. Its side is 8. Take away the 5: 3. **You have solved a quadratic equation with a pair of scissors.**
+E: You have been learning the formula with minus b plus or minus the root since school. It is this drawing, with everything that one could see rubbed out.
+O: Was he the "father of algebra"? Before him there were the Babylonians, Diophantus and Brahmagupta. After him came many who did better work. "Father" is a word for schoolbooks. But the book gave the subject a name, an order, and readers for seven hundred years.
+L: Well supported. The book is preserved in Arabic, and in Latin translations of the twelfth century.
+N: One square and ten of its roots together make 39. How long is the side of the square? | 3 | 0 | 
+Y: 3 times 3 is 9, ten times 3 is 30, together 39. Minus 13 would fit too. He leaves it out, for a side cannot be a debt.
+Q: What did the word al-jabr mean?
++ Restoring or completing, as in setting a broken bone
+- Guessing or trying, as when one plays a game of dice
+- Hiding or encoding, as when one sends a secret letter
+Y: What has been taken away on one side is restored on the other.
+Q: What was new about his book?
++ He put the equations in order and gave a reason for each method
+- He was the first person who ever solved a quadratic equation
+- He introduced the letters x and y for the unknown quantities
+Y: Order is an achievement too. The letters came only with Viète and Descartes.
+K: What do you do by formula that you once understood, or never did?
+M: A strong answer goes back to the drawing, or admits that there never was one.
+T: Cut the square with its two rectangles and the corner out of paper and solve: a square and six roots make 40. Then read him in the library.
+S: Al-Khwarizmi | https://en.wikipedia.org/wiki/Al-Khwarizmi
+C: khwarizmi-algebra astrolabe
+
+## numerals-travel | How ten signs traveled around the world | well
+G: Follow an idea over 600 years and four languages, and see who stands in its way.
+I: In 662 Severus Sebokht, a bishop on the Euphrates, was annoyed at people who believed that all knowledge was Greek. The Indians, he wrote, have a way of calculating that surpasses description, and **they do it with nine signs**. A Syrian Christian praises Indian mathematics in order to annoy the Greeks. This is how ideas travel.
+I: From India the signs came to Baghdad, and from there through North Africa and Spain. Around 1200 Leonardo of Pisa, whom we call Fibonacci, learned them as a boy in Bugia, in what is now Algeria, where his father looked after the affairs of merchants. In 1202 he wrote a thick book: with these nine figures and the sign 0, which the Arabs call zephir, any number can be written. From *sifr*, "empty", we have both "zero" and "cipher".
+I: And then it still took centuries. In 1299 the guild of money changers in Florence **forbade its members** to use the new figures in their books. One could forge them too easily: out of a 0 one can make a 6. That was not stupid. For merchants who had an abacus and a clean Roman total, the new thing was at first simply a risk.
+E: You want to introduce a better system at work. After half a year almost everyone is using the old one. Is it laziness? Or do they know something about the old one that you have not asked about?
+O: We call them Arabic numerals. In Arabic they are called Indian ones. Each people names them after the one from whom they got them. Perhaps this is the most honest custom in the whole history of science.
+L: Well supported. The exact way through the centuries before 800 is patchy.
+Q: Why did Sebokht praise the calculation of the Indians?
++ To show those who revered the Greeks that others know things too
+- To win over an Indian king as an ally in the war with the Persians
+- To persuade merchants from India to come and settle in his town
+Y: The remark is a jab, and so it is our earliest witness in the West.
+Q: Why did Florence forbid the new figures in 1299?
++ They could be altered more easily than Roman numerals
+- They were considered to be the devil's work by the bishop
+- They were thought to be too difficult for people to learn
+Y: Even today one writes the amount on a check in words.
+Q: Where does the word zero come from?
++ From the Arabic word for empty
+- From the Greek word for circle
+- From the Latin word for a hole
+Y: The Arabic word was itself a translation, of the Sanskrit shunya.
+K: Which good idea do you resist, and what justified reason do you have for it?
+M: A strong answer finds the 0 that can be turned into a 6.
+T: Trace one everyday word or dish back over at least three languages.
+S: The Arabic numeral system, MacTutor | https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_numerals/
+S: The Hindu-Arabic Numerals, David Eugene Smith and Louis Karpinski, 1911 | https://www.gutenberg.org/ebooks/22599
+S: Fibonacci | https://en.wikipedia.org/wiki/Fibonacci
+
+## cubic | The oath, the poet and the impossible number | well
+G: Learn how something useful came out of a calculation with something that did not exist.
+I: Omar Khayyam is famous for verses about wine. In his lifetime, around 1070, he was known as a mathematician. He was the first to treat **all types of cubic equations** and solve them by letting curves intersect, a circle and a parabola for example. By calculation alone he did not manage it, and he wrote that perhaps someone coming after him would.
+I: That happened in Italy more than four hundred years later. Scholars there challenged one another to public duels with problems, and whoever had a method kept it secret. Tartaglia, whose name means "the stammerer" because a soldier had slashed his face when he was a child, had one. In 1539 Cardano wrested it from him by **an oath on the Gospels** never to publish it. Then Cardano found out that someone else had had it before Tartaglia. In 1545 he published it, with the names of both. Tartaglia hated him for the rest of his life.
+I: In the formula something strange sometimes turned up: the root of a negative number. There is no such number. Bombelli calculated with it in 1572 all the same, as if there were, and at the end the impossible parts **cancelled out**, and there stood a perfectly ordinary, correct answer. One had walked over a bridge that is not there. Today no one could build a radio without these numbers.
+E: An actor plays a grief that he does not have, and people in the audience weep over a real one.
+O: Did Cardano break his word? He had promised not to publish Tartaglia's discovery. He published that of del Ferro, who was dead, and Tartaglia's name was there too. A lawyer would acquit him. Tartaglia would not.
+L: Well supported. The wording of the oath comes from Tartaglia, who was an interested party.
+Q: How did Khayyam solve cubic equations?
++ By letting curves intersect and reading off the point
+- By trying out one number after another until one fits
+- By turning them into verses that one can remember well
+Y: Geometry could do what calculation could not yet do.
+Q: What was astonishing about Bombelli's calculation?
++ Impossible numbers in the middle led to a right answer
+- Impossible numbers at the end led to a wrong answer
+- Impossible numbers at the start led to no answer at all
+Y: Whether something "exists" and whether it is good for something are two questions.
+Q: With what argument did Cardano publish in spite of the oath?
++ Someone else had already had the solution before Tartaglia
+- An oath on the Gospels does not count among scholars at all
+- Tartaglia had meanwhile died and so could not object to it
+Y: Judge for yourself whether that is an argument or an excuse.
+K: Which promise have you kept to the letter and broken in meaning?
+M: A strong answer describes it from the point of view of the other person.
+T: Look for a "fiction" on which something real rests: money, a border, a company. What happens if everyone stops calculating with it?
+S: Omar Khayyam, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/
+S: Girolamo Cardano, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/
+
+## infinite-sums | Kerala, Cambridge, Hanover | mixed
+G: Look at one of the greatest discoveries, and at who gets the credit for it.
+I: In the south of India, around 1400, Madhava found that one can put a circle together out of infinitely many simple fractions: a quarter of pi is 1 minus a third plus a fifth minus a seventh, and so on without end. He added a correction, so that one gets close faster, and had pi **right to eleven places**. His own writings on this are lost. We know it from pupils of his pupils, who name him.
+I: In Europe this series was found around 1670 by Gregory and Leibniz, and with it a general instrument: calculus. Newton had his version first, in 1665 and 1666, and told hardly anyone. Leibniz found his own ten years later and published it first, in 1684. Then came one of the ugliest quarrels in science. In 1712 the Royal Society published an investigation that found for Newton. President of the Royal Society: **Isaac Newton**. Leibniz had not been heard.
+I: Today it is clear that both found it independently. The English stuck to Newton's clumsy notation out of loyalty, and for a century they fell behind. You write Leibniz's dx to this day. The quarrel did more harm to the winner.
+E: Two people in your team have the same idea in the same week. One tells everyone, the other tells you in confidence. Who had it?
+O: Did Jesuits bring the Indian results to Europe? One would like it to be so. No document has been found so far that shows it. One may leave the question open. One may not say "stolen". On the other hand, whoever leaves Kerala out of the story altogether is telling it wrong.
+L: Mixed. Madhava's series and Newton's committee are well documented. A route from Kerala to Europe is not.
+Q: How do we know of Madhava's discovery?
++ Later scholars of his school described it and named him
+- A traveler from Italy copied down the original in his house
+- His own manuscript is kept in the library at Cambridge
+Y: Teachers and pupils over many generations. A chain of names is a kind of footnote.
+Q: What was wrong with the investigation of 1712?
++ Newton was in effect a judge in his own case
+- Leibniz had bribed several of the members
+- The members knew nothing about mathematics
+Y: The report was anonymous. Later it came out that Newton had written much of it himself.
+Q: What is the state of knowledge about a route from India to Europe?
++ It is possible, but so far no evidence of it has been found
+- It is proved by the letters of several Jesuits in Cochin
+- It is ruled out, for there was no trade between the two
+Y: Three possible answers, and only one says exactly what is known.
+K: For which idea of yours do you want credit, and who gave you the half of it?
+M: A strong answer names at least two people by name.
+T: Add up on a calculator: 4 times (1 minus 1/3 plus 1/5 minus 1/7 plus 1/9). How far are you from 3.14159? Then you will understand why Madhava wanted a correction.
+S: Madhava, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/
+S: The dispute between Leibniz and Newton | https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy
+
+## parallels | Out of nothing a new world | well
+G: Learn what happens when one doubts the most obvious thing.
+I: Euclid's fifth assumption says, in simple words: through a point next to a line there is **exactly one** parallel. It is plausible, but it is longer and more complicated than the others. For two thousand years people tried to derive it from the others, so that one would not have to assume it. Ibn al-Haytham tried, Khayyam tried, the Jesuit Saccheri tried. All of them smuggled it in again somewhere without noticing.
+I: The Hungarian Farkas Bolyai had worn himself out on it. He implored his son: leave it alone, I know this path to the end, it has extinguished all light and all joy in my life. The son, János, an officer and a duelist, did not leave it alone. He turned the matter around: what if there are **several** parallels? No contradiction came. In 1823 he wrote to his father: "Out of nothing I have created a strange new universe."
+I: The father sent it to his old friend Gauss, the greatest mathematician of the time. Gauss answered: I cannot praise it, for that would be to praise myself, I have been thinking the same for thirty years. He had kept silent, for fear of the outcry. János never got over it. In Kazan Lobachevsky had meanwhile found the same. And in 1915 Einstein needed a space that is **curved**. Which geometry holds is a question to nature.
+E: On a globe two people start out from the equator, both straight north, exactly parallel. At the pole they bump into each other. Neither of them has turned.
+O: One could say: Euclid was refuted. He was not. His theorems hold under his assumptions, as they always did. What fell was the belief that they were the only possible ones. Kant had built upon it, and Kantians still argue about how badly he was hit.
+L: Well supported. The letters are preserved. The wording varies a little in translation.
+Q: Why did all attempts to derive the fifth assumption fail?
++ It does not follow from the others, and one may also deny it
+- It follows from the others, but the proof is much too long
+- It had been wrongly copied in the Middle Ages by the monks
+Y: Two thousand years of failure were a result. No one read it as such.
+Q: What did János Bolyai do differently?
++ He denied the assumption and looked at what came of it
+- He asked Gauss for advice before he started to work on it
+- He measured the angles of large triangles in the mountains
+Y: Hold this next to your own dead ends: perhaps the question is the wrong way round.
+Q: What does the episode with Gauss show?
++ Silence out of caution can cost someone else a great deal
+- Praise from a famous person is worth more than the work
+- Two people never have the same thought independently
+Y: Three people found it at almost the same time. The time was ripe, and only one of them had been afraid to say so.
+K: What do you take for the only possibility because you have never tried to deny it?
+M: A strong answer denies it for once and describes the world in which it does not hold, without mocking it.
+T: Take an assumption about your week, "in the evening I am too tired". For three days act as if it were false. Write down what comes of it.
+S: Non-Euclidean geometry, MacTutor | https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/
+S: János Bolyai | https://en.wikipedia.org/wiki/J%C3%A1nos_Bolyai
+
+## cantor | Some infinities are larger | well
+G: Understand a proof that made even its discoverer dizzy.
+I: Are there as many even numbers as whole numbers? There are only half as many, says common sense. Pair them up: 1 with 2, 2 with 4, 3 with 6. No one is left over. So there are **the same number**. With infinite sets a part may be as large as the whole. Galileo saw this and concluded that one should not compare infinities.
+I: Georg Cantor did compare. In 1891 he found the shortest proof. Suppose someone gives you a list of **all** decimal numbers between 0 and 1. You make a new one: in the first place something different from the first number, in the second place something different from the second, and so on. Your number is not on the list, for it differs from each one in one place. So no list can be complete. There are more points on a line than there are counting numbers. Infinity comes in sizes.
+I: Leopold Kronecker, powerful in Berlin, did what he could to prevent him, and is said to have called him a corrupter of youth. Cantor fell ill again and again, with severe depressions, and died in 1918 in a clinic, half starved during the war. Hilbert said: from the paradise that Cantor has created for us **no one shall expel us**.
+E: A hotel with infinitely many rooms, all of them full. A guest comes. Everyone moves up by one room, and room 1 is free. Now a bus comes with infinitely many guests. Try it.
+O: One should not say that infinity or Kronecker made him ill. He probably had a bipolar disorder, and it would have come without mathematics. The "mad genius" is a story that we like to tell, and it helps nobody who is ill. The other objection is one of substance: some mathematicians still accept only what one can construct.
+L: Well supported. The proof is accepted, the biography documented. The diagnosis made from a distance is a guess.
+Q: Why are there as many even numbers as whole numbers?
++ One can pair them off so that nobody is left over
+- One can count them, and arrives at the same number
+- One can halve them, and nothing at all is changed
+Y: Pairing instead of counting: that is the whole trick.
+Q: How does one show that no list contains all the decimal numbers?
++ One builds a number that differs from each one on the list
+- One shows that the paper would not be enough for the list
+- One finds a number that has infinitely many decimal places
+Y: Gödel and Turing later used the same trick, the diagonal.
+Q: What is wrong with the story of the mad genius?
++ It makes an illness into an explanation for a discovery
+- It makes a discovery smaller than it was in actual fact
+- It makes Kronecker better than he is said to have been
+Y: Illness hindered his work. It did not bring it about.
+K: What did you give up on because common sense said "that cannot be"?
+M: A strong answer separates "impossible", "unusual" and "unpleasant to others".
+T: Solve the matter of the hotel and the infinite bus. A hint: what do you do with the odd room numbers?
+S: Georg Cantor | https://en.wikipedia.org/wiki/Georg_Cantor
+
+## shut-out | Those who came in through the window | well
+G: See how much has been lost because someone was standing at the door.
+I: Paris, 1790s. Sophie Germain's parents take away her candle, her fire and her clothes so that she will stop studying at night. She works wrapped in blankets. Women may not attend the new university. She sends in her work as **Monsieur Le Blanc**, and writes to Gauss under that name. When he learns who she is, he answers that a woman who overcomes such obstacles must have the noblest courage and quite extraordinary talents.
+I: Göttingen, 1915. Emmy Noether is invited by Hilbert. The professors do not want to let a woman teach. Hilbert is said to have replied that the university is not a bathhouse. For four years her lectures are announced **under his name**. In 1918 she shows that behind every law of conservation in physics there is a symmetry. In 1933 she is dismissed because she is Jewish, and two years later she dies in America.
+I: Madras, 1913. A clerk in the port office, Srinivasa Ramanujan, without a degree, writes to three professors in England. Two do not take him seriously. Hardy reads the pages with Littlewood for an evening and decides: these must be true, for no one would have the imagination to invent them. Five years in England, ill and lonely, dead at **thirty-two**. And no one knows how many letters like this were thrown away.
+E: At work someone makes a suggestion. Nobody says anything. Ten minutes later someone else says the same, and everyone nods. You were there.
+O: "Talent will always win through" is contradicted by these stories only apparently: all three did win through. That is just the trap. We only know the ones who found a window. Compare the story of the bombers that did not come back.
+L: Well supported. Hilbert's words about the bathhouse are passed on in different versions.
+Q: What do the three stories have in common?
++ Someone on the inside read them before he judged them
+- Someone on the inside gave them the money for a university
+- Someone on the inside took their results for himself
+Y: Gauss, Hilbert, Hardy. The person who opens the window belongs in the story too.
+Q: What does Noether's theorem say, in short?
++ To every conservation law there belongs a symmetry
+- To every symmetry there belongs a beautiful proof
+- To every particle there belongs an opposite particle
+Y: That energy is conserved is linked to the laws being the same tomorrow as today.
+Q: What is the mistake in "they made it, so it is possible"?
++ One does not see those who failed at the same door
+- One does not see that the three were not really good
+- One does not see that conditions were better then
+Y: Survivorship bias. The list of the known is not the list of the able.
+K: From whom do you expect nothing before you have read what they wrote?
+M: A strong answer names a group or a sign, spelling mistakes for example, and a case in which it was wrong.
+T: This week read something carefully that comes from somebody who does not have the right title for it.
+S: Sophie Germain, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Germain/
+S: Emmy Noether | https://en.wikipedia.org/wiki/Emmy_Noether
+S: Srinivasa Ramanujan | https://en.wikipedia.org/wiki/Srinivasa_Ramanujan
+
+## found-or-made | Found or made? | philosophical
+G: Ask what this whole story was about.
+I: Two answers. **Found**: the primes were infinite in number before there were people. Whoever proves something arrives in a country that is already there. This is what Plato thought, and it is how most mathematicians feel on weekdays. **Made**: numbers are a tool, like chess or money. We made up the rules, and then we are surprised by what follows from them.
+I: Look back at the path. Base sixty was made. The zero as a number, was that made or found? The diagonal forced itself on people who did not want it. The parallels could be had this way or that. Three people arrived at the same strange geometry at the same time, which speaks for a country. Red and black rods speak for a tool.
+I: And who is doing it? In 1976 the four-color theorem was proved with 1,200 hours of computer time. No human being could check it by reading. Is it a proof if **no one understands it**? The mathematician William Thurston said that what we want is not a collection of answers but understanding. Computers now prove a good deal by themselves. The question gets more urgent.
+E: Children in the schoolyard invent a game with three rules. The next day they discover that whoever starts always wins. They invented the rules. Did they invent that too?
+O: Perhaps the choice is a bad one. One may set up the rules freely and still not decide what follows. And one sets them up in such a way that they fit the world, bread, stars, debts. Then mathematics would be neither a country nor a game, but something that has grown between us and the world.
+L: Philosophical. The question has been open for 2,400 years, and work goes on very well without an answer.
+Q: What speaks for "found"?
++ Several people come upon the same strange thing independently
+- Several people have to agree before a theorem is taken as true
+- Several people used different signs for the very same numbers
+Y: Bolyai, Lobachevsky and Gauss. Newton and Leibniz.
+Q: What speaks for "made"?
++ One can choose other assumptions and get another geometry
+- One can prove a theorem only when one has understood it
+- One can use mathematics to predict eclipses quite precisely
+Y: With the parallels one had the choice. With the primes one does not seem to.
+Q: What is the problem with the proof of 1976?
++ No human being could go through all of it and check it
+- No human being was interested in the result any longer
+- No human being had posed the question before this time
+Y: Knowing that and understanding why have come apart here.
+K: Is something true if you can use it without understanding it?
+M: A strong answer brings in an example from your own work and stays with it.
+T: Invent a game with three rules and play it with someone. Find something out about it that you had not put in.
+S: Philosophy of Mathematics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/philosophy-mathematics/
+S: The four colour theorem, MacTutor | https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/
+C: poincare-creation hardy-apology

@@ -1,0 +1,112 @@
+@ meno-square
+B: Meno is a rich young man from Thessaly, on a visit to Athens with many servants. He wants to know from Socrates whether virtue can be taught. After an hour he no longer knows what virtue is, and gets annoyed. He compares Socrates with a torpedo fish, an electric ray that numbs everyone who touches it. Then he brings up a clever trap: how can one look for what one does not know? If one knows it, there is no need. If one does not, one would not recognize it.
+B: Socrates answers with a myth, the soul has seen everything already and only remembers, and then with a demonstration. He asks for a slave. The boy has no name in the text. He was born in the house, speaks Greek, and has never learned geometry. This is what you are reading.
+B: Plato wrote the dialogue around 385 BCE, shortly after he had founded his school. The real Meno was, according to Xenophon, a greedy traitor who died a wretched death in Persia. Plato's first readers knew this.
+W: Draw along. A square with sides of two feet, area four. We want one of eight. **First answer**: double side. That gives sixteen. **Second answer**: three feet. That gives nine. **Then nothing**: I do not know. Then Socrates draws the diagonals, and the square on the diagonal has eight.
+W: The number that the boy is looking for is the root of eight. There is no fraction for it. Socrates says: if you would rather not reckon, show me the line. That is a hint from Plato to anyone who knows the subject. **One can show what one cannot say.** The lesson on the diagonal belongs here.
+W: Watch what Socrates says to Meno in between. The scene is played for him. He is sitting there with his irritation and is being shown that being at a loss is not an insult but progress. A slave manages in ten minutes what the gentleman refused to do.
+P: BOY: Clearly, Socrates, it will be double. || "Clearly" is the most dangerous word in the scene. Most adults give the same answer.
+P: Three feet. || The second mistake is a better one than the first. He has understood that the answer lies in between. Good errors come closer.
+P: Indeed, Socrates, I do not know. || The turning point. In Greek he even swears by Zeus. Read it as a success.
+P: now he has a difficulty, and neither knows nor fancies that he knows || The two are separated: not knowing, and not even believing that one knows. The first alone is harmless. The second makes one deaf.
+P: But do you suppose that he would ever have enquired into or learned what he fancied that he knew || This is Plato's theory of learning in one sentence. It is also why every lesson here asks you a question first.
+P: these notions have just been stirred up in him, as in a dream; but if he were frequently asked the same questions, in different forms, he would know as well as any one at last || Repetition, spread out, and in changed form. Psychology established the same thing twenty-three centuries later, with tables.
+P: Some things I have said of which I am not altogether confident. || He takes back the myth about the soul, at least by half. What he stands by is something practical.
+P: we shall be better and braver and less helpless if we think that we ought to enquire || His reason for not giving up is not a proof but a comparison of two lives. William James would argue like this.
+D: Does Socrates really teach nothing? Read the questions again. "Does not this line, reaching from corner to corner, bisect each of these spaces?" He draws the solution, and the boy says yes. Many readers find this cheating. Others answer: no one can force the boy to **see** it. A yes that one understands cannot be given to anyone.
+D: What does it prove? Plato says: the knowledge was in the soul before birth. Leibniz took from it that there is something inborn in the mind. An empiricist says: the boy can count, compare and see, and has learned that in this life. All three are describing the same scene.
+D: And the boy? He is called over, used, and sent away again. Nobody asks whether someone who can understand geometry ought to be owned by someone. Plato puts the point before our eyes and does not say it. Whether he noticed it is one of the most uncomfortable questions about him.
+A: From this comes everything that calls itself the Socratic method, in law schools, in therapy and in seminars, often with rather more cruelty and rather less patience. The mathematician George Pólya and the educator Seymour Papert, whom you know from Minsky, thought about how one puts questions that do not give the answer away. In the 1950s the scene was called the first recorded lesson in history.
+R: At which question does Socrates give too much away? Write a better one.
+R: Where in your life are you at present at "double, clearly"?
+R: Tell the scene from the boy's point of view, on the evening of the same day.
+S: Plato's Ethics, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/plato-ethics/
+S: Meno | https://en.wikipedia.org/wiki/Meno
+S: Meno, Project Gutenberg | https://www.gutenberg.org/ebooks/1643
+
+@ archimedes-death
+B: In 212 BCE the Romans took Syracuse, the greatest Greek city in Sicily, after a siege of about two years. In the war against Hannibal the city had changed sides. Archimedes was about seventy-five years old then, a relative or friend of the late king Hiero, and had been put in charge of the machines on the walls.
+B: Plutarch tells of it three hundred years later, in the Life of the Roman general Marcellus. He was a Greek from a small town, a priest at Delphi, and at the same time a Roman citizen. He wrote his lives in pairs, a Greek next to a Roman, in order to form character. So he is not writing a history of science. **He wants to show what Marcellus was like**, a conqueror who weeps before he plunders.
+W: The text goes from the city to the man and from the man to his death. First the machines, almost comic: the Romans run when they see a rope. Then a portrait: someone who forgets to eat and draws circles in the oil on his skin. Then the drawn sword, in three versions.
+W: Archimedes is there in two shapes that do not quite fit. One moves a ship with one hand and lets it rain stones. The other despises all that as "sordid and ignoble". Read this passage with suspicion. The Method, the text found under the prayer book, shows a man who thought with levers and scales and enjoyed it. **The contempt for the hand is Plato's, and Plutarch was a Platonist.**
+P: began to think they were fighting with the gods || What one does not see through looks like magic. The effect is part of the weapon.
+P: must we give up fighting with this geometrical Briareus || Marcellus jokes about his own defeat. Briareus is a giant with a hundred arms. Plutarch likes him for this.
+P: repudiating as sordid and ignoble the whole trade of engineering || Ask who is speaking here. The whole history of how thinkers look down on makers is in this line.
+P: No amount of investigation of yours would succeed in attaining the proof, and yet, once seen, you immediately believe you would have discovered it || The best description there is of good explanation. Whoever understands forgets that it was hard.
+P: he used to trace geometrical figures in the ashes of the fire, and diagrams in the oil on his body || Obsession, described with love. Who cooked for him, Plutarch does not say. Servants dragged him to the bath.
+P: he declining to do before he had worked out his problem to a demonstration || The oldest picture of a person for whom something matters more than his life. It is impressive, and also a little terrible.
+P: thinking that he carried gold in a vessel, slew him || The third version is the most ordinary, and perhaps for that reason the most probable. A misunderstanding, greed, a dead man. No last word.
+P: Marcellus ever after regarded him that killed him as a murderer || The general mourns the one dead man whose name he knows. In the same days thousands were enslaved.
+D: Three versions: who is right? Plutarch does not decide, and that is honest. The famous sentence "Do not disturb my circles" is not in his text at all. It comes from a Latin author and was improved upon by later ones. The burning mirrors with which he is said to have set ships on fire are not here either. They turn up centuries later, and experiments speak against them.
+D: May a scholar build weapons? For Plutarch it is play that the king talked him into. After 1945 people read the passage differently. Someone who moves the world with a lever has something to do with what it falls on.
+A: Cicero, as an official in Sicily in 75 BCE, looked for the grave, found it overgrown with thorns, and recognized it by the sphere and the cylinder. The Syracusans no longer knew where it was. The picture is on the Fields Medal, the highest award in mathematics: Archimedes' head on one side, sphere and cylinder on the other. The mathematician Alfred North Whitehead wrote that no Roman ever lost his life because he was absorbed in contemplating a mathematical figure.
+R: For what would you say to a soldier: wait a moment?
+R: Rewrite the portrait without the contempt for the craft. What remains of the genius?
+R: Which of the three deaths would you have invented, and what for?
+S: Archimedes, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/
+S: Archimedes | https://en.wikipedia.org/wiki/Archimedes
+S: Plutarch's Lives, Project Gutenberg | https://www.gutenberg.org/ebooks/674
+
+@ khwarizmi-algebra
+B: Baghdad was about sixty years old at the time and one of the largest cities in the world. Paper had come from the east and was cheap. The caliph al-Mamun, who came to power in 813 after a civil war against his brother, paid translators, had the size of the earth measured, and favored a theology that placed reason high. In this circle Muhammad ibn Musa worked, called al-Khwarizmi after a region south of the Aral Sea.
+B: He wrote on the Indian numerals, on the stars, a geography, and this book, whose title is something like "the short book on completing and balancing". Almost nothing is known about his life. There is no portrait. The one on stamps is invented.
+B: This translation was made by Frederic Rosen, a German scholar of Oriental languages, in London in 1831, when he was in his mid-twenties. A "dirhem" is a silver coin and also stands simply for a unit. "Root" means the unknown, "square" its square, "quadrate" and "quadrangle" the drawn figures.
+W: You have three pieces. First **the preface**: what kinds of scholars there are and why he is writing. Then **an equation twice over**: once as a recipe, once as a drawing. Then **a legacy**, from the second half of the book.
+W: Draw the second piece along with him, or it remains gray. A square of unknown size, call it A B. On two sides a strip five wide. The corner is missing. How big is it? Five by five. The point at which you put in the corner is the "completion".
+W: There is not one symbol in it, no x, no plus. Everything is said. That is laborious, and it has an advantage: at every step you know what you are doing. In the legacy the unknown is simply called "thing", in Arabic shay. In Italy it became cosa, and for a while in English algebra was called the "cossic art".
+P: Some applied themselves to obtain information which was not known before them, and left it to posterity || Three kinds of scholar: those who find something, those who explain it, those who correct mistakes. He ranks himself, without saying so, in the second.
+P: corrected the faults of their fellow-labourers, without arrogance towards them, or taking pride in what they did themselves || A code of conduct for criticism, twelve hundred years old. Hang it over your desk.
+P: confining it to what is easiest and most useful in arithmetic, such as men constantly require in cases of inheritance, legacies, partition, law-suits, and trade || Compare Plutarch's Archimedes, who found usefulness sordid. Here it is the reason for writing.
+P: you halve the number of the roots, which in the present instance yields five || Why halve? The recipe does not tell you. The drawing does. That is the difference between obeying and understanding.
+P: there wants only a square of five multiplied by five || The whole trick. Something is missing, and one can calculate how much.
+P: You call the sum which is taken out of the debt thing. || One gives the unknown a name and then treats it as if one knew it. This step is the real invention of algebra. It works in other matters too.
+P: The portion of each of them is three dirhems and one-third plus one-third of thing. || The thing is 5. The son who owed 10 keeps 5 as his share and gets the rest forgiven. The stranger gets 5, and the brother gets 5.
+D: Was algebra invented here? If one means solving equations, no. If one means a **theory** of equations, sorted and with reasons, then many historians say yes. Others point to Diophantus, who already used abbreviations. The quarrel about fathers usually says more about the children.
+D: Did he know Euclid? The drawings look Greek, but he never mentions him, although Euclid was being translated in the same house. Some see in the drawings an older tradition from Babylon, where people also solved things by cutting and moving areas. The historian Jens Høyrup has made this probable.
+D: The Islamic law of inheritance, in which a daughter as a rule receives half of what a son does, is taken for granted here. The mathematics serves an order and does not question it. That is the case with most mathematics.
+A: In the twelfth century Robert of Chester and Gerard of Cremona translated the book into Latin in Spain, a land in which Muslims, Jews and Christians were at work side by side. His name became algorismus, calculating with the new numerals, and at last algorithm. In Spain a bonesetter was called an algebrista. In Don Quixote someone sends for one.
+R: Solve with scissors: a square and eight roots make 33. How long is the side?
+R: Which unknown in your life could you call "thing" and calculate with for the time being?
+R: Which kind of scholar does he not mention?
+S: Al-Khwarizmi | https://en.wikipedia.org/wiki/Al-Khwarizmi
+S: Al-Khwarizmi, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/
+
+@ poincare-creation
+B: Henri Poincaré, born in Nancy in 1854, was perhaps the last person who had an overview of all of mathematics. He founded topology, came upon what is called chaos today while working on the paths of the planets, and got close to the theory of relativity. He was short-sighted and clumsy, drew so badly that he almost failed the entrance examination, and he could not add up without mistakes, as he admits here himself.
+B: In 1908 he gave this talk to psychologists in Paris. A few years earlier a journal had sent a questionnaire to mathematicians: how do you work, at what time, do you dream of solutions? Poincaré took the matter further by telling what had happened to him in 1880, when he was twenty-six.
+W: The text has **a report** and **a theory**. Keep them apart. The report: four sudden ideas, on a night with coffee, on the step of a bus, on the cliffs, on a boulevard. You do not need to understand the names of the functions, and he says so himself. The theory: in the unconscious ideas knock against one another, and only the beautiful ones reach the surface.
+W: The pattern is the same each time. Long and apparently useless work. Then a break with something quite different. Then the idea, brief and with complete certainty. Then work again, the checking. **Anyone who only remembers the bus has misunderstood the text.** He says expressly that the ideas never come without the days of wasted effort before them.
+W: The last picture is the best. Ideas hang on the wall like hooked atoms. Work takes them off the hook. Even when one stops, they go on dancing for a while.
+P: I am absolutely incapable even of adding without mistakes || Say this to everyone who thinks that mathematics is calculating.
+P: Invention is discernment, choice. || Making combinations is easy, a machine can do it. The art lies in not making the useless ones. Compare the picture of evolution, or a good editor.
+P: tried a great number of combinations and reached no results || Two weeks, an hour or two every day. That is the price that is left out when people tell the story.
+P: At the moment when I put my foot on the step the idea came to me || One of the most famous sentences about thinking. Notice that he then goes on chatting. He does not write it down.
+P: These sudden inspirations (and the examples already cited sufficiently prove this) never happen except after some days of voluntary effort which has appeared absolutely fruitless || Underline it. For someone who has got into the habit of waiting for an idea, this is the whole text.
+P: often this feeling deceives us without being any the less vivid || Certainty is a feeling and not a proof. It feels the same when one is wrong, above all at night in bed.
+P: The useful combinations are precisely the most beautiful || Bold. He turns beauty into a sieve. Physicists still quarrel over whether this led them well.
+P: They flash in every direction through the space (I was about to say the room) where they are enclosed, as would, for example, a swarm of gnats || Agents, as Minsky would have said. Here, too, there is no one in charge.
+D: Is it true? Experiments on incubation find on average a small gain from a break, more with tasks that ask for many ideas. But they have a simpler explanation as well: in the break one forgets the wrong track. Then nobody is working in the background at all, and one only comes back fresher. Poincaré knows this explanation and considers it less likely.
+D: It is a memory, almost thirty years later. We remember the bus because it was striking, and not the three hundred bus rides without an idea. Compare the lessons on base rates and on memory.
+D: And there is a social question. Who has two weeks for fruitless hours, and then a trip with the mining school, and a servant at home? Sophie Germain worked wrapped in blankets.
+A: In 1926 Graham Wallas made four steps out of it: preparation, incubation, illumination, verification. They are in nearly every book on creativity. In 1945 the mathematician Jacques Hadamard went on asking and got a letter back from Einstein, who wrote that words play hardly any part in his thinking. The surrealists, too, invoked the unconscious, and left out the checking.
+R: What are you working on at present in such a way that atoms are coming off the wall?
+R: When did certainty deceive you? How did it differ from the genuine kind, if it did?
+R: Plan it: three evenings of an hour each on a problem that is too hard. Then a day off. Write down what comes, and check it.
+S: Henri Poincaré, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Poincare/
+S: The Foundations of Science, Project Gutenberg | https://www.gutenberg.org/ebooks/39713
+
+@ hardy-apology
+B: G. H. Hardy, born in 1877, was the most important pure mathematician in England of his time, an atheist, a pacifist, a lover of cricket, and so shy of his own image that he had the mirrors covered in hotel rooms. In 1913 he had opened Ramanujan's letter. He called their collaboration the one romantic incident in his life.
+B: In 1939 he had a heart attack. He noticed that his creative power had gone. In 1940, while bombs were falling on England, he wrote these short chapters. "Apology" is meant as in Plato: a defense in court.
+W: It begins with a blow: it is a melancholy experience for a professional mathematician to find himself writing **about** mathematics. Whoever explains is no longer making anything. After that come 29 short chapters, some of half a page.
+W: His case: a mathematician, like a painter or a poet, is a maker of patterns. The patterns must be **beautiful**. There is no permanent place in the world for ugly mathematics. As evidence he brings two proofs, and you know both of them: that there are infinitely many primes, and that the root of two is not a fraction. He takes them because they are as fresh and significant as when they were discovered.
+W: Later editions have a foreword by C. P. Snow, almost as long as the book. Read it afterward. It tells of the end: of the friend who sat by his bed and read him cricket scores.
+D: Hardy says that nothing he had ever done was of any practical use, and he was glad of it. The irony has often been told: his field, the theory of numbers, protects every payment on the internet today. In genetics there is a law that is named after him. His hope that number theory and relativity would never serve war did not come true either.
+D: Is it true that mathematics is a young man's game, as he writes? He names those who died young or stopped early. The statistics show a less clear picture, and many have done great work after fifty. It may be that Hardy was describing his own despair and took it for a law.
+D: He has little regard for explaining, criticism, appreciation, "work for second-rate minds". You are reading a course that consists of nothing else. Argue with him.
+A: The book has brought people into mathematics and frightened others away from it. Graham Greene thought it, along with the notebooks of Henry James, the best account of what it is like to be a creative artist. Those who love it usually do not love it for its arguments but for the voice: a man who does not deceive himself in the evening.
+R: Would your work be worth doing if no one ever profited by it?
+R: Is there an "ugly" truth in your field that you have been avoiding?
+R: What would you defend, as in court, in ten sentences?
+S: A Mathematician's Apology | https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology
+S: G. H. Hardy, MacTutor | https://mathshistory.st-andrews.ac.uk/Biographies/Hardy/
