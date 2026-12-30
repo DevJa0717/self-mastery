@@ -1,0 +1,155 @@
+@ siduri
+B: The Epic of Gilgamesh was not written at one sitting. Sumerian poems about the king of Uruk are the oldest layer. About the 18th century BCE somebody made a continuous story of them in Akkadian. Centuries later a scholar named Sin-leqi-unninni arranged the version in twelve tablets that most translations follow today. The passage you have here stands **only** in the old version, on a broken tablet that a dealer sold in two pieces to two museums.
+B: What has happened before: Gilgamesh was a bad king, too strong and with too much time. The gods made him an equal, Enkidu, and the two became friends. They killed a monster and insulted a goddess. Enkidu had to die for it, slowly, in a bed. Gilgamesh would not let him be buried until a worm fell out of his nose. Since then he has been walking through the steppe.
+W: The speech has two halves with a hinge. The first five lines take something away: you will not find it, for the gods have divided things up, death for you, life for us. The rest gives something. The hinge is left unsaid, and you must supply it: **because** it is so, live like this.
+W: Listen to the verbs. All of them are orders, and all of them name something that one can do before evening. None says "be happy". It says: wash your hair. She treats a despairing man like a sick one, and begins with the body.
+W: The order is not chance. First the belly, then clothes and water, then the child, then the wife. It goes from the inside to the outside, from himself to the others. The last thing is not that he should enjoy the wife, but that the wife should be glad.
+P: The life that thou seekest, thou wilt not find || No argument, no comfort. She says at the start what the whole epic needs eleven tablets for.
+P: Life they kept in their power || The gods are not evil here. They have kept the better share, as strong people do. The complaint is there, but it is not made into a rebellion.
+P: Let thy clothes be clean, / Wash thy head and pour water over thee || He is wearing skins and has not washed since the funeral. In Mesopotamia, dirt and torn clothes belonged to mourning. She is telling him: the mourning may end.
+P: Care for the little one who takes hold of thy hand || The loveliest line. In the whole epic there is no child of his. She speaks of something that he has not noticed, or does not have.
+D: Is this hedonism? Many have read it so, as the first "seize the day" in literature. Andrew George, who edited the text, disagrees: the speech says that a man should be content with what has been allotted to him. In that case it is advice about modesty, not about pleasure.
+D: Why was it left out later? We do not know. One possibility is that Sin-leqi-unninni wanted to save the wisdom for the end and give it to Utnapishtim, the man who survived the flood. Another scholar, Tzvi Abusch, reconstructs an older form of the scene in which the hero wanted to stay with her, and she sent him away. That is a reconstruction.
+D: The translation is from 1920, and "Sabitum", as they call her, is simply the word for alewife. "Jollification" is not Babylonian. Compare a modern translation, such as the one by Andrew George or the one by Sophus Helle.
+A: The Book of Ecclesiastes, chapter 9, gives advice in nearly the same order: eat your bread with joy, let your garments always be white, let oil not be lacking on your head, live with the wife whom you love. Many scholars think that there is a connection, directly or through a common tradition of wisdom. The path on poetry has a lesson on Ecclesiastes, under the word hevel.
+A: The epic was lost for about two thousand years. It was George Smith, a former engraver of banknotes, who read the story of the flood on a clay tablet in the British Museum in 1872.
+R: What would you add to her list? What would you take out?
+R: To whom could you say these lines, and to whom not? What makes the difference?
+R: Read Ecclesiastes 9:7 to 10 next to it. Which of the two is darker?
+S: Siduri | https://en.wikipedia.org/wiki/Siduri
+S: An Old Babylonian Version of the Gilgamesh Epic | https://www.gutenberg.org/ebooks/11000
+
+@ pascal-diversion
+B: Pascal died in 1662 and left bundles of notes, some of them sewn together with thread, for a defense of Christianity. His family published a selection as Pensées, "thoughts". So you are reading a workshop and not a finished book. That is why it is uneven, and also why it is so alive: he is thinking while he writes.
+B: He knew what he was talking about. In his twenties he moved in Paris society, with gamblers who asked him about the odds. In the night of November 23, 1654, he had a religious experience, of which he wrote a note that he carried sewn into his coat until his death. From then on he saw his earlier life as what he describes here.
+W: The passage moves in turns. First he claims that he has found the one cause of all unhappiness: we cannot stay in our room. Then he takes a step back, and gives the reason for the cause: in the quiet room we see our condition. Then he defends the hunters against the philosophers. **Each step corrects the one before.** Whoever quotes only the first sentence has not read him.
+W: He works with thought experiments. Give the player his winnings every morning, on condition that he does not play. Then take away the stake and let him play for nothing. Neither works. So it is neither the money nor the game. It has to be both, with a deception in between. This is how an experimenter thinks: he varies one thing at a time.
+W: The king is the test case. If anyone has everything, he does. So if he too must be entertained without a break, then the cause is not that something is lacking.
+P: all the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber || The famous sentence. Notice that it stands at the beginning, and is only what he thought at first.
+P: The hare in itself would not screen us from the sight of death and calamities; but the chase which turns away our attention from these, does screen us || The word is "screen". It could not be more modern.
+P: the evil is that they seek it as if the possession of the objects of their quest would make them really happy || Here he acquits the distraction, and condemns the illusion. Make a mark at this place.
+P: they are only seeking excitement || They think that they are looking for rest. This is a claim about self-deception, and it can be tested: watch what you do with the first free day.
+P: others sweat in their own rooms to show to the learned that they have solved a problem in algebra, which no one had hitherto been able to solve || That is himself. He had done just this, and in 1658 he did it again, with a prize question on the cycloid.
+P: Without amusement there is no joy; with amusement there is no sadness || Almost too smooth. Is it true? Look for a counterexample from your own life.
+D: Voltaire answered him in 1734: man is made for action, as fire tends upward and stones downward. Not to be busy and not to exist are the same thing for him. What Pascal takes to be a sign of misery is for Voltaire our instrument of happiness. This is a genuine disagreement, and it cannot be decided by quotations.
+D: Others say that Pascal knows only two states, distraction and despair. Montaigne, whom he read with admiration and annoyance, sat in his tower and was content in his own company. Buddhist and Stoic teachers would add that sitting still can be learned, and that what is unbearable in the first ten minutes need not stay so.
+D: The experiment from 2014 with the electric shocks is often presented as proof that he was right. What it shows is that many people do not like to sit with nothing to do for a few minutes in a laboratory. Why they do not like it, it does not show.
+A: Kierkegaard, Nietzsche, Heidegger and Camus have all worked on this passage. T. S. Eliot wrote an introduction to the translation that you are reading here. In the debate about the telephone in our pocket it is quoted almost daily, mostly in one sentence.
+R: Cross out everything religious. Does the argument still stand? What does it lack?
+R: Which of your activities would survive the test with the gift?
+R: Take Voltaire's side for a quarter of an hour and answer Pascal's best paragraph.
+S: Blaise Pascal, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/pascal/
+S: Pascal's Pensées | https://www.gutenberg.org/ebooks/18269
+
+@ leopardi-nature
+B: Leopardi grew up in Recanati, a small town in the Papal States, as the eldest son of a count with a large library and little money. As a boy he taught himself Greek and Hebrew. He himself later spoke of seven years of mad and desperate study. When he was grown, his back was bent and his eyes were ruined. He wanted to get out, and for a long time was not able to.
+B: In 1824, at twenty-five, he hardly wrote poems any more. Instead he wrote a book of small prose pieces, the Operette morali, in which mummies, sprites, almanac sellers and the planets talk to one another. He took the form from the Greek mocker Lucian. Under the jokes there is a complete philosophy.
+B: The idea for the Icelander seems to have come from his reading of Voltaire, who mentions the hard life of that people between ice and volcano. Leopardi thought: a man from there would be the ideal complainant.
+W: The composition is a trick. The complaint is long, detailed and human. It goes through climate, storm, animals, disease, old age. The answer is short and cold. This **difference in length** says more than the words. Read Nature's reply immediately after the last sentence of the complaint, aloud.
+W: Then comes the parable of the guest. Now the Icelander is really good. He grants that the house was not built for him. But he was invited. Whoever puts a being into the world that can suffer has a duty. Nature answers with the cycle: making and destroying keep the world going.
+W: The last question is the best one in the piece, and it stays without an answer: for whom is this good? At this moment the lions arrive. In the second ending the man becomes a mummy and stands in a museum in Europe. So he has at last come to rest, and somebody is looking at him.
+P: I despaired of happiness, which I regarded as a thing withheld from our race, and my only aim was to shield myself from suffering || He is a modest man. He does not ask for pleasure. That is what makes the case against Nature strong: even the smallest claim is not met.
+P: you ordain that nothing should be more opposed to physical health and strength || That we long for pleasure and are ruined by it is for Leopardi the central contradiction in how we are built.
+P: Thinkest thou then that the world was made for thee || A blow against thousands of years of philosophy and religion, in the tone of a woman who is interrupted at work.
+P: if I by chance exterminated your species, I should not know it || Compare with the end of The Stranger, where Meursault speaks of the gentle indifference of the world. For him it is a comfort. Here it is not.
+P: why am I here at all? Did I ask to come into the world || Children say this to their parents when they are angry. It is hard to refute.
+P: For whose pleasure and service is this wretched life of the world maintained, by the suffering and death of all the beings which compose it || The question of all questions about suffering, asked without God. No philosopher, he says, has yet satisfied him on this point.
+D: Is he simply a sick man making his illness into a worldview? He heard this in his lifetime and it made him furious. In a letter of 1832 he asked that people should refute his observations and reasoning rather than blame his illnesses. He is right about the logic. Where a thought comes from does not decide whether it is true.
+D: Earlier he had seen nature as a kind mother, from whom reason had cut us off. In this dialogue he turns it round, and nature herself is the source of the evil. Italian critics speak of his historical and his cosmic pessimism. How clean this break is remains under discussion.
+D: One can object that he adds up only one column. The Icelander counts every pain and declares that days without pleasure do not count as good ones. Is that a finding or a decision?
+A: Schopenhauer read him late and with enthusiasm, and wrote that no one had treated the subject so thoroughly. Nietzsche counted him among the masters of prose. In Italy every pupil knows him. In his last great poem, Broom, a small plant blooms on the slope of Vesuvius, which will one day bury it. There he draws the conclusion that this dialogue lacks: people should stop accusing one another, and stand together against the common enemy.
+R: Who wins the argument, up to the moment when the lions come?
+R: Write a reply of Nature to the last question. Can you do it without a god and without cynicism?
+R: Which ending is better, the lions or the museum?
+S: Giacomo Leopardi | https://en.wikipedia.org/wiki/Giacomo_Leopardi
+S: Essays and Dialogues of Giacomo Leopardi | https://www.gutenberg.org/ebooks/52356
+
+@ schopenhauer-suffering
+B: Schopenhauer published his main work at thirty, at the end of 1818. Hardly anyone bought it. In Berlin he set his lectures at the same hour as Hegel's, who was famous, and stood before nearly empty benches. He lived on his inheritance, alone, with a succession of poodles, in Frankfurt. In 1851 he brought out a collection of essays and remarks, Parerga and Paralipomena, "side works and leftovers". Only this made him famous, at over sixty. The text here comes from it.
+B: He means what he says, but he also enjoys saying it well. He is one of the few German philosophers who can really write. Watch for the images, and ask after each one whether it proves something or only shows it.
+B: This is dark reading. If you are not doing well at the moment, put it off, and take the lesson on Epicurus or on hope first. If thoughts of ending your life are part of it, talk to someone today. In the United States you can call or text 988.
+W: He starts with a dare: if suffering is not the purpose of life, then life has no purpose, because it does nothing else so reliably. Then comes his main thesis, that pain is what is positive, that is, what is felt. The rest is illustration, in images that one does not forget: the two animals, the lambs, the taskmaster, the theater.
+W: In the middle he turns. Suffering is also **necessary**. Without weight the ship would not go straight, and in a land of milk and honey people would die of boredom or start wars. So he does not say: take the suffering away. He says: there is no arrangement in which it would be missing.
+W: The ending is a surprise. From the blackest premise he draws the friendliest rule. If all of us are here as in a prison, then each of the others is a fellow prisoner, and one owes him patience. We have put this last page behind the first ones, so that you do not miss it.
+P: Evil is just what is positive; it makes its own existence felt || "Positive" as in "a positive test". You do not notice your teeth until one of them hurts.
+P: let him compare the respective feelings of two animals, one of which is engaged in eating the other || The most famous argument against the balance sheet of joy. It is brilliant, and somewhat unfair, since the lion does not eat all day and the antelope is not eaten all day.
+P: We are like lambs in a field, disporting themselves under the eye of the butcher || Compare Pascal, who has people in chains who are killed one after the other in front of the rest. The same picture, once with a way out and once without.
+P: If the world were a paradise of luxury and ease || A thought experiment that you could turn against today's promises. What would we do if everything were done for us?
+P: we are like children in a theatre before the curtain is raised || Here he is almost tender.
+P: the tolerance, patience, regard, and love of neighbor, of which everyone stands in need, and which, therefore, every man owes to his fellow || Not in spite of the pessimism, but because of it. Ask yourself whether this conclusion would also stand on other feet.
+D: Is it true that pleasure is only the end of a pain? Plato had already discussed the counterexample: the scent of a flower that nobody was longing for. One may add music, jokes and discoveries. If there are such pleasures, his main thesis is false as a general statement and remains interesting as an exaggeration.
+D: Nietzsche began as his admirer, and later turned it round: the question of whether life pays is itself a symptom of tiredness. When one is strong, one does not make a balance sheet. Is that a refutation or an insult?
+D: As a man he often did not follow his own last page. He was suspicious and quarrelsome, and he wrote a notorious essay full of contempt for women. A teacher of compassion who had little of it. That does not refute the teaching, but one should know it.
+A: Wagner, Tolstoy, Hardy, Proust, Thomas Mann, Borges and Beckett read him closely. Freud admitted that he had anticipated much. Albert Einstein liked to quote his thought that a man can do what he wants, but not want what he wants. And in the West he opened the door to Indian philosophy wider than anyone before him.
+R: Make a list of your last three great pleasures. Did each of them end a pain?
+R: Read only the last paragraph, then only the first. Would you have guessed that one follows from the other?
+R: What would an Epicurean answer to the image of the butcher?
+S: Arthur Schopenhauer, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/schopenhauer/
+S: Studies in Pessimism | https://www.gutenberg.org/ebooks/10732
+
+@ tolstoy-well-read
+B: War and Peace and Anna Karenina were finished. Tolstoy was about fifty when it caught him, and he wrote A Confession in the years after 1879. The Russian censor forbade it, so that it circulated in copies and was printed in Geneva. It is the first book of the second Tolstoy: preacher, teacher, critic of church and state, and later a correspondent of the young Gandhi.
+B: The chapter from which this comes speaks openly about wanting to die. We have begun after that passage. If the subject is close to you now, leave this text for another day and talk to someone today, a friend, a doctor, or in the United States the number 988. He himself found his way out of this state and lived for another thirty years, into his eighty-third.
+W: The passage has three steps. First a joke in bad taste: someone has put me here and is laughing at me. Then the fable. Then he tests the two drops of honey, family and art, one after the other, and both fail. It is written like a legal inquiry, with the judge and the accused in one person.
+W: He narrates the fable without a frame and without names, in one breath. After that the images return in the argument: "the dragon", "the mice", as if they were technical terms. This is a strong means and also a dangerous one. **Once you have accepted the picture, you have accepted the conclusion.** Whoever hangs in a well cannot do anything except hang.
+W: The style is bare on purpose. The greatest novelist of his time does without all his art, because it is just this art that he no longer believes. And yet it is a masterpiece of narration.
+P: One can only live while one is intoxicated with life; as soon as one is sober || Two states and nothing in between. Ask whether the sober view is truer because it is colder.
+P: two mice, a black one and a white one, go regularly round and round || "Regularly" is the terrible word. They have nothing against him.
+P: sees some drops of honey on the leaves of the twig, reaches them with his tongue and licks them || In the older versions this is the reproach: the fool licks honey while death is waiting. One could also see it differently. What else should he do?
+P: the honey no longer gave me pleasure || Today a doctor would think of a depression here, and would be right to ask. This does not make the question that he puts disappear. Both can be true.
+P: the mirror of art || That art comforts only the person who has some confidence already is a sober observation by someone who should know.
+D: Is it a philosophical discovery or an illness? He himself insists that he was healthy and could mow with the peasants. William James took this very book as an example in The Varieties of Religious Experience, in the chapter on the sick soul, and he took both sides seriously: a melancholy that sees something real.
+D: Tolstoy says that art and family are no answer, because they end. Susan Wolf, Thomas Nagel and others reply: why should something have to last forever in order to count now? If it is worth nothing for eighty years, eternity will not make it better.
+D: In the end he learned from the peasants, and what he learned was in large part his own ideal of them. His wife Sofia, who copied his manuscripts, ran the estate and bore thirteen children, has left diaries in which the conversion looks different.
+A: The fable is much older than he is. It appears in Indian epic, in the Mahabharata, came by way of Arabic versions of the life of the Buddha into the Christian legend of Barlaam and Josaphat, and was painted on the walls of European churches. So a Russian count tells of his crisis with a story that has been wandering for about two thousand years through Hindu, Buddhist, Muslim, Jewish and Christian hands.
+A: Wittgenstein and Gandhi were deeply struck by the late Tolstoy. Camus has him in mind when he speaks of those who draw the conclusion that life must have a meaning beyond itself.
+R: Tell the fable again with one change that makes it a different story. What did you have to change?
+R: What is your honey? Has it at some time lost its taste, and has the taste come back?
+R: Which of his sentences would you cross out as a friend, and what would you ask him instead?
+S: A Confession, chapter IV | https://en.wikisource.org/wiki/A_Confession_(Maude%27s_translation)/IV
+S: A Confession | https://en.wikipedia.org/wiki/A_Confession
+S: Barlaam and Josaphat | https://en.wikipedia.org/wiki/Barlaam_and_Josaphat
+
+@ underground
+B: Dostoevsky had been sentenced to death in 1849 for belonging to a discussion circle, had stood in front of the firing squad, and had been pardoned at the last moment to a prison camp in Siberia. He came back with a different view of people. In the camp he had seen men who acted against every interest of their own, only in order to have a will for one minute.
+B: The text appeared in 1864, in the journal that he edited with his brother. It is aimed at a book that had come out a year earlier and that young people were devouring: Chernyshevsky's What Is to Be Done? There, reasonable egoists build a new society, and in a dream there is a palace of glass and iron, after the Crystal Palace of the London exhibition. His own wife was dying while he was writing.
+W: The speaker addresses "gentlemen" who are not there. He quotes their objections, laughs, takes something back, begins again. The sentences stumble. It is thought in the form of a quarrel, and his opponent is in his own head. The Russian critic Bakhtin saw in this the discovery of a new kind of prose.
+W: The argument runs as follows. One: if my will can be calculated like a table, it is no longer mine. Two: maybe man does not want to arrive at all, but only to be on the way. Three: we do not even know that reason and advantage are the same. The second step is the most interesting. In it **he agrees with Pascal's hunter**, without mentioning him.
+W: At the end he admits that he himself does not know what he wants. He is not standing for suffering, and not for well-being, but for his own caprice. Whoever demands a program from him has come to the wrong man.
+P: Twice two makes four without my will || The complaint is not that it is false. It is that nobody asked him.
+P: he loves the process of attaining, but does not quite like to have attained || Compare your last finished project.
+P: instinctively afraid of attaining his object and completing the edifice he is constructing || A remarkable thought about unfinished work: perhaps it is not laziness, but fear of the morning after.
+P: such positiveness is not life, gentlemen, but is the beginning of death || Behind this is a real question. Would you want to live in a world in which nothing is open any more?
+P: I admit that twice two makes four is an excellent thing, but if we are to give everything its due, twice two makes five is sometimes a very charming thing too || In George Orwell's 1984 it is the torturer who wants to hear "five", and saying "four" is freedom. The same sum, and the roles are exactly reversed. Think about why.
+P: Consciousness, for instance, is infinitely superior to twice two makes four || And yet he has just called it the greatest misfortune. Both are meant seriously.
+D: Is the man from underground right, or is he a warning? Many existentialists read the first part as a manifesto. Dostoevsky himself wrote to his brother that the censor had cut the passage in which he derived the need for faith in Christ from all this. So for him it was the description of an illness, with a cure that is missing from the printed text.
+D: To the defenders of reason he does an injustice when he equates reason with calculation. A person can act reasonably out of love or out of a promise. Nobody has to choose between a formula and a toothache.
+D: Behavioral economists have since collected many examples in which people act against their advantage. They do so mostly not out of defiance but out of habit, haste and error. That is less proud than the underground.
+A: Nietzsche found the book by chance in a bookshop in 1887, and spoke of an instinct of kinship. Kafka, Camus, Ralph Ellison's Invisible Man and countless films with a talking loner have come from here. In the days of algorithms that predict our wishes the text reads almost like a commentary.
+R: Which of his arguments would you defend in public, and which only in secret?
+R: Where does he deceive himself in this extract? Mark a sentence.
+R: Compare "twice two makes five" here and in Orwell. When is it freedom to deny a sum, and when is it servitude?
+S: Notes from Underground | https://en.wikipedia.org/wiki/Notes_from_Underground
+S: Notes from the Underground, Project Gutenberg | https://www.gutenberg.org/ebooks/600
+
+@ unamuno
+B: Unamuno was a professor of Greek, wrote novels, poems, plays and hundreds of newspaper articles, and quarreled with a king, a dictator, a republic and a general. The Tragic Sense of Life appeared in 1913. In 1924 he was banished to a Canary island for his criticism of the dictatorship, and came back to Spain in 1930 to great applause.
+B: Behind the book stand two facts of which he hardly speaks. In 1897 he went through a night in which the thought of not being took him by the throat. And a son of his had fallen ill as a baby with an illness of the brain, and died young. "The man of flesh and bone" is not a figure of speech for him.
+W: He starts by correcting a famous sentence of the Roman playwright Terence: I am human, nothing human is foreign to me. "Nothing human" is too thin for him. He wants **no man**. In one line he has exchanged an abstraction for a neighbor.
+W: Then he gives his theory of philosophy. It does not grow out of science but out of the need to feel at home in life. So first comes the feeling, then the system. That is why he asks about each philosopher: who was he, and what was he afraid of? In the book he does this with Kant, with Spinoza and with others.
+W: The second part of our selection comes from a later chapter. The professor stops arguing and says "I". Notice how the sentence repeats: want to die, want to want, for ever and ever and ever. No editor would leave that in. It is meant to sound like someone who is holding on.
+P: The man of flesh and bone; the man who is born, suffers, and dies—above all, who dies || The three words after the dash are the book.
+P: It is not usually our ideas that make us optimists or pessimists, but it is our optimism or our pessimism, of physiological or perhaps pathological origin, as much the one as the other, that makes our ideas || Written in 1913, and close to what many psychologists would say. But what follows from it for his own idea?
+P: More often I have seen a cat reason than laugh or weep || One of his jokes, with a point. The definition of man as a rational animal flatters the philosophers who made it.
+P: Which, in this case, is the more useful, the tram or the opera || Useful for what? Whoever asks only about use comes at some point to something that is not useful, but for the sake of which the rest is there.
+P: it is not with reasons that the heart is appeased || He does not say that the reasons are bad. He says that they are of the wrong kind.
+P: I do not want to die—no; I neither want to die nor do I want to want to die || So he also refuses the Stoic comfort of making peace with it. He would think it a betrayal.
+D: Does everyone feel like this? Many people say honestly that they do not mind the thought of not being. Epicurus would say that the wish rests on a mistake, since where death is, you are not. Bernard Williams argued that an endless life would sooner or later become unbearable. Unamuno's "nothing more universal" is a claim, not a finding.
+D: If feeling makes the philosophy, then it also makes his. Then his book is testimony, and one cannot refute it, but one does not have to agree with it either. He would perhaps be content with that.
+D: His politics is as torn as his philosophy. He was a socialist in his youth, later a liberal, at first in favor of the uprising of 1936 and then its accuser. One can call this unreliable, or say that he was able to correct himself in front of everybody.
+A: Graham Greene admired the priest who does not believe, and his own Monsignor Quixote owes something to him. In the English-speaking world he is read less than he deserves, partly because he does not fit in any drawer: too religious for the unbelievers, on the index of forbidden books for the Church.
+R: Take a philosopher from this course and ask Unamuno's question: what was he afraid of? Then ask whether that settles anything.
+R: Do you want to live forever? Give your first answer, and then the one after five minutes.
+R: Where do you say "humanity" and mean nobody?
+S: Miguel de Unamuno | https://en.wikipedia.org/wiki/Miguel_de_Unamuno
+S: Tragic Sense of Life | https://www.gutenberg.org/ebooks/14636

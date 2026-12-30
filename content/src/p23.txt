@@ -1,0 +1,359 @@
+# 23 | After the absurd | What have others said when the world did not answer? | gulf
+## siduri-lesson | The first good advice on record | philosophical
+G: Meet the oldest surviving answer to the question that Camus asked, and find its weak place.
+I: Gilgamesh is a king whose friend Enkidu has died. He sees what death does to a face, and runs. He crosses the world in animal skins to find a man who is said to live forever. At the edge of the sea he comes to a tavern. The woman who keeps it, called Siduri in the later version, gives him the most famous speech of Babylonian literature.
+I: The gods kept life for themselves and gave death to people, she says. **Therefore** fill your belly, wear clean clothes, wash your hair, look at the child who holds your hand, and let your wife be happy with you. This is not a shrug. It is a list, and every item on it is small, repeated and shared with somebody.
+I: Gilgamesh does not argue. He asks for the road. He goes on, fails, and comes home with nothing except a city wall that he once built. The scribe who made the standard version, centuries later, left the advice out of the tavern scene. Perhaps he thought that a king has to find it out by walking.
+E: Someone in the family dies, and for a month you want to change everything: the job, the city, the marriage. A friend says: eat something, and take the child to the park. You are angry, because it is too little. A year later it turns out that it was the only advice you followed.
+O: Advice to enjoy what you have comes easily from someone who is not in pain. It can also serve those who would like you to stay in your place. The scholar Andrew George reads the lines in that way: a man should be content with the position given to him.
+L: Literature. The speech stands in an Old Babylonian fragment, nearly four thousand years old. Its wording is known from one damaged tablet.
+Q: What do the items on the alewife's list have in common?
++ They are small, they come back daily, and they involve other people
+- They are great, they come only once, and they involve the high gods
+- They are costly, they are quite rare, and they belong to kings alone
+Y: She sets against one impossible thing a number of possible ones that return every day.
+Q: What does Gilgamesh do with the advice?
++ He passes over it and asks for the way to go on
+- He accepts it and goes home to his wife and child
+- He refutes it with an argument about the high gods
+Y: Good advice and the moment in which one can take it are two different things.
+Q: Which objection does the lesson take seriously?
++ That contentment can be preached to keep people in their place
+- That the speech was written by a modern author as a forgery
+- That eating and washing are of no use to a man who is healthy
+Y: Ask of any call to be content who is making it, and to whom.
+K: What advice did you once reject as too small, and later follow?
+M: A strong answer says why it seemed too small at the time, and what had to happen before you could hear it.
+T: Do three items of her list tonight, on purpose: good food, clean clothes, time with someone who is glad of you. Notice which one you would rather skip.
+S: An Old Babylonian Version of the Gilgamesh Epic, Jastrow and Clay, 1920 | https://www.gutenberg.org/ebooks/11000
+S: Siduri | https://en.wikipedia.org/wiki/Siduri
+C: siduri
+
+## pascal-room | A man alone in a room | mixed
+G: Find out what your busyness protects you from.
+I: Blaise Pascal, who died in 1662 at thirty-nine, had already helped to found probability theory and built one of the first calculating machines. In the notes for a book he never finished, he asks why people run after so much trouble: wars, posts at court, hunting. He says that he found one cause. We cannot **sit quietly in a room**.
+I: The hunter does not want the hare. Give him the hare in the morning, on condition that he does not hunt, and he is unhappy. He wants the hunt, because it keeps him from thinking about himself, and about death. A king is a man surrounded by people whose only job is to keep him from thinking about himself.
+I: The turn is what matters. Pascal does not simply scold us. To seek the bustle is understandable, he writes. The mistake is to believe that getting the thing would make us happy. We think that we will rest after the next post. And when the rest comes, it is unbearable, and we look for something new.
+E: You finish a big project on a Friday. On Saturday at ten you feel uneasy, and at eleven you have found another one. Ask at half past ten what you were about to notice.
+O: Perhaps it is simply more pleasant to do something than nothing, and this has nothing to do with death. And hunting, playing and building are not always flight. Sometimes they are the best thing about us. Pascal needed our misery, because he wanted to lead us to God.
+L: The idea is philosophical. There is one much-discussed set of experiments. In 2014 a team led by Timothy Wilson reported that many people disliked being alone with their thoughts for 6 to 15 minutes, and that some gave themselves a mild electric shock instead. Later researchers have disputed how to read it.
+Q: Why does the hunter not want the hare as a present?
++ He is looking for the chase, which keeps him from himself
+- He is looking for the glory, which only a kill can give him
+- He is looking for the meat, which tastes better when fresh
+Y: The object only has to be attractive enough to hide what the activity is for.
+Q: What exactly is the error, according to Pascal?
++ To believe that the prize itself would make us content
+- To believe that hunting is a sport for the well-born
+- To believe that solitude is a punishment for prisoners
+Y: Wanting distraction is human. Taking the distraction for the goal is the self-deception.
+Q: Which reason for caution does the objection give?
++ Pascal had an interest in making our condition look bleak
+- Pascal had never in his life been to court or to a hunt
+- Pascal had copied the idea from an experiment of his day
+Y: He was preparing the reader for a religious remedy. The observation can be true all the same.
+K: What are you occupied with that would lose its charm if someone handed you the result today?
+M: A strong answer names one pursuit, imagines the result handed over, and says honestly whether relief or emptiness comes first.
+T: Sit in a room for fifteen minutes without a phone, a book or a task. Write down the first three things that you wanted to do instead.
+S: Pascal's Pensées, translated by W. F. Trotter | https://www.gutenberg.org/ebooks/18269
+S: Blaise Pascal, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/pascal/
+S: Just think: The challenges of the disengaged mind, Science, 2014 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241/
+C: pascal-diversion
+
+## pascal-wager | Betting on the infinite | philosophical
+G: Take apart the most famous bet in philosophy, and learn what infinity does to a calculation.
+I: Reason cannot decide whether God exists, says Pascal. But you have to live one way or the other, so you are **already betting**. Weigh what can be won and lost. If you bet on God and he exists, you win an infinite happiness. If he does not exist, you have lost a few pleasures. So as long as the chance is not zero, bet on God.
+I: That was new. He does not say that it is true. He says that it is reasonable to act as if. It is the first clear piece of decision theory: multiply how likely by how much, and compare. An infinite prize multiplied by any chance, however small, is still infinite, and so it beats every finite gain.
+I: This strength is also its weakness. The philosopher Denis Diderot answered that an imam could argue in just the same way. If any possibility with an infinite prize deserves your life, then **all of them do at once**, and they contradict each other. A formula that recommends everything recommends nothing.
+E: An email promises you a hundred billion dollars for a fee of fifty. The chance that it is true is not exactly zero. You do not send the money. So you already know that a gigantic prize cannot buy its way out of having no evidence.
+O: Defenders say that not all gods are equally likely, and that Pascal is talking to someone who already hesitates between two living options. There he may have a point: whoever waits for proof has also chosen. And others ask whether a belief taken on because it pays is a belief at all.
+L: Philosophy, with a real theorem inside: any positive chance of an infinite payoff has infinite expected value. Whether we may use the theorem here is the dispute.
+N: A game costs 1 dollar. A fair coin is tossed, and heads pays you 3 dollars. What is your average gain per game after the cost, in dollars? | 0.5 | 0.01 | dollars
+Y: Half of 3 is 1.50, minus the 1 you paid leaves 0.50. Pascal does the same sum with an infinite prize.
+Q: What does the wager try to show?
++ That betting on God is reasonable, even without any proof
+- That the existence of God can be proven with probabilities
+- That believers have in fact lived longer and happier lives
+Y: It is an argument about acting under uncertainty, not about what is the case.
+Q: Why is the objection of the many gods so strong?
++ The same reasoning supports many beliefs that exclude each other
+- The same reasoning supports only the beliefs that are the oldest
+- The same reasoning has been withdrawn by Pascal in a late letter
+Y: If the argument works for one, it works for each. That is a sign that something is wrong with the way it is built.
+K: Where in your life do you wait for certainty although waiting is itself a choice?
+M: A strong answer names what waiting costs, gives a rough chance, and does not hide behind a gigantic but unlikely gain or danger.
+T: Find one "you never know, it could be huge" in advertising, politics or your own plans. Write the size of the prize and the chance next to each other.
+S: Pascal's Wager, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/pascal-wager/
+S: Pascal's Pensées, translated by W. F. Trotter | https://www.gutenberg.org/ebooks/18269
+
+## leopardi-lesson | Nature has other business | philosophical
+G: Imagine complaining to nature in person, and hear what it says.
+I: Giacomo Leopardi read himself half blind in his father's library, was ill all his life and died in 1837 at thirty-eight. Italians count him among their greatest poets. In a dialogue of 1824 he sends a man from Iceland around the world. The man has done nobody any harm and wants only to be left in peace. In the middle of Africa he meets a woman as big as a mountain: Nature.
+I: He accuses her for pages: cold, heat, storms, illness, age. Her reply takes a few lines. **Did you think that the world was made for you?** If I hurt you, I do not notice. If I wiped out your species by chance, I would not know about it. This is the silence of the world, twelve decades before Camus, but here the silence talks.
+I: The Icelander does not give up. All right, he says. But if you invite a guest, you owe him something. And if everything that lives suffers, for whose sake is it all kept going? Before she can answer, two starved lions come and eat him. Or, as others tell it, a sandstorm buries him, and he becomes a fine exhibit in a museum.
+E: A storm takes the roof off one house in the street, and leaves the others. The owner asks what he did wrong. The honest answer is nothing, and it is the hardest one to accept, because a punishment would at least have been addressed to him.
+O: Nature is not a person. She does not invite anybody, so she cannot break a promise. The Icelander's complaint works only by means of the mistake that it exposes. One can also point out that the same nature produced the ears with which he hears music.
+L: Philosophy and satire. In the poem Broom, from his last years, Leopardi drew a practical conclusion: since nature is not our friend, people should join together against it.
+Q: What is Nature's answer to the accusations?
++ That she never had the happiness of people in view
+- That she punished him for the wrongs he had done
+- That she tests people in order to make them strong
+Y: It is neither hatred nor education. It is worse and easier at once: she was not thinking of him.
+Q: What does the ending do with the big question?
++ It leaves it standing and lets the lions have a meal
+- It answers it with a teaching about life after death
+- It takes it back, since the traveler admits his error
+Y: The joke is the answer. The cycle goes on while it is being discussed.
+Q: Where does the objection find a mistake in the complaint?
++ It treats as a broken promise what no one ever promised
+- It treats as very common the misfortunes that are rare
+- It treats as a natural matter what other people have done
+Y: To feel betrayed, you first need someone who gave their word.
+K: Which misfortune of yours have you treated as a verdict?
+M: A strong answer separates what happened from what you took it to say about you, and finds no sender.
+T: Take something that went wrong through nobody's fault. Tell it in three sentences without the words "why me", "of course" or "typical".
+S: Essays and Dialogues of Giacomo Leopardi, translated by Charles Edwardes, 1882 | https://www.gutenberg.org/ebooks/52356
+S: Giacomo Leopardi | https://en.wikipedia.org/wiki/Giacomo_Leopardi
+C: leopardi-nature
+
+## schopenhauer-pendulum | Between pain and boredom | mixed
+G: Test the claim that wanting itself is the trouble.
+I: Arthur Schopenhauer thought that he knew what the world is, underneath: not reason, not God, but a blind **will** that wants without knowing what for. It drives the seed, the wolf and you. As long as you want, you lack something, and that hurts. When you get it, it soon loses its charm, and boredom comes. So life swings between pain and boredom.
+I: He also turns a common idea upside down. Philosophers liked to say that evil is only the absence of good. The opposite is true, he says. Pain is what we notice. Health, youth and freedom we feel only when they are gone. Think of a shoe: you do not feel the foot that is well, only the spot where it pinches.
+I: What helps? First, **looking and listening** without wanting to have. In front of a picture, or in music, the wanting stops for a while. Second, compassion: to see that the same will suffers in the other. Third, letting go of the wanting altogether, for which he admired Indian thought. He was one of the first European philosophers to put the Upanishads and Buddhism on the same level as Plato.
+E: You wait two years for the new job. The first month is wonderful. By the eighth it is simply the job, and you look at what others have. Nothing has got worse. Only the wanting has moved on.
+O: He leaves out the wanting that is itself a pleasure: the walk to the lake, the work that is going well. Hunger before a good meal does not hurt. And he read Buddhism as a religion of refusal, which many Buddhists do not recognize.
+L: Philosophy. The research on habituation supports a part of it: people often get used to good events. How completely is disputed, and some losses, such as long unemployment, leave traces for years. The remark that most people report being fairly happy speaks against his picture of the whole.
+Q: Why does life swing, according to Schopenhauer?
++ Lacking a thing hurts, and having it soon becomes dull
+- Fortune favors us in youth and leaves us in old age
+- God tests us with hard times and rewards us with good ones
+Y: Both ends of the swing come from the same source, the will that never has enough.
+Q: What does he mean when he calls pain the positive thing?
++ That pain makes itself felt, while well-being goes unnoticed
+- That pain is good for us, while well-being makes people weak
+- That pain is rare in life, while well-being is the usual case
+Y: "Positive" here means present and noticeable. It does not mean desirable.
+Q: Which observation speaks against the pendulum?
++ Some wanting, such as good work in progress, is a pleasure
+- Some people have read the Upanishads and still felt unhappy
+- Some philosophers before him had also written about the will
+Y: If the way there can be the best part, then to want is not simply to lack.
+K: What do you possess today that you wanted badly five years ago? What do you feel when you look at it?
+M: A strong answer names the thing, says when you stopped seeing it, and whether the wanting has moved on to something better or only to something newer.
+T: Listen to one piece of music from beginning to end and do nothing else. Notice when you begin to want something again.
+S: Arthur Schopenhauer, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/schopenhauer/
+S: Studies in Pessimism, translated by T. Bailey Saunders | https://www.gutenberg.org/ebooks/10732
+S: Hedonic treadmill | https://en.wikipedia.org/wiki/Hedonic_treadmill
+C: schopenhauer-suffering m-aria
+
+## tolstoy-well | The honey stops tasting sweet | philosophical
+G: Follow a famous man through a crisis of meaning, and ask what brought him out of it.
+I: Tolstoy was nearly fifty, rich, healthy and world famous when his life, as he writes, stood still. Everything he did ran up against a question: **and then what?** He tells an Eastern fable. A man flees from a wild beast into a well. At the bottom a dragon is waiting. He hangs on to a branch, and two mice, one white and one black, day and night, are gnawing at it. On the leaves there is a little honey, and he licks it.
+I: The honey had been his family and his writing. It no longer tasted sweet, because he saw the dragon. He asked science, and it told him about cells. He asked philosophy, and it repeated the question. He looked at his own circle and found four ways out: not to know it, to enjoy oneself in spite of it, to end it, or to hang on out of weakness.
+I: Then he noticed something odd. Millions of working people around him lived with death and did not despair. His question had come from a life that others kept going for him. He looked for an answer in their faith, and later quarreled with their church. What stayed was a change of life: work, simplicity, no violence.
+E: A surgeon asks at fifty what it was all for. She does not find the answer in a book. A cousin asks her to help in the kitchen of a shelter on Thursdays. After three months she has not answered the question. She has noticed that on Thursdays it does not come up.
+O: That others live without despair does not show that they have a reason. Perhaps they had no time to ask. It is also convenient for a count to admire peasants who had no choice. And his wife paid for his new simplicity with a great deal of work and worry.
+L: Philosophy and autobiography. **If the question is pressing on you now, not as a thought but as a danger, do not stay alone with it.** Talk to someone today. In the United States you can call or text 988 at any hour. Tolstoy lived for thirty more years after this crisis.
+Q: What do the two mice stand for?
++ Day and night, which use up the time we are given
+- Doubt and faith, which destroy each other in time
+- Wealth and fame, which make a person's life hollow
+Y: They are not evil. They only keep going.
+Q: What strikes him about the working people around him?
++ They live with death before their eyes and do not despair
+- They have never in their lives thought about their deaths
+- They have found a proof of the soul that scholars missed
+Y: He concludes that his own circle had looked at a special case, its own life, and taken it for life itself.
+Q: Which objection hits his way out?
++ That someone does not despair does not prove they have a reason
+- That someone who is rich can never have a true crisis of meaning
+- That someone who writes novels cannot also do any farm work
+Y: Tolstoy takes a way of living for evidence. That may be wise. It is not a proof.
+K: Whose work carries your freedom to ask what life is for?
+M: A strong answer names particular people, and asks what the question looks like from their side.
+T: Do one piece of useful work with your hands this week, together with others. Afterward write down which questions came up, and which did not.
+S: A Confession, translated by Louise and Aylmer Maude, chapter IV | https://en.wikisource.org/wiki/A_Confession_(Maude%27s_translation)/IV
+S: The Meaning of Life, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/life-meaning/
+C: tolstoy-well-read
+
+## underground-lesson | Twice two makes five | mixed
+G: See why someone might act against his own interest, and know it.
+I: In 1864 Dostoevsky let a man speak who describes himself as sick and spiteful. He lives in a miserable room in Petersburg, and he is talking against a hope of his time: once science has shown people their true interests, they will act reasonably, and there will be a **crystal palace** in which everything is calculated and nobody has to suffer.
+I: The man replies: then I will put my tongue out at it. People will do something stupid and harmful, on purpose, only in order to prove that they are people and not the keys of a piano. Give a man everything, he says, and out of ingratitude he will play some nasty trick, just to have his own way. "Twice two makes four" is an excellent thing. But "twice two makes five" is sometimes a very charming thing too.
+I: You can read it as a defense of freedom against every plan that treats people as sums. But **look at who is speaking**. This free man does nothing. He torments himself, and in the second part of the book he humiliates a woman who shows him kindness. Dostoevsky gives him the best arguments and an unlivable life.
+E: The app tells you to go to bed now, for your own good. You were tired. You stay up for another hour, and enjoy it a little because the app is wrong about you. Tomorrow you are tired, and the app is still right.
+O: To harm yourself in order to feel free is a poor sort of freedom. Someone who must always do the opposite is as easy to steer as someone who always obeys. And reason does not have to come from outside. It can be your own.
+L: Literature. The psychology has a name since 1966, reactance: people often want an option more when it is taken away. There are many studies, with effects of differing size.
+Q: What does the man from underground object to in the crystal palace?
++ That in it everything would be calculated, even his wanting
+- That in it the rich would live better than the poor would
+- That in it nobody would believe in God or in the church
+Y: He does not fear that the plan will fail. He fears that it will work.
+Q: How does the book protect itself against its own speaker?
++ It shows the life that he leads with these fine arguments
+- It lets a scientist refute him in a long closing speech
+- It punishes him with a prison sentence in the last chapter
+Y: The second part is the test of the first. Read a thought together with the life it makes.
+Q: When is defiance no longer freedom?
++ When it always does the opposite and so can be predicted
+- When it costs something and so is no longer comfortable
+- When it is noticed by others and so becomes an example
+Y: If I know that you will do the reverse, I only need to forbid you what I want.
+K: When did you last do the worse thing because the better one had been recommended to you?
+M: A strong answer admits the small pleasure in it, and separates the wish to decide for yourself from the thing you decided.
+T: Take one good piece of advice that annoys you. Write down who it comes from. Then judge it as if it were your own idea.
+S: Notes from the Underground, translated by Constance Garnett | https://www.gutenberg.org/ebooks/600
+S: Reactance (psychology) | https://en.wikipedia.org/wiki/Reactance_(psychology)
+C: underground
+
+## unamuno-lesson | You will win, but you will not convince | mixed
+G: Meet a philosopher who refused to be consoled, and check a famous speech.
+I: Miguel de Unamuno, a Basque and the rector of the old university of Salamanca, put into words what many hide: I do not want to die, and no argument takes that wish from me. Philosophy should begin with the **man of flesh and bone**, who is born, suffers and dies, and not with "humanity". The heart demands that we last, and reason says no. He would not let either of them win. Out of the fight itself he wanted to make a life. He called this the tragic sense of life.
+I: In a short novel of 1930 he tells of a village priest, Don Manuel, whom everyone thinks a saint. When all pray "the life everlasting", he falls silent. He does not believe it. He goes on serving, because he thinks that the people need the belief. Is that love, or contempt?
+I: In October 1936, shortly after the outbreak of the Civil War, there was a ceremony at his university. A general was there, and people shouted for death. Unamuno, who had at first supported the military uprising, stood up and contradicted them. He was removed from his post and died at home on the last day of the year. **"You will win, but you will not convince"** is what everyone quotes.
+E: You find out that your grandmother's priest did not believe in what he told her at her deathbed. She died peacefully. Are you grateful to him, or angry? Try to defend the answer that you did not give first.
+O: That we wish for something does not make it likely, and to make a virtue out of an unsolvable quarrel can also be a way of enjoying it. Against Don Manuel one can say that he decided for a whole village what it could bear.
+L: Philosophy and history. That there was a fierce clash, and that it cost him his post, is certain. The familiar words come from a version that Luis Portillo wrote down years later, without having been there. The historian Severiano Delgado has shown how much of it is literature.
+Q: What does Unamuno mean by the tragic sense of life?
++ To live in the conflict between a wish to last and a reason that denies it
+- To live in the certainty that history will always end in war and in ruin
+- To live in the hope that tragedy on the stage will heal our deepest wounds
+Y: He does not want to settle the quarrel, because he thinks that it is what we are.
+Q: What is known about the famous sentence of 1936?
++ It comes from a later version by a man who was not present
+- It comes from a sound recording that was found in Salamanca
+- It comes from a novel that Unamuno had published years before
+Y: That he spoke against the shouting is not in doubt. The polished words are.
+Q: What makes Don Manuel a hard case?
++ He comforts people with something that he does not believe
+- He takes money from people for services that he never gives
+- He forbids people to read books that he himself has written
+Y: The village is really comforted. The question is whether that is enough.
+K: Is there something you let others believe because you think they need it?
+M: A strong answer names the person, asks who decided that they could not bear the truth, and tries the case with the roles reversed.
+T: Find a quotation that you like to use. Look up who wrote it down, when, and whether they were there.
+S: Miguel de Unamuno | https://en.wikipedia.org/wiki/Miguel_de_Unamuno
+S: Saint Emmanuel the Good, Martyr | https://en.wikipedia.org/wiki/San_Manuel_Bueno,_m%C3%A1rtir
+S: Tragic Sense of Life, translated by J. E. Crawford Flitch | https://www.gutenberg.org/ebooks/14636
+C: unamuno
+
+## heidegger-lesson | What one does, and what you do | philosophical
+G: Use a difficult thinker without covering for the man.
+I: Ask people why they live as they live, and you will often hear the little word "one". One gets married, one does not talk about it, that is how one does it now. Martin Heidegger, in Being and Time (1927), made a person out of this word: **the They**. Nobody in particular, and it decides almost everything. It also relieves you: if everyone does it, nobody has to answer for it.
+I: The They has a sentence for death as well: one dies. Everyone, sometime, but not now. So the one thing that no one can do for you turns into an event that happens to people in general. Heidegger does not want you to brood over it. He says: hold on to the fact that your time is **yours and limited**, and then you will see which of your possibilities are your own.
+I: And now the man. In 1933 he became rector in Freiburg and joined the Nazi party, and remained a member to the end. In the private Black Notebooks, published since 2014, there are antisemitic passages. After the war he never found a clear public word about it. The philosopher of one's own decision marched along with the They, at the worst moment possible.
+E: Someone chooses a wedding for two hundred guests, a house in the suburbs, a second car. Each can be right. The test is whether they could say "I want this" where they have been saying "that is what one does".
+O: What is wrong with doing as one does? Language, manners and traffic rules live from it. Whoever wants to be authentic in everything becomes tiresome. And his decision has no content: he tells you to choose for yourself, but not what must never be chosen. His own case shows how much is missing there.
+L: Philosophy. The facts about his membership and the notebooks are documented. How deeply it all goes into the philosophy has been debated for decades, and serious readers disagree.
+Q: What does the They do for us?
++ It decides for us and takes the responsibility off us
+- It watches over us and punishes every step out of line
+- It teaches us to think and leads us to our own choice
+Y: That is why it is so comfortable. Nobody orders, and nobody has decided.
+Q: What is supposed to follow from the thought of your own death?
++ A clear view of which possibilities are really yours
+- A steady mood of sadness that keeps you from acting
+- A firm belief that something will come after this life
+Y: Limited time makes choices real. With endless time you could do everything later.
+Q: What does his own case show about "decide for yourself"?
++ That a resolute choice can also be a choice for the worst
+- That a resolute choice always leads people into politics
+- That a resolute choice is not possible for a philosopher
+Y: Authenticity answers the question who is choosing. It does not answer the question whether it is right.
+K: Which of your settled plans would you still defend if the word "one" were forbidden?
+M: A strong answer finds at least one plan that holds and one that does not, and does not take the unusual for the genuine.
+T: For one day, replace "one does" and "you have to" with "I want" or "I do not want". Write down the sentence that did not survive.
+S: Martin Heidegger, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/heidegger/
+S: Being and Time | https://en.wikipedia.org/wiki/Being_and_Time
+
+## nagel-lesson | Take it seriously, and smile | philosophical
+G: Learn a lighter answer to the absurd, and see whether it is enough.
+I: The American philosopher Thomas Nagel looked at the usual arguments for the absurd in 1971, and found that they are bad. "In a million years none of this will matter." Then it does not matter now that in a million years it will not matter. "We are tiny." Would our lives make more sense if we filled the universe? "We die." If life is absurd, then an endless one would be **endlessly absurd**.
+I: And yet the feeling is right, he says. Its cause is in us. We cannot help taking our lives seriously. We choose shoes, we worry about a letter. And we can at any time take a step back and see that all this rests on things for which we have no final reason. Both at once: the seriousness, and the view from outside. A mouse is not absurd, because it cannot take the step back.
+I: What follows? No revolt. Camus's defiance seems to him romantic and a little sorry for itself. If nothing matters, then this does not matter either. We can **live our absurd lives with irony** instead of heroism or despair.
+E: You practice a speech in front of the mirror, with gestures. Suddenly you see yourself, a grown person talking to a bathroom cabinet. You laugh, and then you go on practicing. Nagel would say that you have understood everything.
+O: Irony is easy with a full stomach. To someone whose child is ill, a smile from a distance is cold, and Camus wrote for such hours too. Irony can also turn into a habit of never being quite there.
+L: Philosophy. It is an argument with clear steps. Test each one, above all the claim that every reason can be doubted from outside.
+Q: What does Nagel say to "in a million years it will not matter"?
++ Then it also does not matter now what will be true then
+- Then we should work on something that will last that long
+- Then it follows that nothing at all has mattered until now
+Y: The sentence destroys itself. If distance takes away importance, it works in both directions.
+Q: Where does the absurd come from, in his view?
++ From being serious and seeing ourselves from outside
+- From wanting a great deal and getting only a little
+- From a universe that is large and people who are tiny
+Y: The clash is inside us, between two abilities, and not between us and the universe.
+Q: Why does he find Camus's defiance out of place?
++ If nothing matters, there is no one to shake a fist at
+- If nothing matters, it is better to join some movement
+- If nothing matters, one ought to be afraid of the end
+Y: He thinks that the great gesture smuggles the importance back in through the rear door.
+K: In what matter of yours would a little irony be wisdom, and in what matter would it be cowardice?
+M: A strong answer finds one of each and can say what makes the difference.
+T: In the next small emergency, take the step back for one breath, and then return to it with full attention.
+S: Albert Camus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/camus/
+S: The Meaning of Life, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/life-meaning/
+S: Absurdism | https://en.wikipedia.org/wiki/Absurdism
+C: nagel-absurd camus-myth
+
+## nishitani-lesson | Go through it, not around it | philosophical
+G: See nihilism from Japan, where it was not the end of the road.
+I: Keiji Nishitani lost his father early, and called his youth a time without any hope. He studied philosophy, he said, as a matter of life and death. He read Nietzsche and Dostoevsky, studied with Heidegger in Freiburg, and practiced Zen for many years in Kyoto. His question was how to overcome nihilism **by passing through nihilism**.
+I: He speaks of three fields. On the first we live every day: here am I, there are the things, and I use them. Then something breaks, a death perhaps, and under everything there opens a second field, on which nothing has a ground. Here most Western thinkers stop, he says, and hold on to the self that endures it. Camus's hero is still standing there, with his chin up.
+I: But even this nothing is still being **looked at by someone** who stands across from it. Let go of that as well, and you get to the third field, which Buddhists call emptiness. Emptiness is not a hole. It means that nothing exists for itself alone. The same cup is there again, but it no longer stands over against you. Dogen, in the thirteenth century, put it like this: to study the self is to forget the self.
+E: You are learning to swim. First you know nothing about the depth. Then you notice it, and you go stiff, and that is why you sink. At some point you stop defending yourself against the water. The depth has not changed. It carries you.
+O: Can one check this, or does one have to believe those who say that they have been there? And letting go of the self is dangerous in politics. Nishitani and others of the Kyoto school wrote during the war in ways that served the Japanese state, or did not resist it clearly. A self that has been given up cannot refuse either.
+L: Philosophy that rests on a practice. The part played by the Kyoto school in the war is well documented, and its weight is disputed.
+Q: What is wrong with the second field, in Nishitani's view?
++ Someone is still standing there and facing the nothing
+- Someone has already arrived and needs no further step
+- Someone else has made it up in order to frighten people
+Y: As long as there is an onlooker, the nothing is one more thing in front of him.
+Q: What does emptiness mean here?
++ That nothing exists all by itself, apart from the rest
+- That nothing exists at all, and everything is a dream
+- That nothing is worth doing, because all of it will end
+Y: Compare the lesson on Nagarjuna. It is a statement about dependence, not about absence.
+Q: Which danger does the objection name?
++ A self that has been given up may no longer resist a state
+- A self that has been given up may no longer fall asleep
+- A self that has been given up may no longer do any sums
+Y: The question is historical, not only logical. Part of this school failed at it.
+K: Where do you go stiff, although what you fear would carry you?
+M: A strong answer names a concrete situation, and tells apart letting go of the cramp and letting go of your judgment.
+T: Drink one cup of tea today without doing anything else and without judging how well you are doing it.
+S: The Kyoto School, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/kyoto-school/
+S: Keiji Nishitani | https://en.wikipedia.org/wiki/Keiji_Nishitani
+S: Japanese Zen Buddhist Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/japanese-zen/
+
+## wolf-meaning | Love something worth loving | philosophical
+G: Replace the question about the meaning of life with one that you can work on.
+I: Perhaps we have been asking the wrong question. "What is the meaning of life?" sounds as if somewhere there were one answer for all. Today many philosophers ask something smaller: what makes **a life more or less meaningful**? For that, no plan of the universe is needed.
+I: The American philosopher Susan Wolf answers in one sentence: meaning arises when **subjective attraction meets objective attractiveness**. You have to love something, and it has to be worth loving. Both are necessary. Someone who does great things without any inner part in them is not fulfilled. And someone who gives his whole heart to counting the hairs on his head, or to solving the same puzzle again and again, is only content.
+I: This also throws light on Sisyphus. Suppose, said the philosopher Richard Taylor, that the gods gave him a drug, so that he loves rolling stones. Is all well then? Taylor was inclined to say yes. Wolf says that something is still missing. And if the stones were to become a temple? Then we begin to nod.
+E: Two people are equally happy. One has watched a series every evening for ten years. The other has kept a choir going in a small town. If you hesitate to call both lives equally meaningful, you have a sense of the second half of Wolf's sentence.
+O: Who says what is worth loving? The list easily comes out like the taste of educated people. Wolf admits that she has no finished theory. She says only that without a difference between more and less worthwhile, the word "meaning" does no work. Others stay with the subject: whatever fulfills me is enough.
+L: Philosophy. A discussion that is still going on, with good arguments on several sides.
+Q: Which two things have to meet, according to Wolf?
++ That you love it, and that it deserves to be loved
+- That you can do it, and that it brings in some money
+- That others admire it, and that it outlasts your life
+Y: One half without the other gives either duty without joy or joy without weight.
+Q: What is the example of the drugged Sisyphus meant to test?
++ Whether being content is already enough for a meaningful life
+- Whether the gods had the right to punish him in this way
+- Whether medicine can one day cure people of being unhappy
+Y: If you feel that something is still missing, contentment cannot be everything.
+Q: What is the hardest objection?
++ No one has a safe measure of what is worth loving
+- No one has ever met a person who really loves a thing
+- No one has the time to love a thing besides their work
+Y: Without a measure the danger is that we pass off our own taste as the value of things.
+K: What do you love that you also think worth loving? How much of last week did it get?
+M: A strong answer names something particular, gives a reason why it is worth it that goes beyond your own pleasure, and an honest number of hours.
+T: Draw two axes: how much I love it, how much it is worth. Enter ten things from last week. What is in the upper right corner?
+S: The Meaning of Life, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/life-meaning/
+S: Susan R. Wolf | https://en.wikipedia.org/wiki/Susan_R._Wolf
+C: nagel-absurd
