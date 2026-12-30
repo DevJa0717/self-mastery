@@ -1,0 +1,89 @@
+@ kant-enlightenment
+B: Kant was sixty when he wrote this, a professor in Königsberg on the Baltic, a place that he hardly ever left. Three years earlier the Critique of Pure Reason had come out, a book that even his friends could not get through. This time he wrote for a monthly magazine in Berlin, for educated officials, merchants and clergymen. A pastor had asked in it, in a footnote, what enlightenment is, and complained that no one had answered him yet.
+B: Independently of Kant, the Jewish philosopher Moses Mendelssohn had answered the same question in the same magazine three months before. He stressed education, and he warned that an enlightenment that destroys people's support too quickly can do damage. Kant had not yet seen the essay, and says so in a note at the end.
+B: Prussia had an unusual king. Frederick the Great wrote verses, had Voltaire at his table, and let people print almost anything about religion. He also had a very large army. Keep both in mind when you come to the sentence about the one lord.
+W: The first sentence is a definition, and it contains the whole reproach: "for which they are themselves to blame". Without these words it would be a pleasant text on education. With them it is addressed **to you**, and not to the uneducated.
+W: He divides the blame. The immature are lazy and cowardly. The guardians have an interest in it. And the two need each other. Notice the images: domestic animals, a baby walker, ankle irons, a leash. All of them are about walking. To think is, for him, something that one can only learn by doing it and by falling down.
+W: In the second half, of which you have only the beginning, he makes a distinction that sounds strange to us. "Public" is for him what I write as a person to the whole world. "Private" is what I do in my office. In office one obeys. In writing one may criticize the very same order. So the pastor preaches on Sunday what his church teaches, and on Monday he may publish what is wrong with it.
+P: Immaturity is the inability to use your own understanding without the guidance of another || Not a lack of knowledge. The most learned person can be immature, and a girl of twelve can be mature.
+P: Laziness and cowardice are the reasons || Two reasons, and it is worth asking in each case which of the two it is. The remedy is different.
+P: I do not need to think, if only I can pay || Two hundred and forty years old. Read it once with "subscribe".
+P: Now this danger is not really so very great, for after falling a few times they would surely learn to walk in the end || His whole pedagogy. Compare the lesson on deliberate practice.
+P: He has even grown fond of it || Here he is a psychologist. The chain has become comfortable. Compare La Boétie on habit.
+P: New prejudices will serve, just as well as the old ones did, as a leash for the great unthinking crowd || Written five years before the French Revolution, which he then followed with the greatest sympathy.
+P: argue as much as you like, and about whatever you like, but obey || Is that a compliment to the king or a trap? Two hundred years of commentary have not settled it.
+D: The other Königsberg thinker, Johann Georg Hamann, wrote in a letter that same December: the real immaturity is not that of the pupils but that of guardians who, like Kant, sit warm behind the stove and call others cowardly. The king with his army is the greatest guardian of all. It is the best objection to this day, and it came before the year was out.
+D: "The whole of the fair sex": he means that women too are kept small by guardians. But he does not count on them, and elsewhere he writes about women in a way that spoils one's taste for him. In 1792 Mary Wollstonecraft took the same thought and applied it to women, consistently. See the path on neglected thinkers.
+D: Horkheimer and Adorno asked in 1944 how the age of reason could lead to Auschwitz. Reason that only calculates, they say, becomes a new domination. Michel Foucault came back to Kant's text in his last years, and found in it a task: not a doctrine, but the attitude of asking what we are today and whether we must be so.
+A: "Sapere aude" stands on the coats of arms of schools and universities all over the world, over doors behind which people learn by heart. The essay is probably the most quoted text of the Enlightenment about itself.
+R: Make a list of your guardians, including the electronic ones. Which of them have you chosen?
+R: Answer Hamann in Kant's name. Is it cheap to demand courage from a safe place?
+R: Where are you mature in public and immature at work, or the other way round?
+S: Immanuel Kant, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/kant/
+S: Answering the Question: What Is Enlightenment? | https://en.wikipedia.org/wiki/Answering_the_Question:_What_Is_Enlightenment%3F
+
+@ hume-backgammon
+B: David Hume had the idea for his Treatise at eighteen. He worked so hard on it that he broke down, and wrote a long letter to a doctor about his symptoms. Later he moved to La Flèche in France, where it was cheap, and where Descartes had gone to school. The book came out in 1739 and 1740. It fell, he wrote later, "dead-born from the press". He was in his late twenties.
+B: Before this passage he has, over two hundred pages, taken away the ground from almost everything: cause and effect, the lasting existence of things, and at last the self, which for him is nothing but a bundle of perceptions. Now he looks back at what he has done, and is frightened.
+W: This is no longer a treatise, it is a drama in four acts. Shipwreck. Darkness. Dinner. Curiosity. The language changes with it: long, swinging sentences with sea and storm, then short main clauses. **"I dine, I play a game of backgammon."** The cure is also in the syntax.
+W: Notice that he describes a circle and not a victory. He dines, returns to his studies, finds them cold, wants to burn his books, gets bored with company, walks by the river, and becomes curious. The mind has weather. He makes no attempt to abolish it.
+W: Behind this there is a theory, the same as in the case of the sun that rises tomorrow. Reason alone cannot even keep us alive. What carries us are habit, feeling and other people. So backgammon is not a contradiction of his philosophy but an example of it.
+P: Methinks I am like a man, who having struck on many shoals, and having narrowly escaped shipwreck || Compare Neurath's ship. There one repairs under way. Hume does not know at this point whether he can.
+P: Where am I, or what? From what causes do I derive my existence, and to what condition shall I return || He could be anyone who has ever lain awake.
+P: since reason is incapable of dispelling these clouds, nature herself suffices to that purpose || The key sentence. Not a refutation, but a change of the air.
+P: they appear so cold, and strained, and ridiculous, that I cannot find in my heart to enter into them any farther || "In my heart": it is the feeling that decides here about what deserves to be believed. Is he right to leave it to the feeling?
+P: I am ready to throw all my books and papers into the fire || Many who study something know this evening.
+P: I feel I should be a loser in point of pleasure; and this is the origin of my philosophy || Not duty, not salvation, not a career. Curiosity as a pleasure. Hold this against your own reasons for taking this course.
+P: A true sceptic will be diffident of his philosophical doubts, as well as of his philosophical conviction || Doubt that also doubts itself becomes friendly.
+D: Is it an answer to say that one feels better after dinner? Critics say: he has not solved his problem but fled from it. Thomas Reid, his contemporary, drew another conclusion: if your premises lead to something that you cannot believe for a single hour, then the premises are false. That is a strong argument.
+D: Others see here the greatest honesty in all of philosophy. Descartes doubts in an armchair and knows on which page he will be rescued. Hume really does not know.
+D: One can also ask who cooked the dinner. That the thinker has a circle of friends and leisure is a condition that he does not mention.
+A: Kant was awakened by Hume's doubts and built his whole system as an answer to them. Einstein read the Treatise shortly before he found the theory of relativity, and said that it had helped him to give up the idea of an absolute time. Psychologists such as Alison Gopnik have examined what Hume could have learned about Buddhism from the Jesuits in La Flèche. It is possible, and not proven.
+R: At which point does the mood turn? Find the word.
+R: Write your own version in five sentences: what does your darkness look like, and what is your dinner?
+R: Would Hume have needed the crisis? What would the book be without this passage?
+S: David Hume, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/hume/
+S: A Treatise of Human Nature, Project Gutenberg | https://www.gutenberg.org/ebooks/4705
+
+@ clifford-ship
+B: William Kingdon Clifford was a mathematician of the first rank, and had an idea forty years before Einstein that matter could be a curvature of space. He could do pull-ups with one hand. In April 1876 he read this essay to the Metaphysical Society in London, a club in which bishops, scientists and politicians ate together and argued. It was printed in January 1877. He died of tuberculosis at thirty-three.
+B: He knew what a ship is. In 1870 he had himself been shipwrecked off Sicily on the way to observe an eclipse of the sun. And in the years in which he was writing, people in England were fighting about "coffin ships", overinsured and overloaded, for which a member of parliament named Samuel Plimsoll wanted a law.
+W: He tells two stories, and in each he changes **exactly one thing**. The ship goes down, the ship arrives. The belief is the same, the guilt is the same. So the guilt cannot lie in the outcome. This is the method of a man who is used to proofs.
+W: Then he widens the circle. First the shipowner, who is responsible for others. Then the village innkeeper, and even the wife of a worker with her sayings for the children. Everyone who believes something carelessly weakens the common property: words, habits, trust in one another.
+W: Look at how the shipowner manages to believe. He does not lie. He dismisses "ungenerous suspicions". He is, in his own eyes, a better person at the end than at the beginning.
+P: he had acquired his belief not by honestly earning it in patient investigation, but by stifling his doubts || Beliefs are here something that one earns, like money. And one can steal them.
+P: he had no right to believe on such evidence as was before him || The sentence that is repeated almost word for word later. A right to believe is an unusual idea. Who grants it?
+P: the question of right or wrong has to do with the origin of his belief, not the matter of it || Not what you believe, but how you came by it. Compare the lesson on calibration: a good decision and a good outcome are two different things.
+P: no one man's belief is in any case a private matter which concerns himself alone || Against the modern sentence "that is just my opinion".
+P: The danger to society is not merely that it should believe wrong things, though that is great enough; but that it should become credulous || Read it with today's news in mind. The damage is not the single lie.
+D: William James called him a delicious enfant terrible and replied with the essay that you will find next to this one. His main point: Clifford is ruled by the fear of being fooled. Whoever only wants to avoid mistakes will miss truths. To shun error and to find truth are two commands, and they can contradict each other.
+D: Is the rule itself supported by sufficient evidence? One can turn it on itself. And children would never learn to speak if they first asked for proof. Philosophers who defend him today put it more mildly: the more someone else has to pay for a mistake, the more evidence you owe.
+D: Lack of evidence is often unevenly distributed. In Clifford's examples the powerful believe what suits them. That is not by chance. It would be worth asking whether his rule applies above all to those who have the means to inspect the ship.
+A: The debate with James has remained the standard case. Today it returns in the question of whether one may share a report without having checked it. Every engineer who has to sign knows the shipowner.
+R: Write down the sentences with which the shipowner reassured himself. Which one have you used?
+R: Is there a belief to which you have a right although you cannot prove it?
+R: Is the innkeeper really as responsible as the shipowner?
+S: The Ethics of Belief, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/ethics-belief/
+S: The Ethics of Belief, Wikisource | https://en.wikisource.org/wiki/The_Ethics_of_Belief
+
+@ james-will
+B: William James, a trained physician, brother of the novelist Henry James, was one of the founders of psychology in America. In 1896 he spoke to the philosophical clubs of Yale and Brown. He himself later regretted the title. "The Right to Believe" would have been better.
+B: There is a life behind it. At twenty-eight he had been through a deep depression and could not see any reason why he should not regard himself as a machine. In April 1870 he wrote in his diary that he had read a definition of free will and that his first act of free will would be to believe in free will. So he had tried out what he recommends here.
+W: The beginning is a set of definitions. An option can be living or dead, forced or avoidable, momentous or trivial. Only if **all three** fit is it "genuine". Take your time over this. Nearly all misuse of the essay comes from people who skip this page.
+W: Then the thesis, in one single long sentence. Its core: not deciding is also deciding, out of a feeling, with the same risk.
+W: After the row of stars come the examples that make the essay strong. They have to do with trust among people, and not yet with God. Friendship, promotion, a train with robbers. In these cases belief is **one of the causes** of the fact. Only later, which is not in this selection, does he pass on to religion, and there it becomes harder.
+P: I do not offer you a genuine option, for it is not forced || You can also stay at home. Many a "now or never" dissolves in this way.
+P: is itself a passional decision—just like deciding yes or no—and is attended with the same risk of losing the truth || The heart of it. Someone who waits does not stand outside.
+P: ten to one your liking never comes || Test it on the last person of whom you thought that they did not like you.
+P: A whole train of passengers (individually brave enough) will be looted by a few highwaymen, simply because the latter can count on one another || An example of coordination that would fit in with La Boétie. Whoever stands up first needs a belief for which there is no evidence yet.
+P: where faith in a fact can help create the fact || Notice the "can". He does not say that every wish comes true.
+P: If we stand still we shall be frozen to death. If we take the wrong road we shall be dashed to pieces || The ending is a quotation from the lawyer Fitzjames Stephen. He is not reassuring. He only says that there is no safe place.
+D: From friendship to God is a big step. My trust can make you into my friend. My faith cannot make God exist. James knew this, and in the religious case he argues differently: the good that faith brings one can have now. Bertrand Russell mocked that with this method one could also believe in Santa Claus, if it makes one happy.
+D: One of his examples has aged badly: that the hearts of women are conquered by a man who insists that they must love him. Read it as a warning of what the thought turns into when the other person is not asked.
+D: Psychology has examined expectations that fulfill themselves. There are such effects, for instance between teachers and pupils, but they are mostly smaller than the first famous studies said.
+A: The pragmatism that he helped to found asks of every idea what difference it makes in practice. It is America's most influential contribution to philosophy. Self-help literature has made of the essay the message that you only need to believe in it firmly. That is not what it says.
+R: Name an option of your own. Is it living, forced and momentous?
+R: Where is your waiting for evidence a virtue, and where is it fear?
+R: Let Clifford's shipowner quote James. At which of the three conditions does he fail?
+S: William James, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/james/
+S: The Will to Believe | https://en.wikipedia.org/wiki/The_Will_to_Believe

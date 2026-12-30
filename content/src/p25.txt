@@ -1,0 +1,349 @@
+# 25 | The limits of reason | What can thinking do, and where does it have to stop? | melencolia
+## dare-to-know | It is so comfortable not to think | philosophical
+G: Measure your own habits against the sharpest short text ever written on intellectual laziness.
+I: In 1783 a Berlin pastor asked in a footnote what this "enlightenment" that everyone was talking about actually was. Immanuel Kant answered a year later in a few pages. Enlightenment is the way out of an immaturity for which you yourself are to blame. Immaturity is the inability to use your own understanding without being led by another. You are to blame when what is lacking is not understanding but **resolve and courage**.
+I: Then he becomes unpleasant. The causes are laziness and cowardice. It is so comfortable to be immature. I have a book that understands for me, a pastor who has a conscience for me, a doctor who judges my diet for me. I do not need to think, if only I can pay. And the guardians see to it that nobody dares to walk alone. They show people how dangerous it is.
+I: His motto is an old line from Horace: **sapere aude**, dare to know. And he asks for only one condition, the freedom to use one's reason in public, that is, to write and speak to the world as a person who knows something. In office, he adds, the officer and the tax collector have to obey.
+E: You have a question about a contract, a pain, a poem. Within four seconds a machine gives you a good answer. You have saved time. Ask once a day what it would have been like to walk the first two hundred steps yourself.
+O: Nobody can check everything. Whoever reads three papers and then knows better than his doctor is not enlightened, but vain. A good part of reason is knowing whom to trust and why. And Kant's "own understanding" had gaps: in the same text he calls the whole fair sex timid, and he did not have them in mind as people who might speak.
+L: Philosophy. The text was printed in December 1784. The translation in the library was made for this course.
+Q: When is immaturity your own fault, according to Kant?
++ When you lack the courage and not the understanding
+- When you lack the schooling and not the leisure time
+- When you lack the talent and not the right teachers
+Y: That is why it is no insult to the simple. It is aimed at those who could.
+Q: What does he say about guardians?
++ They show people the danger of walking on their own
+- They teach people how to walk and then let them go
+- They force people to read books that are too hard
+Y: He explains dependence from two sides: those who find it convenient, and those who profit from it.
+Q: How can one answer the objection that nobody can check everything?
++ By judging whom one trusts, and for what reasons
+- By trusting only what one has seen with one's eyes
+- By trusting whoever speaks with the most certainty
+Y: To hand over a question is not immature. To hand it over without looking is.
+K: What did you let somebody or something else think for you this week, although you could have done it?
+M: A strong answer names one case in which it was sensible and one in which it was laziness, and says how to tell them apart.
+T: For seven days: before you look anything up, write down your own answer in one sentence. Then compare.
+S: Immanuel Kant, Was ist Aufklärung? (German text) | https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F
+S: Immanuel Kant, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/kant/
+C: kant-enlightenment
+
+## flying-man | A man who falls and feels nothing | philosophical
+G: Do a thought experiment that is six hundred years older than Descartes.
+I: Imagine, says Ibn Sina, whom Europe called Avicenna, that you were created this very moment, fully grown, **floating in empty space**. It is dark. No air touches you. Your arms and legs are spread apart, so that they do not touch each other. You have no memories. So you know nothing of a body, nothing of a world. Is there anything of which you would be sure?
+I: Yes, says Ibn Sina: that you are. You would not be able to say how long, how wide or how heavy. And yet you would affirm your own existence. Now comes the step. What I affirm cannot be the same as what I do not affirm. I affirm myself and not my body. So **I am something other than my body**.
+I: He was a doctor and wrote the medical handbook that was used in Europe for centuries. He knew very well how much the mind depends on the brain. That makes the experiment all the more remarkable.
+E: You wake up at night in a strange bed. For a second you do not know where you are, how old you are, or what day it is. But that someone is there who does not know it, that is quite certain.
+O: The conclusion does not hold. I can know that Clark Kent is in the room without knowing that Superman is there, and they are the same man all the same. That I can think of myself without my body does not show that I could exist without it. Moreover, who says that the floating man would feel anything at all?
+L: Philosophy. How the argument is to be understood, as a proof or only as a pointer, is disputed among experts. The great objection to it is the same as the one to Descartes.
+Q: What does the floating man know with certainty, according to Ibn Sina?
++ That he exists, though not that he has a body
+- That he has a body, though not where it is now
+- That he was created, though not who created him
+Y: No sense tells him anything, and something remains nevertheless.
+Q: Where is the flaw in the step to "I am not my body"?
++ Not knowing that two things are one does not make them two
+- Not feeling the body for a time makes one lose it for good
+- Not having a memory means that one cannot draw conclusions
+Y: What I know about a thing and what the thing is are two questions.
+Q: What makes it remarkable that he, of all people, thought this up?
++ He was a physician who knew how the body acts on the mind
+- He was a sailor who had himself once floated in open water
+- He was a skeptic who believed that nothing could be known
+Y: Compare the lesson on Elisabeth of Bohemia. The question of how the two are connected remained.
+K: What would remain of you if name, memory and body were taken away? Is that still you?
+M: A strong answer does not stop at a word such as "soul" or "I", but says what this rest can do and what it cannot.
+T: Lie down in the dark for ten minutes without moving. Notice when the edges of your hands become unclear.
+S: Floating man | https://en.wikipedia.org/wiki/Floating_man
+S: Ibn Sina, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/ibn-sina/
+
+## elisabeth | The question Descartes could not answer | philosophical
+G: See how a polite letter can shake a whole system.
+I: In May 1643 Elisabeth of Bohemia, a princess of twenty-four living in exile in The Hague, wrote to René Descartes. He had taught that the mind is a thing that thinks and takes up no space, and that the body is a thing in space that does not think. Her question: **how then can the soul move the body?** Things move each other by pushing and touching. What takes up no space cannot push anything.
+I: Descartes answered with a comparison: heaviness, too, moves a stone without touching it. She replied that he himself had just shown in his books that this old idea of heaviness is nonsense. He wrote that one should not think about it too much, but simply live and talk, and then one would notice the union. She thanked him, and stuck to her question. She would sooner grant that the soul has matter and extension, she wrote, than that a thing without matter could move a body.
+I: The two went on writing until he died. It was at her insistence that he wrote about the passions. She told him about her illnesses, her worries and her family, and asked how anyone can think clearly in such circumstances. She thus brought **the body into philosophy**, which he had left at the door.
+E: You want to lift your arm, and it rises. In between there are nerves, muscles, chemistry. At what point does the wish take hold? Each time you give an answer, ask again: and how does it do that?
+O: Perhaps the question is put wrongly. We do not know in the end how matter acts on matter either. Hume would say: we see that one follows the other, and nothing more. In that case the soul would be no more puzzling than two billiard balls.
+L: Philosophy. The letters have been preserved. Her question is still the standard objection to any strict separation of mind and body.
+Q: What is Elisabeth's objection?
++ What takes up no space cannot push anything that does
+- What takes up no space cannot be loved by any person
+- What takes up no space cannot be named by a philosopher
+Y: She takes Descartes's own theory of motion and applies it to him.
+Q: Why does his comparison with heaviness not help him?
++ He had himself declared the idea to be nonsense before
+- He had himself never made any experiments with weights
+- He had himself taken it from a letter that she had sent
+Y: One may not use an explanation that one has just thrown out.
+Q: What did she add to the topic, apart from the objection?
++ How illness, worry and duties act upon one's thinking
+- How a machine can be built that answers all questions
+- How the soul can be proved from the order of the stars
+Y: It was not a private matter. It was evidence that he had overlooked.
+K: Which of your convictions did you get by thinking, and which by a full stomach, a good night or a fear?
+M: A strong answer finds one conviction for which the state of the body played a part, and asks whether it is therefore wrong.
+T: Ask one naive question this week, one that you believe everyone else can answer. Stick to it if the answer is polite and empty.
+S: Elisabeth, Princess of Bohemia, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/elisabeth-bohemia/
+
+## hume-cause | The sun has not promised anything | philosophical
+G: Find out on what your most ordinary certainty rests.
+I: One billiard ball rolls up to another, there is a click, and the second one moves off. What did you see? One movement, contact, another movement. Did you see the **must**? David Hume looked for it, and did not find it. We see that things follow one another. That the second had to follow, we never see.
+I: So why do you expect it? Because it was always so. And why should it be so tomorrow, too? Because nature does not change. And how do you know that? Because up to now it has not changed. Now you are walking in a circle. Every proof from experience already presupposes that the future will be like the past. **This one sentence, on which everything rests, cannot be proved.**
+I: Hume does not conclude that you should stop expecting. You cannot, any more than you can stop breathing. What carries us is not reason, but habit. "Custom is the great guide of human life."
+E: Bertrand Russell tells of a chicken that is fed every morning. After hundreds of mornings it is quite sure. Then comes the morning on which its neck is wrung. Up to that point its reasoning was not worse than yours.
+O: Is it not reasonable all the same? Someone who jumps out of the window because the future is open is no philosopher. Perhaps we call "reasonable" just what relies on experience, and there is no further court above it. Others say: it is enough that we test bold guesses and drop those that fail, without ever needing the principle.
+L: Philosophy. The problem of induction has been discussed for nearly three hundred years, and there is no solution that all accept. The sciences work splendidly without one.
+Q: What do we not see when one ball strikes another?
++ That the second movement had to follow from the first
+- That the second movement came later than the first one
+- That the second movement began in a different place
+Y: Sequence and contact are there to be seen. The necessity we add.
+Q: Why does the reason "it has always been so" turn in a circle?
++ It already assumes that the future will be like the past
+- It already assumes that nobody has ever made a mistake
+- It already assumes that nature was created by some mind
+Y: The assumption that is to be proved is hidden in the proof.
+Q: What does Hume recommend as a consequence?
++ To go on living by habit, and to be less proud of reason
+- To give up all expectations until the proof has been found
+- To replace experience by strict proofs as in mathematics
+Y: The next lesson shows how he himself managed that.
+K: What do you count on every day only because it has always gone well?
+M: A strong answer finds something that could really change, and says what the first sign would be.
+T: Write down three sentences with "always" that you believe. Behind each write: how many cases do I know, and who would have told me of the exceptions?
+S: David Hume, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/hume/
+S: The Problem of Induction, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/induction-problem/
+
+## backgammon | Then he played backgammon | philosophical
+G: Learn how one can doubt radically and stay sane.
+I: At the end of the first book of his Treatise, Hume, who was twenty-eight when it appeared, does something that no philosopher had done in this way. He describes what his own arguments have done to him. He feels like a man who has struck on many shoals and is now to go out to sea in a leaky boat. Every belief seems to him as good as any other. Where am I, or what? He sees himself in **the deepest darkness**.
+I: What helps him? No argument. "I dine, I play a game of backgammon, I converse, and am merry with my friends." After three or four hours he comes back to his speculations, and they seem to him so cold, strained and ridiculous that he cannot find it in his heart to go into them any further. Nature has cured him.
+I: But he does not leave it at that. Some time later, alone in his room or on a walk, he becomes **curious** again. He would feel that he was losing something if he did not follow this. So he goes on thinking, from inclination and not from duty. The result is a mild doubt that also doubts itself, and leaves everyone his dinner.
+E: It is three in the morning, and everything is meaningless: the work, the marriage, the world. At half past eight, after coffee, the arguments are the same, and they have no teeth. Which one of the two is you?
+O: That is a mood and not a refutation. Whoever plays when things become difficult has not answered the question but dropped it. And not everyone has a circle of friends with a backgammon board at hand.
+L: Philosophy and confession. If the dark mood lasts for weeks, and dinner does not help any more, then this is not a philosophical matter, and a doctor is the right person.
+Q: What brings Hume out of his despair?
++ Dinner, a game and company, and not a better argument
+- A better argument, which he had overlooked until then
+- A prayer that he had learned in his childhood at home
+Y: Reason could not get rid of the clouds. "Nature herself suffices to that purpose."
+Q: Why does he return to philosophy afterward?
++ Because he is curious again and would miss something
+- Because he has promised the publisher a second volume
+- Because he is afraid of what people will say of him
+Y: He makes philosophy a pleasure that one may have, and no longer a duty that one must bear.
+Q: What does his mature attitude look like?
++ He doubts, and he does not take his doubt too seriously
+- He doubts, and he therefore refuses to act in daily life
+- He no longer doubts, since the crisis had cured him of it
+Y: A true skeptic is distrustful of his doubts as well as of his convictions, he writes.
+K: What is your backgammon? And do you use it as a cure or as a way out?
+M: A strong answer names something particular and a sign by which you notice that you have started to run away.
+T: Take the gloomiest judgment that you made at night. Judge it again after a meal with someone. Write down both versions.
+S: A Treatise of Human Nature | https://www.gutenberg.org/ebooks/4705
+S: David Hume, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/hume/
+C: hume-backgammon
+
+## kant-spectacles | The glasses you cannot take off | philosophical
+G: Understand Kant's great turn with the help of one picture.
+I: Hume, Kant said, woke him from his dogmatic slumber. If necessity cannot be seen in the world, where does it come from? Kant's answer turned everything round. Until now people assumed that our knowledge has to follow the objects. Let us try it the other way: **the objects have to follow our way of knowing**. He compared it to Copernicus, who let the observer turn instead of the stars.
+I: The usual picture is this. If you had been born with blue glasses, you would see everything in blue. You would be quite sure in advance that the next thing would be blue too, and you would be right. According to Kant, space, time, and cause and effect are such glasses. We do not find them in experience. **They make experience possible in the first place.**
+I: This has a price. We know with certainty how things must appear to us. What they are in themselves, behind the glasses, we can never know. God, freedom and the soul lie there. Reason keeps asking about them, because it cannot help it, and every time gets tangled in contradictions.
+E: A map shows every city as a dot. Whoever knows only this map will say: cities are round. He is not lying, and he has found out something, about the map.
+O: How does he know that there is anything at all behind the glasses, if one can know nothing about it? And are the glasses the same for everyone and forever? Einstein's physics treats space and time differently from Kant. Perhaps the glasses can be ground anew.
+L: Philosophy. The picture with the glasses is a teaching aid and does not come from Kant in this form. Specialists argue about whether he meant two worlds or two ways of looking at one.
+Q: What is the turn that Kant compares with Copernicus?
++ That objects have to conform to our way of knowing
+- That the earth has to be thought of as the center
+- That knowledge has to do without any experience
+Y: It is not we who take the order from things. We bring it with us.
+Q: Why can we know in advance that every event has a cause?
++ Because we cannot experience anything otherwise at all
+- Because so far a cause has been found for each event
+- Because physicists have proved it by many experiments
+Y: The second answer would be Hume's habit. Kant wanted more than that.
+Q: What does this knowledge cost?
++ We never learn what things are apart from us
+- We never learn what other people think of us
+- We never learn what happened before our birth
+Y: Certainty about appearances, ignorance about the things in themselves.
+K: Which of your glasses have you once noticed, because someone else had other ones?
+M: A strong answer names a pattern into which you put everything, and the moment when it did not fit.
+T: Describe a quarrel three times: as a matter of money, of recognition, and of fear. Which pair of glasses do you usually wear?
+S: Immanuel Kant, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/kant/
+
+## kant-duty | What if everyone did it? | philosophical
+G: Get to know the strictest test for a reason, and its most famous failure.
+I: A shopkeeper gives a child the right change. Why? If it is because cheating would get around, then he has been clever. If it is because it is right, he has been good. Kant looks for a morality that does not depend on what you happen to want. He finds a test: **act only on that maxim which you could also want as a general law**.
+I: An example. I need money and promise to pay it back, although I know that I cannot. As a general law this would mean that everyone may promise falsely when in need. Then nobody would believe any promise, and my trick would not work. So it lives from the fact that others do not do it. I am making an **exception for myself**, and that is the heart of the wrong.
+I: He puts it in another way as well: treat humanity, in yourself and in others, never merely as a means, but always also as an end. You may use the taxi driver. You may not use him as if he were only a steering wheel.
+E: You park in the disabled space "just for two minutes". You would not like a law that everyone may do so for two minutes. You want the rule to hold and yourself to stand outside it.
+O: A murderer asks where your friend is hiding. Kant wrote in 1797 that you must not lie even then. Hardly anyone follows him there. Perhaps one can only choose the maxim more carefully. But that is the very problem: how I describe my action decides whether it passes, and I am the one who describes it.
+L: Philosophy. Experts still argue about whether the rigid answer follows from his theory or only from his character.
+Q: What does the test check?
++ Whether I could want everyone to act for this reason
+- Whether most people do in fact act for this reason
+- Whether acting for this reason will turn out well
+Y: It is not a forecast. It asks whether my reason still works if everyone has it.
+Q: What is wrong with the false promise?
++ It uses a trust that it would destroy as a general rule
+- It uses a word that the lender does not quite understand
+- It uses a law that was meant for quite different matters
+Y: It feeds on the honesty of others. That is what makes it an exception for oneself.
+Q: What does the second formula forbid?
++ To treat a person as nothing more than a tool
+- To pay a person for the work that he has done
+- To ask a person for help when one is in trouble
+Y: The word "merely" is decisive. We use one another all the time, and that is all right if the other can agree.
+K: For which exception of yours would you not want a law?
+M: A strong answer states the maxim honestly, without a flattering description, and draws a consequence.
+T: Take one excuse of this week. Turn it into a law: "Everyone may ... when ...". Would you sign it?
+S: Kant's Moral Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/kant-moral/
+
+## clifford-james | May you believe what you hope? | philosophical
+G: Decide a dispute that concerns you every day.
+I: A shipowner has an old ship and passengers who want to emigrate. Doubts trouble him. An inspection would be expensive. So he talks himself out of the doubts: she has survived so many storms, Providence will protect the families. In the end he believes it sincerely. The ship goes down. He is guilty of these deaths, says the mathematician William Clifford in 1877. And, now comes the point: he would be **just as guilty if she had arrived safely**. He had no right to believe it on such evidence.
+I: Hence his law: it is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence. No belief is a private matter. Whoever makes a habit of believing easily makes his neighbors into liars.
+I: The psychologist William James contradicted him in 1896. There are questions that evidence does not decide, that are important, and in which waiting is also a choice. Will this person become my friend? If I wait for proof before I show him trust, he never will. There are cases in which **faith in a fact can help create the fact**. Whoever never wants to be wrong has also chosen, and that out of fear.
+E: You apply for a position for which the chances are uncertain. If you think that you can do it, you prepare better. Clifford asks: do you have reasons? James asks: is your doubt a reason, or only a mood that calls itself caution?
+O: James opens a door through which much can come in. Who decides that a question is open, living and urgent? The shipowner, too, would have said: "Evidence does not decide it, and I have to act." The difference is who drowns.
+L: Philosophy. That confidence can improve a performance has been shown for some tasks. That wishing makes things true has not.
+Q: Why is the shipowner guilty even if the ship arrives?
++ Because he had no right to his belief on such evidence
+- Because he had earned too much money from the passengers
+- Because he had not told his wife about any of his doubts
+Y: What counts is how he came by the belief. The outcome is luck.
+Q: When does James allow a belief without sufficient evidence?
++ When the question is open, matters, and cannot be put off
+- When the belief is old and has been shared by many people
+- When the belief is comforting and does no harm to science
+Y: Three conditions, and all of them have to be met. Many who quote him leave them out.
+Q: How can you test whether you are on the side of the shipowner?
++ Ask who will bear the damage if the belief is false
+- Ask who else is of the same opinion as you are now
+- Ask who has the better memory for the earlier storms
+Y: To hope at one's own risk and to hope at the risk of others are two different things.
+K: Which of your beliefs would you give up if you had to show the evidence?
+M: A strong answer says who would pay for the mistake, and whether the belief itself could help to make it true.
+T: Take one hope and one fear. Write down the evidence for each. For which one did you demand less?
+S: The Ethics of Belief, by W. K. Clifford | https://en.wikisource.org/wiki/The_Ethics_of_Belief
+S: The Will to Believe, by William James | https://www.gutenberg.org/ebooks/26659
+S: The Ethics of Belief, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/ethics-belief/
+C: clifford-ship james-will
+
+## tractatus | What cannot be said | philosophical
+G: Learn where a young man drew the line of language, and why he then became a village teacher.
+I: Ludwig Wittgenstein, a son of one of the richest families in Vienna, wrote a book in the trenches of the First World War that has about eighty pages. Every sentence is numbered. It begins: the world is everything that is the case. It ends: whereof one cannot speak, thereof one must be silent.
+I: In between is one idea. A sentence is **a picture of a possible fact**. In a Paris court, it is said, an accident was shown with toy cars. The cars can stand for the real ones, because they can be arranged in the same way. So a sentence has sense if it shows how things would be if it were true. "The cup is on the table." But "murder is wrong" or "life has a meaning" show no arrangement of things. They are attempts to say something that cannot be said.
+I: Many scientists read this as good riddance: ethics is nonsense, away with it. He meant the opposite. In a letter he wrote that his book had two parts, the one written here, and everything that he had **not** written, and this second part was the important one. He thought that he had solved the problems of philosophy, gave away his fortune, and became a village teacher.
+E: You stand at a grave with someone. You could say sentences. Most of them would be true and useless. You put your hand on her shoulder. He would say that you have now shown what cannot be said.
+O: If what the book says is right, then the book itself is nonsense, because it is not a picture of facts. He noticed this himself: whoever understands him throws away the ladder after climbing up on it. Is that profound, or is it cheating? And why should only pictures have sense, when we ask, curse, thank and promise?
+L: Philosophy. He himself later rejected a great part of it. See the next lesson.
+Q: When does a sentence have sense, according to this book?
++ When it shows how things are if it is true
+- When it is used by many people in daily life
+- When it moves the listener to do something good
+Y: The second answer comes close to his later view.
+Q: What did he think of what cannot be said?
++ That it is the more important part
+- That it is a sickness of language
+- That it is a matter for the poets
+Y: He did not want to get rid of ethics. He wanted to protect it from chatter.
+Q: What is the best-known difficulty of the book?
++ By its own standard its sentences have no sense
+- By its own standard its numbers are incorrect
+- By its own standard its author has to be silent
+Y: Hence the picture of the ladder that one throws away.
+K: What do you talk about although it can only be shown?
+M: A strong answer finds something for which you use many words, and an act that would say it more clearly.
+T: Do not explain one thing today that you would usually explain: an apology, affection, a conviction. Show it.
+S: Ludwig Wittgenstein, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/wittgenstein/
+S: Tractatus Logico-Philosophicus | https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus
+
+## beetle | Everyone has a box with a beetle | philosophical
+G: Test the idea that you know from the inside what "pain" means.
+I: Ten years later Wittgenstein came back and began to attack his own book. Language is not a picture. It is **a bundle of tools and games**. What is common to all games, chess, football, a child who throws a ball against a wall? Look, he says, do not think. You will find no single feature, only similarities that overlap, as in a family. And the word works splendidly all the same. In most cases the meaning of a word is its use.
+I: Then the beetle. Suppose that everyone had a box with something in it that we call "beetle". Nobody can look into another person's box. Everyone says that he knows only from his own beetle what a beetle is. It could be that there is something different in every box. It could be empty. Then the thing in the box **plays no part** in the word.
+I: So it is with pain, if one thinks of it as a private object to which I attach a word inside. I did not learn the word that way. A child falls down and screams, and the adults talk to it, and teach it to say "ow" and later "it hurts". The word grows out of a shared life, not out of a private look into oneself.
+E: Two people say that they are "fine". One of them means that nothing hurts, the other that he does not want to talk about it. No look inside helps. You have to know what they do with this word.
+O: But there is something in the box! I feel my pain, and no analysis of the word removes it. Whoever says that it plays no part has left out the most important thing. This is where the debate on consciousness begins, to which a path of its own is devoted.
+L: Philosophy. What exactly the argument against a private language proves is one of the most discussed questions of the 20th century.
+Q: What is the lesson of the word "game"?
++ A word can work without a feature common to all cases
+- A word can work only if there is a precise definition
+- A word can work only among people who are of one family
+Y: He calls it family resemblance. Try it with "art", "religion" or "love".
+Q: Why does the thing in the box play no part in the word?
++ The word works in the same way whatever is in there
+- The word was invented before the first box was made
+- The word can be translated into all other languages
+Y: If it cancels out, it cannot be what fixes the meaning.
+Q: How does a child learn the word "pain"?
++ In a life with others, from falls and cries and comfort
+- In a quiet moment, by turning its attention to its inside
+- In a lesson at school, from a definition out of a textbook
+Y: The word replaces the crying, he says. It does not describe it.
+K: Which word do you use in a quarrel as if everybody had the same beetle in the box?
+M: A strong answer takes a word such as "respect" or "freedom", and describes two uses of it that do not fit together.
+T: Take one such word and do not define it. Collect five sentences in which it really does something.
+S: Ludwig Wittgenstein, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/wittgenstein/
+S: Private Language, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/private-language/
+
+## godel | A sentence that says it cannot be proved | well
+G: Understand the most misused theorem of the 20th century so that you will not be bluffed with it.
+I: Around 1900 the foundations of mathematics had cracks, and David Hilbert wanted to repair them once and for all: a list of axioms from which everything true can be proved, and a proof that no contradiction can arise. On September 7, 1930, at the end of a discussion in Königsberg, a shy man of twenty-four said in passing that this will not work. The next day, in the same city, Hilbert gave his speech with the words: we must know, we will know.
+I: Kurt Gödel's idea: one can translate statements about proofs into numbers. Then arithmetic can talk about itself. He builds a statement G that says in effect: **"G cannot be proved in this system."** If the system proved G, it would have proved something false. So if the system is sound, G is unprovable. But that is just what G says. So G is true, and the system cannot get at it. And if you add G as a new axiom, there will be a new G.
+I: His second result: no such system can prove that it is itself free of contradiction. What it does **not** say: that nothing is certain, that truth is relative, that mathematics is wrong, or that everything is somehow a matter of faith. It holds for formal systems with rules that a machine could check, and with enough arithmetic in them.
+E: A rule book for a club contains the sentence: "This rule cannot be derived from the other rules." You can see that it is right. The rule book itself cannot say so. Something like this happens, only with numbers and without a trick.
+O: Does this show that the human mind can do more than any machine, because we see that G is true? John Lucas and Roger Penrose have argued so. Most logicians object: we see it only if we know that the system is free of contradiction, and with really large systems we do not know that either.
+L: Well supported: it is a proven theorem, and the proof has been checked by computer. The applications to mind, God and politics are not part of the theorem.
+Q: What does the first theorem say?
++ Every such system without contradiction leaves truths it cannot prove
+- Every such system without exception contains errors that no one can see
+- Every such system without axioms contains only truths that are relative
+Y: Three conditions: free of contradiction, with rules a machine can check, and with enough arithmetic.
+Q: What would happen if you added G as an axiom?
++ There would be a new sentence of the same kind
+- There would be a system that is finally complete
+- There would be a contradiction in the old axioms
+Y: The gap moves along with you. It cannot be closed by adding.
+Q: Someone says: "Gödel proved that nothing is certain." What is the right answer?
++ He proved it with certainty, and it is about formal systems
+- He did think so, but he never published the proof for it
+- He proved it only for physics, and not for mathematics
+Y: The theorem is itself a proof. It limits systems of proof, not truth.
+K: Where do you want to have a complete system, although a gap would do no harm?
+M: A strong answer names a plan or a rule book, and says how you would live with a case that it does not cover.
+T: Collect one misuse of Gödel in a book, a talk or a comment. Rewrite the sentence so that it is true.
+S: Gödel's Incompleteness Theorems, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/goedel-incompleteness/
+S: Gödel's incompleteness theorems | https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems
+
+## neurath-boat | Repairing the ship at sea | philosophical
+G: Choose between a foundation and a boat as the picture of what you know.
+I: Descartes wanted to tear down the house and build it again from the foundation. First doubt everything, then find one thing that is certain, and then put stone upon stone. The Viennese economist Otto Neurath thought that this was not possible for anyone. We are **like sailors who must rebuild their ship on the open sea**, and can never take it apart in dock and set it up anew out of the best parts.
+I: That is: you can replace any plank, but not all of them at the same time. While you repair one, you stand on the others. There is no point outside from which one could check everything at once. Every belief may be questioned, and at every moment you need most of the others in order to do so.
+I: Neurath knew what he was talking about. He organized museums for working people in Vienna, invented a language of pictures from which the signs in our airports are descended, fled from the Nazis twice, the second time in a boat across the Channel, and began anew in England.
+E: You notice at thirty-five that your father was wrong about money. You do not have to rethink your whole childhood. You take out this plank, and you see which others were nailed to it.
+O: A ship that floats may still be going in the wrong direction. A conspiracy theory also hangs together well, plank by plank. So agreement among my beliefs is not enough. Somewhere the ship has to touch the water, and that means that experience must be able to make it leak.
+L: Philosophy. The picture became famous through W. V. Quine, who put it at the front of his book Word and Object.
+Q: What does the picture of the ship say about our knowledge?
++ Each part can be replaced, but never all parts at once
+- Each part is equally rotten, and all of it will go down
+- Each part has its place, and one had better not touch it
+Y: It is a modest and at the same time an active picture.
+Q: What distinguishes Neurath from Descartes?
++ He does without a foundation that is safe from any doubt
+- He does without experience and trusts in reason alone
+- He does without any change in what has once been learned
+Y: Descartes looks for the rock, Neurath repairs under way.
+Q: What does the objection demand in addition?
++ Contact with experience, and not only inner agreement
+- Contact with an authority, and not only one's own eyes
+- Contact with tradition, and not only with new thoughts
+Y: Coherence is necessary and not enough. Look for the places at which you could spring a leak.
+K: Which plank have you replaced in the last five years, and what were you standing on?
+M: A strong answer names one belief, what replaced it, and what else had to change with it.
+T: Draw your ship: ten beliefs as planks. Mark the one that you would touch last. Why this one?
+S: Neurath's boat | https://en.wikipedia.org/wiki/Neurath%27s_boat
+S: Otto Neurath, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/neurath/
