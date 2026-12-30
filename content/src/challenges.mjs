@@ -143,4 +143,79 @@ End with one sentence: what did your first text quietly take on faith?`,criteria
 Answer in 250 words. You may not write that it will be all right, and you may not write that they are right to despair. Every claim about the state of the world has to be one that you have **checked today**, with its source. Include one thing that they can do before Friday.
 
 Then write 50 words that you do not send: which sentence was meant to calm you and not them?`,criteria:['The fear is taken seriously before anything is corrected','Every factual claim has a source and a date','It contains neither a promise nor a prophecy of doom','The action is small, definite and within the friend\'s reach','The unsent lines admit something about the writer'],hint:'Begin with what they wrote, and not with what you know.'},
+{id:'sunzi',kind:'proof',title:'Master Sun counts without counting',area:'Mathematics from Sumer',level:2,ask:`A problem from a Chinese handbook that is roughly 1,600 years old. Its exact date is disputed. There is an unknown number of things. Count them in threes, and 2 are left over. In fives, 3 are left over. In sevens, 2 are left over. How many are there?
+
+1. Find the smallest answer, and then **all** answers.
+
+2. Master Sun gives a recipe for any remainders: multiply the first by 70, the second by 21, the third by 15, add them up, and take away 105 as often as you can. Explain why just these three numbers do it.`,hint:'What remainders does 70 leave when you divide it by 3, by 5 and by 7? Then ask the same about 21 and 15.',solution:`1. The smallest answer is **23**. If two numbers both fit, their difference can be divided by 3, by 5 and by 7. These have no common factor, so it can be divided by 105. All answers are 23, 128, 233, and so on.
+
+2. Each number is a switch that works on one count only. 70 leaves 1 in threes and nothing in fives or sevens. 21 leaves 1 in fives and nothing in threes or sevens. 15 leaves 1 in sevens and nothing in the others. So 70 times the first remainder sets the first count and disturbs neither of the others.
+
+Here: 140 + 63 + 30 = 233, and 233 minus 105 minus 105 is 23.
+
+What to take from it: when three conditions seem tangled, look for a move that changes one of them and leaves the others alone. That is most of engineering, and a good part of negotiation.`,src:[['Sun Zi, MacTutor','https://mathshistory.st-andrews.ac.uk/Biographies/Sun_Zi/']]},
+{id:'two-roots',kind:'proof',title:'The equation with two answers',area:'Mathematics from Sumer',level:2,ask:`Al-Khwarizmi's second kind of equation: "a square and twenty-one are equal to ten roots".
+
+1. Solve it with a **drawing**, not with the school formula. Cut and move areas.
+
+2. This time there are two answers, and both are lengths. Where does the drawing let in the second one?
+
+3. Put another number in the place of 21. For which numbers is there no answer at all? Prove it from the drawing.`,hint:'Draw a rectangle with one side x and the other 10. Mark the middle of the side of length 10. The square on half of it has the area 25.',solution:`1. A rectangle x by 10 consists of the square x by x and a remainder x by (10 minus x), and this remainder is 21. So we want two lengths that add up to 10 and enclose 21. Let them be 5 plus d and 5 minus d. Cut and move the pieces: their rectangle is the square on 5 with a small square on d missing. So 25 minus the square on d is 21, and d is 2. The lengths are **3 and 7**.
+
+2. The unknown may be the shorter side or the longer one. The drawing does not say which. Check: 9 + 21 = 30 and 49 + 21 = 70.
+
+3. The square on d cannot be less than nothing. So the number can be at most **25**, the square on half the roots. At exactly 25 both sides are 5, and there is one answer. Above that there is none: of all rectangles with the same border, the square is the largest.
+
+What to take from it: "no answer" is a result here, and the picture shows the reason. The formula only shows a root that cannot be taken.`,src:[['The Algebra of Mohammed ben Musa, translated by Frederic Rosen, 1831','https://archive.org/details/algebraofmohamme00khuwuoft']]},
+{id:'scribe-fractions',kind:'proof',title:'Can the scribe divide everything?',area:'Mathematics from Sumer',level:3,ask:`Egyptian scribes wrote nearly every fraction as a sum of **different** fractions with a one on top: 7/8 is 1/2 + 1/4 + 1/8.
+
+1. Write 4/13 in this way.
+
+2. Prove that it works for **every** fraction between 0 and 1. Your method has to come to an end every time. That is the part on which most first attempts fail.`,hint:'Always take away the largest unit fraction that fits. Then look only at the top of what is left.',solution:`1. The largest unit fraction that fits into 4/13 is 1/4. It leaves 3/52. The largest in that is 1/18, which leaves 1/468. So 4/13 = 1/4 + 1/18 + 1/468. Other answers are possible.
+
+2. Take a/b, with a less than b, and the smallest n for which 1/n still fits. What is left is (an minus b) over bn.
+
+Because n is the smallest, 1/(n minus 1) was too large: a/b is less than 1/(n minus 1). So a(n minus 1) is less than b, which means that an minus b is **less than a**. The top gets smaller at every step. It is a whole number and never below 0, so after at most a steps nothing is left.
+
+The fractions are all different: what is left is less than 1/(n minus 1) minus 1/n. For n of at least 2 this is no more than 1/n. So the same fraction cannot fit a second time.
+
+What to take from it: to prove that a process ends, look for a quantity that shrinks at every step and cannot shrink forever. And notice the price: for 5/121 this method runs to a denominator with 25 digits, though there are short answers. Certain is not the same as good.`,src:[['Egyptian Fraction, MathWorld','https://mathworld.wolfram.com/EgyptianFraction.html']]},
+{id:'false-diagonal',kind:'proof',title:'A proof that proves too much',area:'Mathematics from Sumer',level:3,ask:`Cantor's diagonal shows that no list contains all the decimal numbers between 0 and 1. Someone writes to you:
+
+"The same proof shows that no list contains all the **fractions**. Write them as decimals, one under another. Change the first digit of the first, the second digit of the second, and so on. The new number is not on the list. So the fractions cannot be listed either."
+
+1. Show that the fractions **can** be listed.
+
+2. So the letter contains a mistake. In which sentence is it, exactly? Every single step sounds just like Cantor's.`,hint:'The new number is indeed not on the list. What would have to be true of it for that to be a problem?',solution:`1. Sort the fractions by the sum of top and bottom: first 1/2, then 1/3, then 1/4 and 2/3, then 1/5, and so on, leaving out repeats such as 2/4. For every sum there are only finitely many, so each fraction gets its turn. The list is complete.
+
+2. The mistake is in the last sentence, in the word **so**. The new number is really not on the list. But that harms the list only if the number is a fraction, and nobody has shown this. A decimal number is a fraction exactly when its digits repeat from some point on. The diagonal gives no reason to expect that. In fact, since the list is complete, we now know that the new number is **not** a fraction. The argument has not refuted the list. It has produced an irrational number.
+
+With Cantor the step is sound, because every row of digits is a decimal number and therefore belonged on his list. (One detail: 0.4999... and 0.5000... are the same number, so avoid the digits 0 and 9 when you make the changes.)
+
+What to take from it: if an argument also proves something false, one of its steps is broken, even if you cannot yet see which. Try good arguments on cases where you know the answer.`,src:[['Set Theory, Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/set-theory/']]},
+{id:'salmon-sum',kind:'proof',title:'How much of it is true?',area:'The brain',level:2,ask:`A laboratory tests whether brain areas are linked with traits of character. Suppose that **1 in 10** of the links it tests is real. If there is no link, a test still reports one 5 percent of the time. If there is one, a small study finds it only 20 percent of the time.
+
+1. It runs 20 tests on links that do not exist. How likely is at least one "discovery"?
+
+2. The laboratory publishes everything that came out positive. What share of its discoveries is real?
+
+3. Now it uses many more people and finds 80 percent of the real links. What share is real now, and what does this say about where the money should go?`,hint:'For part 2, imagine 1,000 tests and count the four groups.',solution:`1. The chance that all 20 stay quiet is 0.95 to the power of 20, about 36 percent. So the chance of at least one false alarm is about **64 percent**. This is how one finds thoughts in a dead salmon.
+
+2. Of 1,000 tests, 100 are of real links, and 20 of these are found. The other 900 give 45 false alarms. Real: 20 out of 65, about **31 percent**. More than two thirds of the discoveries are wrong, although nobody has cheated and each test was "significant".
+
+3. Now 80 real ones stand against the same 45. Real: 80 out of 125, **64 percent**. A small study does not only miss a good deal. It also makes the things that it does find less believable.
+
+What to take from it: "significant" answers the question of how often one would see this if nothing were there. You wanted to know how likely it is that something is there. For that you need two more numbers, and they are seldom in the article.
+
+The numbers here were chosen to make the point. They are not measurements of a real laboratory.`,src:[['Why Most Published Research Findings Are False, John Ioannidis, 2005','https://doi.org/10.1371/journal.pmed.0020124']]},
+{id:'where-line',kind:'essay',title:'Your line, held to',area:'Society of mind',level:3,ask:`Write down in **one sentence** what a being must have or be able to do for you to say: there is someone there, and it matters what I do to them.
+
+Then hold it against six cases: a person in deep, dreamless sleep. A newborn child. An octopus. A bee. A patient who shows no reaction. A language model that writes that it is afraid.
+
+For each: what does your sentence say, and do you accept that? You have 400 words. You may change the sentence **once**. If you do, say which case forced you to, and check whether the change is a reason or merely a rescue.`,criteria:['The first sentence is clear enough that someone else could apply it','All six cases are decided by the sentence and not by feeling','At least one result is unwelcome and is left standing or answered','Not knowing is told apart from knowing that there is nothing','It says what follows for action, at least in one case'],hint:'Most sentences either let the language model in or shut the newborn out. Start there.',src:[['Animal Consciousness, Stanford Encyclopedia of Philosophy','https://plato.stanford.edu/entries/consciousness-animal/']]},
+{id:'no-in-advance',kind:'essay',title:'A no, written in advance',area:'Revolt and obedience',level:2,ask:`La Boétie says that a tyrant has only the hands that we lend. In Milgram's laboratory people did not refuse because no single step seemed large enough.
+
+Think of a place where you follow instructions: work, an office, a group, a family. Write down, in 300 words, **the point at which you would stop**. Describe it so that you could not talk yourself out of it: what exactly is asked, by whom, of whom. Then describe the three steps that lead up to it, each of which would look harmless.
+
+Close with the sentence that you would say, word for word, and what it would cost you.`,criteria:['The point is an observable event and not a feeling','The three steps are believable, and each one is only a little worse','The people who give the instructions are not drawn as monsters','The sentence can be said aloud in under ten seconds','The cost is named honestly, including who else would have to bear it'],hint:'Ask what you are already doing today that you would have found odd five years ago.',src:[['On the voluntary servitude, La Boétie','https://en.wikipedia.org/wiki/Discourse_on_Voluntary_Servitude']]},
 ];
