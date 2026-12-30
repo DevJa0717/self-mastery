@@ -317,5 +317,5 @@ M: A strong answer is concrete, names the people who would be hit, and says what
 T: Read a report about a protest that you dislike. Judge its means only, as if the goal were yours. Then the other way round.
 S: Erica Chenoweth | https://en.wikipedia.org/wiki/Erica_Chenoweth
 S: On Violence | https://en.wikipedia.org/wiki/On_Violence
-S: Violence, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/violence/
+S: Frantz Fanon, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/frantz-fanon/
 C: king-letter

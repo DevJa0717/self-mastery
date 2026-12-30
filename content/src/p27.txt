@@ -167,7 +167,7 @@ K: When did you last give a reason of which you were not sure that it was the re
 M: A strong answer finds the moment, offers at least one less flattering reason, and leaves open which one is right.
 T: For one day, when somebody asks you why: say "one reason is" instead of "because".
 S: Split-Brain: What We Know Now, 2020 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7305066/
-S: Split brain: divided perception but undivided consciousness, Brain, 2017 | https://academic.oup.com/brain/article/140/5/1231/2951052
+S: Split brain: divided perception but undivided consciousness, Brain, 2017 | https://pubmed.ncbi.nlm.nih.gov/28122878/
 S: The Nobel Prize in Physiology or Medicine 1981, press release | https://www.nobelprize.org/prizes/medicine/1981/press-release/
 
 ## seeing | A cat, a crack and a window in time | well

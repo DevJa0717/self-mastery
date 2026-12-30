@@ -55,7 +55,7 @@ R: When did you last have a fine feeling that led to nothing? What would have be
 R: Choose one thing that you will do every day this week only because you would rather not. How do you make sure that no one admires you for it?
 S: Psychology: Briefer Course, Project Gutenberg | https://www.gutenberg.org/ebooks/55262
 S: William James, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/james/
-S: How are habits formed, Lally and colleagues, 2010 | https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674
+S: Time to form a habit, a review of the studies, 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/
 
 @ sacks-hat
 B: Oliver Sacks was born in London in 1933, the youngest of four sons of two Jewish doctors. He came to America in 1960, lifted weights in California, took far too many drugs, and then worked for decades as a neurologist in New York, much of it in homes for the chronically ill, where no one makes a career. In 1973 he described in Awakenings how people who had been frozen for decades woke up for a time thanks to a new drug. The hat book of 1985 made him famous.
