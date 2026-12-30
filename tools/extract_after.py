@@ -33,3 +33,18 @@ save("underground", "Twice two makes five", "Fyodor Dostoevsky, 1864", "From Not
 t = raw("14636.txt")
 save("unamuno", "The man of flesh and bone", "Miguel de Unamuno, 1913", "From The Tragic Sense of Life, translated by J. E. Crawford Flitch, 1921. A selection", G+"14636",
      paras(between(t[t.index("THE MAN OF FLESH AND BONE", t.index("THE MAN OF FLESH AND BONE")+30):], "_Homo sum; nihil humani", "resolves equations of the second degree.") + "\n\n* * *\n\n" + between(t, "Faced with this risk", "tortures me.")))
+
+# REVOLT AND OBEDIENCE
+t = [p.strip() for p in raw("ws-boetie.txt").splitlines() if len(p.strip()) > 150]
+k = lambda s: next(i for i, p in enumerate(t) if s in p)
+chain = "\n\n".join(t[k("it is not arms that defend the tyrant"):][:4])
+save("boetie", "Why a million obey one", "Étienne de La Boétie, about 1550", "From the Discourse on Voluntary Servitude, translated by Harry Kurz, 1942. A selection", "https://en.wikisource.org/wiki/Discourse_on_Voluntary_Servitude",
+     [t[k("For the present I should like merely")], between(t[k("But O good Lord!")], "Shall we call subjection", "our tongues refuse to name?"), t[k("Everyone knows that the fire")],
+      between(t[k("Poor, wretched, and stupid")], "All this havoc", "break in pieces."), "* * *", *paras(between(chain, "I come now to a point", "by this cord to which they are tied."))])
+t = raw("71.txt")
+save("thoreau", "A counter friction to stop the machine", "Henry David Thoreau, 1849", "From On the Duty of Civil Disobedience. A selection", G+"71",
+     paras(between(t, "There are thousands who are _in opinion_", "temporary guardian of it.") + "\n\n" + between(t, "It is not a man’s duty, as a matter of course", "which we have made.") + "\n\n" + between(t, "Unjust laws exist", "rebels?") + "\n\n" + between(t, "If the injustice is part of the necessary friction", "which I condemn.") + "\n\n" + between(t, "Under a government which imprisons any unjustly", "if any such is possible.")))
+t = raw("g-swaraj.txt")
+br = lambda s, *at: re.sub("(" + "|".join(r"\s+".join(map(re.escape, a.split())) for a in at) + ")", r"\n\n\1", s)
+save("gandhi-force", "The force that history does not record", "M. K. Gandhi, 1909", "From Indian Home Rule, chapter XVII, in his own English translation of 1910. A selection", G+"40461",
+     paras(br(between(t, "READER: Is there any historical evidence as to the success", "is not noted in history.") + "\n\n" + between(t, "EDITOR: Passive resistance is a method of securing", "key to the use of soul-force.") + "\n\n" + between(t, "READER: From what you say, I deduce that passive resistance is a", "a weapon merely of the weak."), "EDITOR: The poet", "The fact that there are so many", "Thousands, indeed", "Everybody admits that sacrifice", "EDITOR: This is gross", "What do you think? Wherein", "This, however, I will admit", "Passive resistance is an all-sided")))

@@ -153,3 +153,105 @@ R: Do you want to live forever? Give your first answer, and then the one after f
 R: Where do you say "humanity" and mean nobody?
 S: Miguel de Unamuno | https://en.wikipedia.org/wiki/Miguel_de_Unamuno
 S: Tragic Sense of Life | https://www.gutenberg.org/ebooks/14636
+
+@ boetie
+B: Étienne de La Boétie came from Sarlat in the southwest of France. He read law in Orléans, became a judge in Bordeaux at twenty-three, and died of an illness at thirty-two. He wrote the Discourse as a student, in or shortly after the years in which a revolt against the salt tax in his region had been put down with great cruelty. He does not mention it. He speaks about Greeks, Persians and Romans, which was the careful way of speaking.
+B: A colleague in the court at Bordeaux had read the text before they met, and for that reason wanted to know its author: Michel de Montaigne. The two were friends for about four years. After La Boétie's death Montaigne wrote the essay on friendship with the famous explanation: because it was he, because it was I. He wanted to print the Discourse in the middle of his book. When Protestants published it as a weapon against the king, he left it out, and called it an exercise of his friend's youth.
+W: He asks a question that nobody asks, because it seems too simple. Not "is the tyrant bad?" but "how does he do it at all?" **He takes away what is taken for granted.** For three paragraphs he looks for a word for this behavior, and finds none: it is not cowardice, for even cowardice has a limit.
+W: Then come images from nature. Fire goes out if no one puts wood on it. A branch dries up when the root gets no water. Notice what these images have in common: nobody has to attack. It is enough to stop. This is the birth of an idea that would later be called non-cooperation.
+W: After the row of stars comes the later part, the "secret of domination". The tone changes from preacher to engineer. He counts: six, six hundred, six thousand. A pyramid of small profits. Here he answers his own question better than at the beginning, and with less contempt for the people.
+P: who has no other power than the power they give him || The sentence on which all the rest depends. Test it on a boss, a landlord and an algorithm. Where does it hold, and where does it not?
+P: Is it cowardice? || He is looking for the right name, because a wrong name suggests a wrong remedy. Against cowardice one would need courage. Against habit one needs something else.
+P: they become naked and undone and as nothing || Without a blow. The image takes revenge on the tyrant without anyone having to become a tyrant himself.
+P: Where has he acquired enough eyes to spy upon you, if you do not provide them yourselves || Written long before cameras. Today the answer to the question is partly a different one, and that is an objection.
+P: Resolve to serve no more, and you are at once freed || The most famous line and the weakest one. Freed at once? Whoever tries it alone will be free in a cell.
+P: The six have six hundred who profit under them || Now it is no longer about fear, but about interest. Compare the lesson on public choice.
+D: Is he an anarchist? Some have read him so, from the 19th century to the American libertarian Murray Rothbard, who wrote an introduction to this translation. Others see him as a loyal judge who later recommended moderate reforms to the king. Both have texts on their side.
+D: The sociologist's reply is: people do not agree to their oppression, they are only badly coordinated, badly informed and afraid with good reason. To speak of "voluntary" servitude blames the wrong person. Defenders answer that he uses the hard word in order to show them their own strength.
+D: Some researchers once suggested that Montaigne wrote it himself. Most are not convinced.
+A: The Huguenots used it in 1574 and 1576. In the French Revolution it was reprinted, as it was in the 1830s and in the occupied France of the 1940s. Tolstoy quoted it at length, and through him the thought reached Gandhi. In the 20th century Gene Sharp built his theory of nonviolent action on the same foundation. His handbook has been found with opposition movements on several continents.
+R: In which sentence does he despise the people, and in which one does he trust them?
+R: What are "games and bread" today? Take something that you like yourself.
+R: Add a paragraph for the case that the tyrant has machines and needs fewer hands.
+S: Étienne de La Boétie | https://en.wikipedia.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie
+S: Discourse on Voluntary Servitude | https://en.wikisource.org/wiki/Discourse_on_Voluntary_Servitude
+
+@ thoreau
+B: In the summer of 1846 Thoreau was living in a hut at Walden Pond that he had built himself. He was twenty-nine. He had not paid his poll tax for some years. When he walked into town to have a shoe repaired, the constable, who knew him, took him to the county jail. The next morning he was let out, because someone had paid. He fetched his shoe and went to pick berries.
+B: The background is not idyllic. In May the United States had begun a war against Mexico, by which they won an enormous territory. Many in the North saw it as a war for the expansion of slavery. In Concord Thoreau's mother and sisters were active in the antislavery society, and the family helped people on their flight.
+B: He gave it as a lecture in 1848, and it was printed in 1849, under the title Resistance to Civil Government. Hardly anybody noticed. The name under which it is world famous was given to it only after his death.
+W: He does not argue with slaveholders. He argues with **his neighbors who are of his opinion**. That is the point. The enemy of the good, for him, is not the wicked man but the well-meaning one who hesitates, regrets, and sometimes signs a petition.
+W: The most important move is to change opinion into participation. He asks after every sentence: and whom are you paying? A soldier who refuses is applauded by people who pay for his replacement.
+W: Then the image of the machine. Every machine has friction, and one need not make a fuss about each. But if the machine **uses you as a part**, become a brake. The language comes from the time of the first railroads and factories.
+P: They will wait, well disposed, for others to remedy the evil, that they may no longer have it to regret || Read it slowly. It is malicious, exact and hard to get rid of.
+P: It is not a man's duty, as a matter of course, to devote himself to the eradication of any, even the most enormous wrong || Whoever quotes him as a full-time revolutionary passes over this. He wanted to go back to his pond.
+P: I must first see, at least, that I do not pursue them sitting upon another man's shoulders || The minimum. Ask of your free time who is carrying it.
+P: But it is the fault of the government itself that the remedy is worse than the evil || An answer to everyone who warns of unrest: who made it so expensive to be right?
+P: Let your life be a counter friction to stop the machine || Not a word, not a bomb. A life. Notice how much he demands with it, after he has just demanded so little.
+P: Under a government which imprisons any unjustly, the true place for a just man is also a prison || He means it as a mathematical rule: the coordinates have been moved, and so the just man is inside.
+P: A minority is powerless while it conforms to the majority || Compare La Boétie. It is the same thought, seen from the individual.
+D: Hannah Arendt distinguished the conscientious objector, who wants to save his own soul, from civil disobedience, which people do together and in public in order to change something. Thoreau is for her an example of the first. Is that fair? He did write and lecture about it.
+D: When does it stop? In 1859 he defended John Brown, who had attacked an arsenal and killed people in order to start a slave revolt. So he was no apostle of nonviolence, even if he is on many posters with that message.
+D: Can a democracy live with everyone deciding about his taxes himself? He would answer: it can live with a few who go to prison for it. He speaks of paying the price, and not of a right to go unpunished. That is a real difference from the tax evader.
+A: Tolstoy recommended him to the Americans. Gandhi read him in South Africa and printed him in his newspaper. Martin Luther King read him as a student in Atlanta and wrote later that it was his first contact with the theory of nonviolent resistance. A lecture in a small-town hall, and three continents.
+R: Which sentence is directed at you?
+R: Is there something for which you would spend a night in jail? And a year?
+R: Write the answer of the tax collector, a decent man with a family.
+S: Civil Disobedience, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/civil-disobedience/
+S: Civil Disobedience (Thoreau) | https://en.wikipedia.org/wiki/Civil_Disobedience_(Thoreau)
+
+@ gandhi-force
+B: In November 1909 a lawyer of forty was sitting on a ship from London to Cape Town and writing without a break. When his right hand hurt, he wrote with his left. In London he had negotiated for the Indians in South Africa and had achieved nothing. He had also met young Indians there who believed in bombs. One of them had shot a British official a few months earlier. The book is an answer to them, and therefore it is a conversation: the Reader is impatient, the Editor is Gandhi.
+B: He wrote in Gujarati. The government in Bombay banned it. Thereupon he translated it into English himself and published it in 1910. He called his method "passive resistance" here, but was already dissatisfied with the term. It sounded like weakness.
+W: The chapter begins with the Reader's best question: is there a single example in history? Gandhi does not list examples. He asks **what history is**. If it is a list of wars, then by definition nothing else can be in it. A brilliant turn, and one should still ask whether he has answered the question.
+W: Then the definition. It is about the direction of the suffering. Whoever uses force makes the other suffer. Whoever breaks the law openly and accepts the punishment suffers himself. The second argument for this is modest and strong: **if I am wrong, only I have to pay for it**.
+W: At the end he turns round the reproach of weakness. Who needs more courage, the man behind the cannon or the one who walks toward it?
+P: You cannot expect silver-ore in a tin-mine || That is: you find in the archives only what someone was looking for when he filled them.
+P: History is really a record of every interruption of the even working of the force of love or of the soul || One of the most original sentences on history. The news of this evening is the interruption. What did not come up is that several billion people got along with each other today.
+P: Two brothers quarrel: one of them repents and re-awakens the love that was lying dormant in him; the two again begin to live in peace: nobody takes note of this || A test: do you know of such a case? And who would write it down?
+P: if this kind of force is used in a cause that is unjust only the person using it suffers || An argument for people who are not sure that they are right. So for all of us.
+P: No man can claim to be absolutely in the right || For him truth is something that one seeks. That is why he may not kill anyone for it.
+P: Passive resistance is an all-sided sword; it can be used anyhow; it blesses him who uses it and him against whom it is used || Shakespeare's Portia says something similar about mercy. He was a lawyer trained in London.
+P: Wherein is courage required—in blowing others to pieces from behind a cannon or with a smiling face to approach a cannon and to be blown to pieces || The rhetoric is seductive. Is one allowed to demand such a thing of others?
+D: George Orwell wrote in 1949 that Gandhi's method required that the world hear of it. In a country where opponents disappear at night, one cannot appeal to anyone. In 1938 Gandhi advised the Jews in Germany to resist in this way, and Martin Buber answered him in an open letter, politely and with horror.
+D: The rest of the book contains things that hardly anyone defends any more. He condemns railroads, doctors and lawyers. In the same years in South Africa he also said ugly things about Africans. In this very chapter he demands chastity of all who take part. Later he went on demanding a great deal of his followers and his family.
+D: For Ambedkar the greatest failing was elsewhere. Gandhi praised the Indian village. For someone who as an "untouchable" was not allowed to drink from the village well, this village was not peace, but violence that nobody records in the history books. Hold this against the paragraph on the two brothers.
+A: Nehru found the book unreal, and Gandhi stood by it to the end, with only one word changed. Its real effect was a school: the campaigns of 1920, 1930 and 1942, King in Montgomery, and many movements since. The lesson on violence tells you what one can say about its success in numbers.
+R: Answer the Reader's first question better than Gandhi does, with three examples.
+R: Where does he speak as a lawyer, and where as a saint? Mark both.
+R: What does your own news leave out today, because it went well?
+S: Hind Swaraj or Indian Home Rule | https://en.wikipedia.org/wiki/Hind_Swaraj_or_Indian_Home_Rule
+S: Mahatma Gandhi | https://en.wikipedia.org/wiki/Mahatma_Gandhi
+S: Indian Home Rule, Project Gutenberg | https://www.gutenberg.org/ebooks/40461
+
+@ weil-iliad
+B: Simone Weil, born in 1909 in Paris in a secular Jewish family, was a philosophy teacher who went to work in factories in order to know what it is like, and who went to Spain in the Civil War, although she could hardly see. She wrote the essay around the beginning of the Second World War. It came out in Marseille at the end of 1940 and the beginning of 1941, under a pen name, because the laws of Vichy no longer allowed her to work under her own.
+B: Up to that time she had been a pacifist. After the German troops marched into Prague in 1939, she gave this up, and never forgave herself for having held on to it so long. You are therefore reading someone who is thinking about force while it is winning.
+W: She goes to work like a physicist. She has one law, and shows it in ever new cases: the man who begs for his life, the slave, the victor, the army before the walls. In between she quotes Homer in her own translation, line after line, without explaining much. The quotations are the proof.
+W: Pay attention to the middle part, on moderation. The Greeks, she says, had a word for the punishment of those who go too far, nemesis, and thought about it as others think about geometry. We have lost the word and with it the thought. **This is the political center of the essay.**
+W: At the end she lists the few bright moments: hospitality between enemies, the love of parents and sons, and the evening when Priam and Achilles look at each other with admiration after the old man has kissed the hand that killed his son. They are short, she says, but they are enough to let one feel what force destroys.
+D: Classicists object that this is a sermon with Homer as its text. In the poem war is not only misery, it is also the place where a man becomes visible. She does not mention the joy of the fighters in being strong. Compare Rachel Bespaloff, who wrote about the Iliad in the same years, also as a Jewish woman in flight, and found in it the love of strength next to the suffering.
+D: She draws a line from the Iliad to the Gospels, and says that the Hebrew Bible and the Romans had no share in this spirit. This judgment on the Bible is unfair and has been much criticized. Take a look at Amos, or at the Book of Lamentations.
+D: Is it dangerous to describe force like the weather, as something that comes over everyone? If all are its slaves, then no one has started it. She herself did not draw this conclusion. She wanted to parachute into France as a nurse at the front.
+A: Mary McCarthy translated it into English in 1945, and it made her known in America. Camus published her work after her death, and is said to have gone to her family's apartment to be alone there for a while before he flew to Stockholm for the Nobel Prize. The essay is read at military academies as well as by pacifists.
+R: Find a scene in the Iliad that fits her law, and one that does not.
+R: Where in your life does someone turn to stone in front of you?
+R: Replace "force" by "money" or "attention" in three sentences. What remains true?
+S: Simone Weil, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/simone-weil/
+S: The Iliad or the Poem of Force | https://en.wikipedia.org/wiki/The_Iliad_or_the_Poem_of_Force
+
+@ arendt-eichmann
+B: In May 1960 Israeli agents seized Adolf Eichmann in a suburb of Buenos Aires. The trial began in Jerusalem in April 1961, and he was hanged in 1962. Hannah Arendt, who had fled from Germany in 1933 and escaped from a French camp in 1940, asked the New Yorker to send her. She said she owed it to her past. She was there for only a part of the trial, and she worked largely from the records.
+B: The report appeared in five parts in 1963, and shortly afterward as a book. It cost her friends whom she had had for decades. If you want to judge it, read it. Many who quarreled about it had not done so, and she never got over that.
+W: It is not a philosophical treatise. It is the report of a trial, with a cool and often sarcastic voice. She takes Eichmann apart by quoting him. His clichés, his bad memory for everything except his own career, his pride in never having done anything without an order. **The tone is a part of the argument, and it is what wounded people most.**
+W: Between the scenes in the courtroom there are chapters on how the deportations went, country by country. They are the least read and the most instructive. In Denmark and Bulgaria they largely failed, because people did not cooperate. Hold La Boétie next to them.
+W: The phrase from the subtitle appears in the text only once, at the very end, in the scene at the gallows, where he still speaks in borrowed phrases. She develops it as a thought only in the later editions and in The Life of the Mind.
+D: On the man. Bettina Stangneth's book Eichmann Before Jerusalem uses the tapes and notes from Argentina. They show a convinced, eloquent, boastful National Socialist. Arendt knew excerpts at most. Many historians therefore say that she fell for his defense. Others reply that she never denied his antisemitism, and that thoughtlessness and conviction are not opposites.
+D: On the Jewish councils. In a few pages she says that without the help of Jewish leaders the number of the dead would have been smaller. This caused the greatest outrage. Critics such as Isaiah Trunk have shown how little choice these people had, and that where there were no councils the killing went on just as fast. Gershom Scholem wrote to her that she lacked love of the Jewish people. She answered that she loved only persons, not peoples.
+D: On the court. She thought that the verdict was right, and the reasons were not. In her epilogue she writes her own, addressed to him directly. Read it, and ask yourself whether you agree with her reason for the death penalty.
+A: "The banality of evil" has become one of the best-known phrases of the century, and one of the most misused. Research on perpetrators has gone two ways since: Christopher Browning's Ordinary Men stresses the group and the situation, Daniel Goldhagen the conviction. Both have to deal with her.
+R: Collect ten of his stock phrases. Which do you use yourself?
+R: Where does her tone hinder the truth, and where does it help?
+R: Read the chapter on Denmark. What exactly did people do there that others did not?
+S: Eichmann in Jerusalem | https://en.wikipedia.org/wiki/Eichmann_in_Jerusalem
+S: Hannah Arendt, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/arendt/
