@@ -1,0 +1,436 @@
+# 28 | Society of mind | Who is in charge in there, and why does it feel like anything? | ohisa
+## agents | A crowd with no one in charge | philosophical
+G: Try out a picture of the mind in which there is no boss.
+I: Marvin Minsky, one of the founders of artificial intelligence, asked in 1986: what if intelligence is made of parts that are themselves **not intelligent at all**? He called them agents. Each does one tiny thing. Only what they do together looks like a mind. His book The Society of Mind has 270 essays of one page each, and is itself built like its subject.
+I: His example is a child building a tower of blocks. BUILDER calls ADD, ADD calls FIND, GET and PUT, and GET calls GRASP and MOVE. BUILDER does not know how to grasp. GRASP does not know that there is a tower. And beside them are EAT, SLEEP and WRECKER, all of whom want the same child.
+I: This makes a quarrel with yourself ordinary. "I want to write, and I want to look at my phone" is then not weakness of character but politics. Minsky's advice follows: **ask who is competing, and who profits when the others are quarreling**. An agent that is not wanted may only need a different job.
+E: Sunday evening. One part of you is packing the bag, one is worrying about Monday, one wants an ice cream. No one took a vote. In the end you are standing in front of the freezer. Who decided that?
+O: "The parts do it" only moves the question. How does what no part has come from many parts? Minsky answers that this is how it is with every machine: no single part of a car drives. Critics say that this explains doing, and not experiencing. That is what the second half of this path is about.
+L: Philosophical, with an engineer's mind. The agents are a model, and not something that anyone has found in the brain.
+Q: What is an agent in Minsky's sense?
++ A simple process that by itself understands nothing
+- A small person who sits in the head and gives orders
+- A nerve cell that is responsible for a single memory
+Y: If the parts were clever, the riddle would only have been handed on.
+Q: What does GRASP know about the tower?
++ Nothing at all, for its task is only to grasp
+- Everything, for otherwise it could not help
+- Only how high the tower is meant to become
+Y: It is the same in a big company, and that is the point.
+Q: What follows from this for a quarrel with yourself?
++ It is the normal state, and can be looked at like politics
+- It is a sign that one of the parts has become seriously ill
+- It is a mistake that disappears by itself with enough sleep
+Y: The question then is not "What is wrong with me?" but "Who is pulling, and what for?"
+K: Which of your parts wins most often, and against which other one?
+M: A strong answer gives three parts a name and a goal, and does not make any of them the enemy.
+T: Before the next decision that you put off, let three parts speak, one sentence each. Write them down.
+S: The Society of Mind, the text online | http://aurellem.org/society-of-mind/
+S: Society of Mind | https://en.wikipedia.org/wiki/Society_of_Mind
+C: minsky-society ohisa
+
+## easy-hard | Chess is easy, walking is hard | well
+G: Learn to distrust your own feeling of what is difficult.
+I: In the 1960s computers could already do proofs in logic. They could not tell a cup from a hat. Hans Moravec put it like this in 1988: it is comparatively easy to make a computer play checkers like an adult, and difficult or impossible to give it the skills of a **one-year-old** in seeing and moving.
+I: The reason probably lies in age. Seeing, walking and reading faces have been worked on by evolution for hundreds of millions of years. They run by themselves, and so we take them to be nothing. Calculating has been around for a few thousand years. It costs us effort, and so we take it to be high art. Minsky: **we are least aware of what our minds do best**.
+I: That turns the world of work around. Programs can today draft contracts and pass examinations. No machine can yet clear up a stranger's kitchen reliably, or calm a child. What is badly paid is often what is hardest to copy.
+E: Explain to someone on the telephone how to tie a shoelace. You will need several minutes and will fail. You have been able to do it since you were five.
+O: The boundary is moving. Recognizing pictures was impossible for a long time and has been easy since about 2012. Robots are learning. Whoever says today "a machine will never do that" should name a date and a test. Many such sentences have aged badly.
+L: Well supported as an observation about the last sixty years. As a law for the future it is not.
+Q: What does Moravec's paradox say?
++ What is easy for us is often hard for machines
+- What is easy for machines is also easy for us
+- What is hard for us is always hard for machines
+Y: The feeling of effort says something about us and not about the task.
+Q: Why does seeing feel like nothing?
++ It is old and practiced, and runs without our noticing
+- It is really simple, and needs hardly any of the brain
+- It is done by the eye alone, before the brain takes part
+Y: A large part of the brain works on it.
+Q: What is a sensible way to deal with "a machine will never be able to do that"?
++ Name a test and a date, and check when the time comes
+- Agree at once, for human beings are always superior
+- Object at once, for machines will soon do everything
+Y: Compare the lesson on calibration.
+K: What do you do every day that you do not count as an ability?
+M: A strong answer names something bodily or social, and someone who finds it hard.
+T: Write instructions for a trifle, so exactly that someone can follow them with no knowledge. Have it tested.
+S: Moravec's paradox | https://en.wikipedia.org/wiki/Moravec%27s_paradox
+
+## chariot | The king, the monk and the cart | philosophical
+G: Meet the society of mind two thousand years earlier.
+I: Menander was a Greek king who ruled in what is now Pakistan and northern India in the second century before our era. A Buddhist book has him, as Milinda, question the monk Nagasena. What is your name? They call me Nagasena, but that is only a name, for **no person is found there**. The king is delighted. Then who eats? Who meditates? If someone kills you, is there no murderer?
+I: The monk asks in return: how did you come here? In a chariot. Is the pole the chariot? The axle? The wheels? All of them together in a heap? Something apart from them? Each time no. So then, great king, there is no chariot, you are lying! The king helps himself out: it is called a chariot because of all these parts, in their arrangement. **Exactly so with me**, says Nagasena.
+I: This is not "you do not exist". The chariot drives. It is only that there is no core in it that would be the chariot itself. The word is a practical name for something that is working together. Minsky could have signed it. The difference: for the monk this is not about building anything. Whoever sees it holds on less tightly.
+E: A football club changes players, trainer, stadium, colors. What is "the club"? You can go to the game all the same and be sad when it loses.
+O: A chariot does not notice that it is being taken apart. You do. Someone is reading this sentence, and from the inside this does not feel like a heap of parts. Later Buddhist schools quarreled about precisely this: is consciousness aware of itself, or not?
+L: Philosophical. The conversation is a literary text. The king is historical, the talks probably are not.
+Q: What does Nagasena want to show with the chariot?
++ A name can be useful without there being a core behind it
+- A name is always a lie that a wise person ought to avoid
+- A name belongs to a thing by nature and cannot be changed
+Y: The king himself gives the right answer. That is good teaching.
+Q: What would be a misunderstanding of the teaching?
++ That people do not exist and nothing matters
+- That people consist of parts that work together
+- That people hold on to an idea of themselves
+Y: The king raises just this objection: then there would be no murderer.
+Q: Where do Minsky and the monk part ways?
++ In the aim: the one wants to build, the other to let go
+- In the parts: the one accepts parts, the other does not
+- In the boss: the one has a boss in there, the other not
+Y: Neither of them finds a boss.
+K: Which part could be taken away from you without your being someone else, and which not?
+M: A strong answer goes through several parts one after another and notices where it begins to hesitate.
+T: Read the conversation in the library aloud, with someone else if possible. Change roles.
+S: Mind in Indian Buddhist Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/mind-indian-buddhism/
+S: Milinda Panha | https://en.wikipedia.org/wiki/Milinda_Panha
+C: milinda-chariot
+
+## stream | A stream, and what falls beside it | mixed
+G: Look at your own consciousness before you explain it.
+I: William James invented a word in 1890 that everyone knows today: the **stream** of consciousness. Not a chain of separate ideas. Something flows, and no state ever comes back the same. The thunder that you hear is not thunder alone, it is thunder that breaks a silence. Between the resting places there are flights, and we hardly ever catch them.
+I: And consciousness chooses. "My experience is what I agree to attend to." In 1999 Daniel Simons and Christopher Chabris had people count how often a team passes a ball. A person in a gorilla suit walks through the picture, stops, and beats its chest. **About half did not see it.** And they were sure that they would have noticed something like that.
+I: So the feeling that one sees everything is itself a construction. Whatever I look at is there in full. So I conclude that everything is always there in full. It is like asking whether the light in the refrigerator is on when the door is closed.
+E: You drive home and know nothing about the last five miles. You stopped at red lights. Were you conscious? Of what?
+O: Perhaps they saw the gorilla and forgot it at once. Then seeing would be richer than reporting. The question is hard to decide in principle, because we learn about experience only through reports. This is the crack that runs through this whole field.
+L: Mixed. The gorilla has been repeated often. What it says about experience, and not only about noticing, is disputed.
+Q: What does James's picture of the stream reject?
++ That thoughts are single pieces strung on a chain
+- That thoughts are in motion and never come to rest
+- That thoughts belong to a person and to nobody else
+Y: What comes twice is the thing, and not the experience.
+Q: What was most surprising about the gorilla?
++ How sure people were that they would have noticed it
+- How quickly people noticed it in spite of the task
+- How angry people became when they were shown the film
+Y: Not seeing it is normal. Not knowing that one does not see is the lesson.
+Q: Why is it hard to say whether they saw the gorilla?
++ Experience reaches the researcher only by way of a report
+- Experience is stored in the eye and is erased at night
+- Experience of animals is not the same as that of people
+Y: If seen and immediately forgotten, the report would be the same.
+K: What have you probably been overlooking for weeks, because you are counting something else?
+M: A strong answer names what is being counted, and someone who could see the gorilla.
+T: Set a timer for five random moments tomorrow. Each time write down what was just going through your head, before you tidy it up.
+S: Inattentional blindness | https://en.wikipedia.org/wiki/Inattentional_blindness
+S: Psychology: Briefer Course, William James, 1892 | https://www.gutenberg.org/ebooks/55262
+C: james-stream
+
+## blindsight | Seeing without seeing | well
+G: Find out how much works without consciousness.
+I: A stroke destroys the place in the brain at which the signals from the eyes arrive. The person is blind in half of the visual field, or altogether. In the 1970s Lawrence Weiskrantz asked one of them, known as D.B., to **guess** all the same: where was the light? He thought it was silly. He guessed right far more often than chance allows. He was as astonished as everyone.
+I: A man known as T.N. was blind after two strokes. Researchers asked him to walk down a hallway without his cane, and did not tell him that boxes and chairs were standing about in it. He walked around every one of them. Asked how he had done it, he said that he had simply walked.
+I: There are other paths from the eye into the brain, old and quick ones, and these had remained intact. So there is seeing that **steers the body and does not turn up in experience**. The question then becomes sharp: if so much is possible in the dark, what is the light for?
+E: You duck, and only then do you see the ball. The part that ducked did not ask you.
+O: Perhaps something is there after all, only faint. Some patients report a feeling that "something is there". Then blindsight would be very weak sight, and not sight without experience. Critics have been testing this for years.
+L: Well supported that they act on it. Whether there is truly no experience at all is argued over.
+Q: What did D.B. do in the experiment?
++ He guessed correctly about things that he did not see
+- He saw things correctly that nobody had shown to him
+- He described exactly what he had formerly been able to see
+Y: The point is the gap between performance and experience.
+Q: How is this possible?
++ Old pathways from the eye bypass the damaged area
+- The damaged area heals within the first few days
+- The ear takes over the place of the eye completely
+Y: The main road is closed, and side roads are open.
+Q: Which question does this raise for a theory of consciousness?
++ What experience is good for, if so much works without it
+- What the eye is good for, if so much works without it
+- What a cane is good for, if the hallway has been cleared
+Y: Compare the hard problem, which comes next but one.
+K: What do you do well only as long as you do not think about it?
+M: A strong answer describes what happens at the moment at which attention comes in.
+T: Pay attention today to one movement that you make "by itself". When does your experience of it begin?
+S: Blindsight | https://en.wikipedia.org/wiki/Blindsight
+
+## theater | There is no cinema in the head | philosophical
+G: Get rid of a picture that you probably have without knowing it.
+I: How do we imagine consciousness? The eyes deliver a film. It is shown inside. And in the front row sits someone who watches, **me**. Daniel Dennett called this in 1991 the Cartesian theater. The trouble: who is sitting in the head of the one who is watching? No one has found a place in the brain at which everything comes together.
+I: His proposal: many drafts at the same time. In various places the brain is constantly editing versions. There is no moment at which one of them "becomes conscious". There is only the one that has the most effect: on what you say, remember, do next. **Fame in the brain** he called it later. Nobody is famous by themselves, on an island.
+I: And the self? A center of gravity in a story. The center of gravity of a chair is real enough to calculate with, and there is no atom there to which one could point. So we spin a story, and it spins us.
+E: You wake up because the alarm rang, and you dreamed that a bell was ringing in a church. In the dream there was a long way to the church first. In what order did the brain make this?
+O: Many readers felt that this explains consciousness by leaving it out. The book is called Consciousness Explained, and critics called it Consciousness Explained Away. Dennett answered that the magic does not have to be explained but the belief in the magic. If you have the feeling that he has missed something, he asks: how do you know?
+L: Philosophical, with support from experiments on time and memory.
+Q: What is wrong with the picture of an inner cinema?
++ The one who watches would need another one inside
+- The film would be much too long for a human life
+- The eyes would have to be closed for the showing
+Y: The explanation has to end at something that does not itself already watch.
+Q: What does Dennett mean by many drafts?
++ Versions run side by side, and none is the final one
+- Versions are written down first, and played much later
+- Versions are made by others, and we then pick one out
+Y: Editing goes on without a final printing.
+Q: What is the main objection to Dennett?
++ He explains reports of experience, but not experience itself
+- He explains the experience of animals, but not of humans
+- He explains the brain, but has never read any philosophy
+Y: On this, thoughtful people have been divided for thirty years.
+K: Tell the last hour as a story. What did you leave out so that it became one?
+M: A strong answer finds something that did not fit, and asks who did the leaving out.
+T: Write two honest but quite different versions of your last week, ten lines each. Which one would you call "me"?
+S: Consciousness Explained | https://en.wikipedia.org/wiki/Consciousness_Explained
+S: Consciousness, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/consciousness/
+
+## hard-problem | The mill and the hard problem | philosophical
+G: Understand the question that is still left when everything has been explained.
+I: Leibniz wrote in 1714: imagine a machine that thinks, enlarged until one can walk into it as into a **mill**. One would find parts that push one another, and never anything that would explain a perception. Three hundred years later we can walk into the mill. We see cells pushing one another.
+I: In 1995 David Chalmers gave the matter a name. The easy problems: how does the brain sort stimuli, control behavior, report on itself? Hard enough, but one knows what an answer would look like. The **hard problem**: why is all this accompanied by experience? Why does it not all go on in the dark? He imagines a being that is like you in every atom and says the same things, and in which there is nobody at home. If one can think this without contradiction, he says, physics leaves something out.
+I: In a survey of 2020, about 62 percent of the philosophers asked said that there really is a hard problem, and about 30 percent said that there is not. In 1998 Chalmers had bet a case of wine with the brain researcher Christof Koch that in 25 years the matter would not be cleared up. In 2023 Koch brought him the wine.
+E: You know everything about the wavelength of a sunset. Your friend stands next to you and says: "Oh." The "oh" does not occur in your description.
+O: Once people thought that life could never be explained from dead matter, that a special force was needed. The question was not answered, it dissolved bit by bit. Perhaps this will go the same way. That we can imagine a being like us with nobody at home perhaps shows only how badly we imagine.
+L: Philosophical. That there is a gap in our explanation is hardly disputed. Whether there is a gap in the world is.
+Q: What makes the hard problem hard?
++ One could explain all behavior, and the question would remain
+- One would need larger machines, and these cost a lot of money
+- One would have to read all the books, and life is too short
+Y: "Easy" and "hard" are meant ironically here. The easy ones are hard too.
+Q: What does Leibniz's mill show?
++ From parts that push one another experience cannot be seen
+- From parts that push one another no machine can be made
+- From parts that push one another one can tell the owner
+Y: He concluded that perception does not come from machinery. Others conclude that we are standing too close.
+Q: What does the comparison with "the force of life" suggest?
++ That the riddle may dissolve through many small answers
+- That the riddle was already solved three centuries ago
+- That the riddle belongs to religion and not to research
+Y: A good comparison is not a proof. Here the disagreement is about whether it fits.
+K: What would someone who knew everything about your brain still not know about you?
+M: A strong answer tries both: first something that would be missing, then the reply of someone who says that nothing is missing.
+T: Explain the hard problem to a friend in two minutes, without the word "consciousness".
+S: The Hard Problem of Consciousness, Internet Encyclopedia of Philosophy | https://iep.utm.edu/hard-problem-of-conciousness/
+S: Decades-long bet on consciousness ends, Nature, 2023 | https://www.nature.com/articles/d41586-023-02120-8
+S: Zombies, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/zombies/
+
+## bat | What is it like to be a bat? | philosophical
+G: Reach a limit of empathy, and learn something from that.
+I: Thomas Nagel, whom you know from the lesson on the absurd, asked this question in 1974. A bat finds its way by its own screams and their echo. We know how this works. We can hang upside down in the attic and eat moths. Then we know what it would be like for **us** to behave like a bat. What it is like **for the bat**, we do not.
+I: From this he made the best-known definition there is. A being has consciousness if it is **like something** to be this being. A stone: nothing. A bat: something. What it is, is tied to a point of view. And science gets better the further it moves away from every point of view. So the better it gets, the further it moves from what it was supposed to explain.
+I: He does not conclude that it must be a ghost. He concludes that at present we do not even know what it would mean for experience to be something physical, just as someone before Einstein would not have understood the sentence "matter is energy". A modest and very uncomfortable position.
+E: Someone who was born blind and learns to find his way by clicking his tongue is closer to the bat than you are. And you, are you closer to your neighbor than to the bat? How do you know?
+O: Is there really a fact that we are missing here, or only an ability? Perhaps we do not know something that the bat knows. Perhaps we cannot do something that it can do. That would be less mysterious.
+L: Philosophical. The echolocation of bats is well studied. What it is like is not something anyone has measured.
+Q: What does "it is like something" mean here?
++ There is an inside, a way in which it is for the being
+- There is another being that it resembles in many ways
+- There is a word by which one can describe it properly
+Y: It is not about comparison. It is about whether there is anyone for whom it is.
+Q: Why does the fantasy with the attic not help?
++ It shows how it would be for me and not for the bat
+- It shows how it is for the bat and not how for me
+- It shows how it is for nobody, since nobody does it
+Y: That is also the most common mistake with people. Compare the lesson on getting perspective, and not only taking it.
+Q: What does Nagel conclude?
++ We do not yet understand how experience could be physical
+- We have proved that experience can never be physical
+- We ought to stop doing research on the brain of animals
+Y: He is reporting a lack of concepts, and not a victory.
+K: Of whom do you say "I know exactly how you feel", and what does it rest on?
+M: A strong answer finds the point at which one's own experience was simply laid over the other's.
+T: Ask someone today: "What is that like for you?" Do not answer with an experience of your own.
+S: Qualia, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/qualia/
+S: Thomas Nagel | https://en.wikipedia.org/wiki/Thomas_Nagel
+C: nagel-bat
+
+## mary | Mary leaves the room | philosophical
+G: Test the most elegant argument against the view that everything is physical.
+I: Frank Jackson told this story in 1982. Mary is a brilliant scientist who has lived all her life in a black and white room. From black and white books she learns **everything** that there is to know physically about color: wavelengths, eyes, nerves, what people say. Then the door opens, and she sees a red tomato. Does she learn anything new?
+I: Most people say yes: now she knows what red looks like. But she already knew everything physical. So there is something that is not physical. Three steps, and materialism is finished. That is why people have been trying for forty years to find the mistake.
+I: The best answers. First: she does not learn a fact but gains **an ability**, to recognize and to imagine red. Second: she learns an old fact in a new way, as one may know Clark Kent and be surprised by Superman. Third, Dennett's: if she really knew everything, she would not be surprised. We just cannot imagine what "everything" is. And then Jackson himself changed his mind, and has since argued against his own story.
+E: You have read everything about grief. Then your father dies. Did you learn something? A fact?
+O: The story lives on a feeling, "of course she learns something". Feelings about impossible cases are weak evidence. On the other hand: nearly everyone has the feeling, and whoever denies it owes an explanation.
+L: Philosophical. The inventor of the argument no longer accepts it. That does not refute it, but it is worth thinking about.
+Q: What is the argument supposed to prove?
++ That there are facts that physics does not include
+- That there are colors that nobody has ever yet seen
+- That there are people who learn better from experience
+Y: If she knew everything physical and still learns something, that something is not physical.
+Q: What does the answer with the ability say?
++ She can do something new, without knowing a new fact
+- She knows a new fact, but she can do nothing with it
+- She can do and know exactly the same as she had before
+Y: One can know everything about swimming and still sink.
+Q: What did Frank Jackson do later?
++ He gave up his own argument and argued against it
+- He repeated the experiment with a real Mary at home
+- He claimed that Dennett had stolen the idea from him
+Y: Compare the lesson on changing your mind. This is what it looks like in a career.
+K: What did you know everything about until you lived through it?
+M: A strong answer says exactly what was added: a fact, an ability, a weight, or a relationship.
+T: Try a food that you have only read about. Write down before and after what you know about its taste.
+S: Qualia: The Knowledge Argument, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/qualia-knowledge/
+
+## two-theories | Two theories go into the ring | mixed
+G: See how one can test what seems impossible to test.
+I: There are dozens of theories of consciousness. Two of them are well known. The **global workspace**: a piece of information becomes conscious when it is broadcast to the whole brain, like an announcement in a station. Then language, memory and planning can all use it. This has much to do with the front of the brain. The **integrated information theory**: consciousness is not a broadcast but a form of being connected. A system has as much of it as it is more than its parts. This lies more at the back.
+I: Usually each camp tests its own theory and finds it confirmed. From 2019 on they did something rare. Both sides sat down together with neutral researchers and wrote down **beforehand** which result would harm whom. Then 256 people were measured with three methods, in laboratories that belonged to neither side.
+I: The result appeared in 2025 in Nature. Some of it fitted each of the theories, and **central claims of both were in trouble**. Neither gave up. In 2023 there had even been an open letter in which more than a hundred researchers called one of the theories pseudoscience. The field is young, and loud.
+E: You and your sister quarrel over whether the dog is allowed on the sofa because it "always gets sick". Agree beforehand what you are going to count, and who will count. The quarrel gets smaller, even if nobody wins.
+O: Why did neither give up? Because every theory has a protective belt around it: that was not the core, the measurement was too coarse. This is often a bad sign. But if one threw theories away after the first setback, we would have none.
+L: Mixed. The experiment is one of the most careful in the field. No theory of consciousness is considered confirmed.
+Q: What was special about this experiment?
++ Opponents laid down together beforehand what would count
+- Opponents kept their results secret until the last moment
+- Opponents had each other's brains measured for the study
+Y: Compare the lessons on Popper and on the scout.
+Q: What was the outcome?
++ Both of the theories were in difficulty on central points
+- Both of the theories were completely confirmed by the data
+- One of them won, and the other has since been given up
+Y: A result with no winner is also a result.
+Q: What does "global workspace" mean?
++ Something is conscious if it is made available to many parts
+- Something is conscious if it is stored in one single place
+- Something is conscious if it is said aloud to other people
+Y: The station announcement is there for everyone who can use it.
+K: Which of your convictions has a protective belt, and what is it made of?
+M: A strong answer names the result that would really count against it.
+T: Choose a standing quarrel. Write down with the other person: "I would change my mind if..." Both of you.
+S: Adversarial testing of two theories of consciousness, Nature, 2025 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136/
+S: Integrated information theory | https://en.wikipedia.org/wiki/Integrated_information_theory
+S: The Neuroscience of Consciousness, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/consciousness-neuroscience/
+
+## behind-silence | Someone may be there | well
+G: Learn why the question of consciousness is not a game.
+I: In 2006 Adrian Owen put a young woman in the scanner who had not reacted to anything for five months after a car accident. The diagnosis was vegetative state. He asked her: **imagine that you are playing tennis**. Then: imagine that you are walking through your home. Her brain did in each case what the brains of healthy people do. She had heard, understood, and joined in.
+I: In a large study of 2024 with patients who did not follow any instruction at the bedside, about **one in four** showed such a hidden reaction. That does not mean that they are awake as you are. It means that lying still and saying nothing are not proof that no one is there.
+I: From this follows a rule that reaches far beyond the hospital. **Not seeing any sign is not the same as seeing a sign that there is nothing.** The question is always whether the test could have found it at all. For centuries people operated on babies with little anesthesia, some still in the 1980s, because they supposedly did not feel pain.
+E: Your grandfather in the nursing home no longer speaks. The nurse talks over his head about the weekend. You take his hand and tell him about the garden. If you are mistaken, what have you lost?
+O: The hope can also torment. Families cling to every twitch, and most of the patients who are like this for a long time do not come back. A sign in a scanner does not say whether someone would want to go on living like this. Whoever tests must be able to deal with the answer.
+L: Well supported. Several methods show it, in many hospitals. How much these people experience is open.
+N: In a ward there are 20 patients who do not react to any instruction. If the share from the study of 2024 is right, how many of them can be expected to show a hidden reaction? | 5 | 0.5 | patients
+Y: A quarter of 20 is 5. Nobody at the bedside can tell which ones.
+Q: Why did Owen ask her to imagine tennis?
++ It activates a part of the brain that can be recognized
+- It is the sport that most of the patients had played
+- It relaxes the body, so that the scanner works better
+Y: Two tasks, two different patterns, and that is enough for yes and no.
+Q: Which rule follows from it?
++ First ask whether the test could have found anything
+- First ask whether the patient had asked for the test
+- First ask whether the result will be a comfort to us
+Y: Compare the lesson on the ghosts and on missing evidence.
+K: Whom do you treat as if there were no one there?
+M: A strong answer names a person or a situation, and one small thing that would be different if there were someone.
+T: Today speak to someone about whom others usually speak in the third person while they are present.
+S: Cognitive Motor Dissociation in Disorders of Consciousness, 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7617195/
+S: Detecting awareness in the vegetative state, 2012 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3503880/
+
+## animal-minds | Who else is there? | mixed
+G: Think about where consciousness ends, and what follows from not knowing.
+I: Descartes considered animals to be machines. A cry was the creaking of a wheel. Hardly anyone in research believes this any more. In 2024 more than 500 scholars signed the **New York Declaration**: strong scientific support for consciousness in mammals and birds, and at least a realistic possibility in all vertebrates and in many invertebrates, among them octopuses, crabs and insects.
+I: What do they rely on? Bumblebees roll little balls for no reward, as if they were playing. Cleaner fish that see a mark on themselves in the mirror try to scrape it off. Octopuses avoid a place where something hurt them, and prefer one where they were given a painkiller. **None of it is proof.** The octopus separated from us more than 500 million years ago. If there is someone in there, mind was invented twice.
+I: Zhuangzi was walking by a river and said: how happy the fish are! His friend: you are not a fish, how do you know? Zhuangzi: you are not me, how do you know that I do not know it? This is the whole problem, 2,300 years old and in three sentences.
+E: You step over a snail on the way to work. Why? If it feels nothing, the detour is a habit. If it does feel something, you have saved an entire world from your shoe.
+O: We are too generous with whatever has large eyes, and too stingy with whatever has a shell. Our feeling is a bad measuring device. And if one takes every possibility seriously, one can hardly take a step any more. Jains sweep the path before them. Somewhere a line has to be drawn, and no one knows where.
+L: Mixed. For mammals and birds the support is strong. For insects it is a possibility that one can argue about.
+Q: What does the New York Declaration say about insects?
++ Consciousness in them is a realistic possibility
+- Consciousness in them has now been fully proved
+- Consciousness in them can be safely ruled out
+Y: Three levels of certainty, cleanly separated. One can learn from the wording.
+Q: Why is the octopus such an important case?
++ Its line separated from ours before there were complex brains
+- Its brain is built in nearly the same way as that of a human
+- Its life lasts so long that one can teach it a real language
+Y: If it is conscious, then consciousness does not need our kind of brain.
+Q: What does Zhuangzi's answer to his friend do?
++ It turns the doubt against the one who is doubting
+- It gives a proof that fish are really happy there
+- It admits that he had been wrong about the fishes
+Y: Whoever doubts the fish's mind must also doubt his friend's.
+K: Where do you draw your line, and by what do you go when you do it?
+M: A strong answer gives a criterion, applies it to a case that hurts, and does not bend it afterward.
+T: Watch one animal for ten minutes without giving it a feeling. Then ten with. What did you see in each case?
+S: Animal consciousness, with the text of the Declaration | https://en.wikipedia.org/wiki/Animal_consciousness
+S: Animal Consciousness, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/consciousness-animal/
+S: Cleaner wrasse pass the mark test, 2018 | https://www.biorxiv.org/content/10.1101/397067v1
+
+## turing-game | The imitation game | mixed
+G: Read the most famous test for machines as it was meant.
+I: Alan Turing wrote in 1950: the question whether machines can think is too meaningless to deserve discussion. He replaced it with a **game**. You write to two people you cannot see. One of them is a machine. If you cannot tell which, why should you refuse it what you grant to people on just the same basis? He called this the polite convention that everyone thinks.
+I: He guessed that in about fifty years an average questioner would have at most a 70 percent chance of being right after five minutes. In 2025 researchers in San Diego played the game with new language models. One of them, told to play the part of a person, was taken for the human being **in 73 percent of the conversations**, more often than the real people. So the test has been passed. And the question has not been answered.
+I: For it has turned out that the test measures how we judge. As early as 1966 a very small program by the name of ELIZA, which mostly repeated what people wrote as a question, had users who told it their hearts. We put a mind in wherever something answers us.
+E: The tutor in this app is such a machine, and so was the one that wrote this lesson. It can explain Turing to you. That is not evidence that there is anyone there who understands him. It is not evidence against it either. Do not ask it: its answer was learned from texts written by people.
+O: So was yours, one could say. You also learned to speak of your feelings from others. The difference should lie in what happens **inside**, and exactly this was what Turing wanted to leave out.
+L: Mixed. The results of the game are measured. What they mean for thinking is philosophy. As of December 2026.
+Q: What was Turing's aim with the game?
++ To replace a vague question by one that can be tested
+- To prove once and for all that machines have feelings
+- To find a way in which spies could be recognized faster
+Y: It was a philosopher's move, made by a mathematician.
+Q: What did the case of ELIZA show?
++ People quickly ascribe understanding to what answers them
+- People quickly notice whenever a machine is answering them
+- People will never tell a machine something that is private
+Y: Its inventor, Joseph Weizenbaum, was so alarmed by this that he became a critic of his own field.
+Q: Why does passing the test not settle the question?
++ It shows what we take something for, and not what it is
+- It shows what it is, and not what we take something for
+- It shows only that the questioners were not intelligent
+Y: This is true in both directions, also for those who seem not to have a mind.
+K: How would you persuade someone that there is somebody in you, only in writing?
+M: A strong answer tries it and then notices which sentences a machine could have written as well.
+T: Give a friend three short texts, one by you, two by a program. Ask how they decided, not only whether they were right.
+S: The Turing Test, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/turing-test/
+S: Turing test, with the study of 2025 | https://en.wikipedia.org/wiki/Turing_test
+C: turing-machinery butler-machines
+
+## chinese-room | The man in the Chinese room | philosophical
+G: Take the strongest attack on thinking machines apart into its pieces.
+I: John Searle, 1980: I am sitting in a room. Through a slot come cards with Chinese characters. I understand no Chinese. But I have a thick book of rules in English: if you see this, write that. I push out cards. Outside they think that a Chinese person is sitting in there. **I still do not understand a word.** That is what every computer does. It pushes signs around according to their shape. It never gets to the meaning.
+I: The oldest reply: of course you do not understand. **The whole** understands, you with the book, slips and room. Searle: then I learn the book by heart and walk about in the open. Now the whole system is in me, and I still do not understand anything. The second reply: put the computer in a robot that sees and touches the things. Then the signs would be attached to the world.
+I: Today's language models are not a book of rules that anyone has written. They have found patterns in billions of sentences. Does that change anything? Some say: it is the same room, only bigger. Others: at this size "only pushing signs around" is as misleading as "only cells pushing one another". You know this sentence. It is Leibniz's mill once more.
+E: A student learns by heart how one solves an equation, and gets an A. She has no idea what it is for. Does she understand it? How much is missing, and what exactly?
+O: Searle's argument works too well. No single nerve cell of yours understands Chinese or English either. If the argument proves that a room cannot understand, it proves it for a head as well. Searle answered that brains have the right causal powers. Which ones these are, he could not say.
+L: Philosophical. No experiment decides it. About whether language models understand, researchers were split in half when they were asked in 2022.
+Q: What is the core of Searle's argument?
++ From the pushing around of signs no meaning comes about
+- From a room without windows one cannot learn a language
+- From a book of rules one can learn a language properly
+Y: Form and meaning are two things. The question is whether the first can bring about the second.
+Q: What does the reply of the system say?
++ Not the man understands, but the whole of which he is a part
+- Not the whole understands, but the man who has the rules
+- Not the man understands, but the one who wrote the letters
+Y: This is Minsky's position: understanding belongs to the society, and not to an agent.
+Q: What is the problem with the argument if one takes it seriously?
++ It would have to apply to the nerve cells in a head as well
+- It would have to apply only to people who live in China
+- It would have to apply only to computers before the year 2000
+Y: Searle needs a difference between cells and slips of paper, and he owes it to us.
+K: What do you use every day correctly without understanding it?
+M: A strong answer says what would have to be added for you to say: now I understand.
+T: Explain something to a language model that you only half understand, and have it ask you questions. At which question do you fall back on phrases?
+S: The Chinese Room Argument, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/chinese-room/
+S: What do researchers in language technology believe, survey, 2022 | https://arxiv.org/abs/2208.12852
+
+## panpsychism | Perhaps it goes all the way down | philosophical
+G: Give a strange idea an honest quarter of an hour.
+I: If experience cannot come from what is wholly without experience, there are two ways out. Either it does not really exist. Or **it was there from the beginning**. The second is called panpsychism. Not: stones think. But: something extremely simple belonging to experience is a basic property of the world, like mass. Out of it, in the right arrangement, someone comes to be.
+I: The best argument comes from Bertrand Russell and Arthur Eddington in the 1920s. Physics tells us what matter **does**: it attracts, repels, moves. What it is in itself, it does not say. There is one single place at which we know a piece of matter from the inside, our own brain. And there we find experience.
+I: Many cultures did not have to argue for this. In parts of Hindu Vedanta one consciousness lies at the bottom of everything. Spinoza held that everything is animated in different degrees. The idea that the world is dead and only we are alive is, seen historically, the exception.
+E: You look into an anthill. No ant knows the plan. Then someone asks: and does the hill notice anything? You laugh. Then you remember that you are a hill of cells.
+O: The hardest question is called the combination problem. How do many tiny experiences become one? A hundred people in a room who each think one word do not make a sentence that anyone is thinking. Whoever cannot answer this has only moved the riddle into the atoms.
+L: Philosophical. There is no experiment that speaks for it, and it is hard to see what one would look like.
+Q: What do serious panpsychists claim?
++ Something very simple belonging to experience is basic to matter
+- Stones and tables have thoughts and wishes just as people do
+- The spirits of the dead live on in trees, mountains and rivers
+Y: Knowing the weakest version of a view is easy. Look for the strongest one.
+Q: What is Russell's thought?
++ Physics says what matter does, not what it is in itself
+- Physics says what matter is, but not what it can still do
+- Physics says nothing about matter that is of any interest
+Y: This leaves a gap, and into it panpsychism puts experience.
+Q: What is the combination problem?
++ How many small experiences are supposed to become a large one
+- How many theories are supposed to be tested in one experiment
+- How many atoms are needed before a stone can begin to think
+Y: James had already raised it, with twelve people who each think of one word of a sentence.
+K: Which idea did you first find ridiculous and then no longer?
+M: A strong answer says what tipped it: an argument, a person, or merely getting used to it.
+T: Look at a tree for five minutes as if it were like something to be it. Then as if it were not. What do you do differently?
+S: Panpsychism, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/panpsychism/

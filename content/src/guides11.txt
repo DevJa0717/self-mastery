@@ -72,3 +72,130 @@ R: Choose one patient. What does he do better than you?
 R: Where in the book do you become suspicious? What exactly would you want to check?
 S: The Man Who Mistook His Wife for a Hat | https://en.wikipedia.org/wiki/The_Man_Who_Mistook_His_Wife_for_a_Hat
 S: Oliver Sacks | https://en.wikipedia.org/wiki/Oliver_Sacks
+
+@ milinda-chariot
+B: After Alexander's march, Greek kingdoms remained in what is now Afghanistan, Pakistan and northern India for some two hundred years. Menander I, in Pali Milinda, ruled there around the middle of the second century BCE. We have his coins, with Greek on one side and an Indian script on the other. One of them carries a wheel. Whether he became a Buddhist, as the tradition has it, is not certain.
+B: The book itself was put together later, between about 100 BCE and 200 CE, probably first in northern India. It is a conversation in the form of questions and answers, several hundred of them. In Burma it counts as part of the canon. "Yonakas" are the Greeks of his court, from "Ionian".
+B: You are reading a translation of 1890 by T. W. Rhys Davids, who had been a colonial official in Ceylon, learned Pali from monks, and founded the Pali Text Society with others. He puts "(no soul)" in brackets. In the Pali it says: **no person is found**.
+W: The structure is a trap set twice. First the king searches through the body and the mind of the monk for the monk and finds nobody. Then the monk does exactly the same with the king's chariot. Word for word. The king must either give up his chariot or accept the answer.
+W: Look at who says the solution. It is not the monk. **The king says it, about the chariot**, and Nagasena needs only to answer: just so. This is how good teachers work, and it is how Socrates works in the Meno.
+W: There is a pinprick before it: did you, who are so pampered, come on foot? The monk had walked. And there is an audience that roars with joy. The talk is meant to be fun.
+P: yet this, Sire, Nâgasena and so on, is only a generally understood term, a designation in common use || The name is not false. It is an agreement, like money.
+P: If that be so there is neither merit nor demerit || The most serious objection, and the king makes it at once. Without a doer, without guilt? The book returns to it several times. Its answer elsewhere: a flame that is handed on from lamp to lamp is neither the same nor another.
+P: Then is it all these Skandhas combined that are Nâgasena? || Skandhas are the five heaps: body, feeling, perception, formations of the will, consciousness. The monk says no even to the sum. A heap of parts of a chariot in the yard does not drive.
+P: Now let your Majesty get out of that if you can! || Five hundred Greeks are laughing at their king, and nobody loses his head. As a picture of a culture of debate this is not a small thing.
+P: It is on account of its having all these things || The turning point of the text. "On account of", not "is".
+P: when the Skandhas are there we talk of a "being" || A quotation from the nun Vajira, from the older discourses. The most famous picture about the self in Buddhism is thus, according to the tradition, by a woman. She was answering Mara, the tempter.
+D: Is a person only a name? In the Theravada tradition the answer is usually: in everyday speech there are persons, in the last analysis only processes. Later Nagarjuna went further: the parts, too, are only names. And a school of early Buddhists, the Pudgalavadins, insisted that there was something like a person after all, neither the same as the heaps nor different. For centuries they were by no means small.
+D: Hume wrote in 1739, without knowing any of this, that he never caught himself without a perception, and that he was nothing but a bundle. The likeness is astonishing. The aim is different: Hume went off to play backgammon. The monk wants people to suffer less.
+D: Critics of today say: the chariot has no inside. For a chariot it does not matter whether the parts belong together. For you it does, as soon as you have a toothache.
+A: The conversation has been told again and again in Asia, in Sri Lanka to schoolchildren. In the West it became an example in the philosophy of personal identity: Derek Parfit, who came to similar results by another way in 1984, quoted Buddhist texts at the end of his book and wrote that his view had made him less afraid of death.
+R: Repeat the test with something that you love: your city, your friendship, your work. Is it the parts? Is it something besides?
+R: Who is guilty if there is no doer? Write down the king's objection as strongly as you can.
+R: What would change today if you took your name for an agreement?
+S: Milinda Panha | https://en.wikipedia.org/wiki/Milinda_Panha
+S: Mind in Indian Buddhist Philosophy, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/mind-indian-buddhism/
+
+@ james-stream
+B: Psychology was young in 1890. In Leipzig Wilhelm Wundt had people sit in front of metronomes and take their sensations apart into elements, like a chemist. James found this admirable and boring. It could only have come about, he wrote, in a country whose people cannot be bored. He began at the other end: not with the parts but with what is really there, a whole, moving mind.
+B: The chapter first appeared as an essay in 1884, then in the big Principles, and finally, shortened, in the Briefer Course that you have here. His brother Henry, the novelist, was at the same time writing books in which almost everything happens in heads.
+W: James does something that looks simple: **he describes**. No experiment, no theory about where it comes from. He looks around in his lecture room and asks whose thoughts are in it. Then he finds four properties. It belongs to someone. It changes. It flows. It chooses.
+W: Almost every point has a picture: the bird that flies and perches, the snowflake in the warm hand, the gap in the shape of a forgotten name. Examine the pictures. They are not decoration. They are the evidence, for you can check them against yourself.
+W: At the end the tone becomes serious without warning. From attention James comes to character: what you notice again and again is what you will be made of.
+P: Absolute insulation, irreducible pluralism, is the law. || Nobody has ever had another person's thought. Buber would answer: but we meet. Both can be true.
+P: a painter would have to paint one part of it dark brown, another part bright yellow, to give its real sensational effect || The Impressionists were doing just this in the same years. We see the green that we know, and not the colors that arrive.
+P: We feel things differently accordingly as we are sleepy or awake, hungry or full, fresh or tired || Never judge your life at three in the morning. James knew what he was talking about.
+P: It is nothing jointed; it flows. || The sentence from which the phrase came. He was correcting the usual talk of a "train of thought".
+P: what we hear when the thunder crashes is not thunder pure, but thunder-breaking-upon-silence-and-contrasting-with-it || He makes one long word of it with hyphens, because the experience is one thing. Music works only like this. A single note is nothing.
+P: Let anyone try to cut a thought across in the middle and get a look at its section || Try it. Whoever looks at a thought has already another one. Meditators know this problem.
+P: Such a feeling of want is toto cœlo other than a want of feeling || "By the whole breadth of heaven". Not remembering is an experience in its own right, with a shape. You can say what it is not.
+P: Let four men make a tour in Europe. || The same trip, four worlds. Ask yourself which of the four you were on your last trip.
+P: The problem with the man is less what act he shall now resolve to do than what being he shall now choose to become. || Sartre might have written this, half a century later.
+P: we all draw the line of division between them in a different place || Me and not me. The line is the same for everyone and runs somewhere else for everyone. After this sentence the question of who is right becomes smaller.
+D: Is it true that consciousness flows? Some researchers think that it jumps, in frames of perhaps a tenth of a second, and that the flow is added afterward. Buddhist philosophers of the Abhidharma argued for moments two thousand years ago. James himself later doubted whether there is a "consciousness" at all, as a thing. In 1904 he wrote an essay with the title Does Consciousness Exist?, and answered: only as a function.
+D: Is his method reliable? Whoever looks at himself finds what he expects. The behaviorists therefore threw it out of psychology for half a century. It came back, because one cannot study experience without asking anyone about it.
+D: And in fact he is describing one mind, that of an educated man at a desk. Other people report that they hardly ever think in words, or that they see no pictures inwardly. Ask around.
+A: In 1918 the writer May Sinclair used "stream of consciousness" for the novels of Dorothy Richardson. After that it was applied to Joyce and Woolf. Gertrude Stein had studied with James. You will find the river in jazz as well, and in every film that wanders with someone's thoughts.
+R: Write for five minutes without stopping what goes through your head. Mark the flights in one color and the perchings in another.
+R: What do you no longer notice, although you see it every day? What does that say about your interests?
+R: Which of the four travelers would you like to be for one day?
+S: William James, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/james/
+S: Psychology: Briefer Course, Project Gutenberg | https://www.gutenberg.org/ebooks/55262
+S: Stream of consciousness | https://en.wikipedia.org/wiki/Stream_of_consciousness
+
+@ butler-machines
+B: Samuel Butler, son and grandson of clergymen, did not want to become one, and at twenty-three went to New Zealand to raise sheep. There, in a hut at the end of the world, he read Darwin's Origin of Species, which had just come out. In 1863 he sent a letter to a newspaper in Christchurch, "Darwin among the Machines". If living things develop through selection, he asked, what is happening with the machines? They are being selected faster than we are.
+B: Back in London he made a novel of it in 1872. Erewhon is "nowhere", spelled backward, nearly. A traveler crosses a mountain range and finds a people that punishes illness and treats crime like an illness. In the museum there are broken machines. Hundreds of years ago a scholar had written a book, and after a civil war everything that had been invented in the last 271 years was destroyed. You are reading from this book.
+W: Pay attention to who is speaking. **Butler invents a traveler, who translates a scholar.** So he need not vouch for any sentence. He plays the clever fool who takes a thought seriously until it hurts. In the preface to the second edition he assured his readers that he had not meant to make fun of Darwin. Nobody quite knew what he had meant.
+W: The argument goes in steps. First: consciousness came into the world once from things that had none. So it can happen again. Second: where is the line? A plant that catches flies, a potato in the cellar. Third: machines are developing incomparably faster. Fourth, and this is the best part: they do not need to want anything in order to rule. It is enough that we need them.
+W: We have shortened it. The passages come from two of the three chapters.
+P: Is it not possible then that there may be even yet new channels dug out for consciousness, though we can detect no signs of them at present? || The strongest sentence of the text. It claims nothing. It only takes from us the certainty that we are the end.
+P: Where does consciousness begin, and where end? Who can draw the line? Who can draw any line? || Compare the lesson on animals. The question has not moved an inch in 150 years.
+P: If this is unconsciousness, where is the use of consciousness? || Blindsight, asked by a sheep farmer.
+P: Even a potato in a dark cellar has a certain low cunning about him || He is funny here, and means it. Today there are serious books about the behavior of plants, and serious opponents.
+P: Neither of these things makes a noise on being boiled or opened, and noise appeals to us more strongly than anything else || The bitterest line. We grant feelings to whoever screams. Everyone who is quiet has bad luck.
+P: what I fear is the extraordinary rapidity with which they are becoming something very different to what they are at present || Not the state, but the speed. This is what the letters say that researchers sign today.
+P: It is said by some that our blood is composed of infinite living agents || One hundred and fourteen years before Minsky. The word is the same.
+P: But the servant glides by imperceptible approaches into the master || There is no revolt in Butler, no robot with a gun. There is only a day on which one can no longer do without. Think of your telephone.
+P: they serve that they may rule || The core in five words.
+P: Are there not probably more men engaged in tending machinery than in tending men? || Marx had published Capital five years earlier, with the same observation in another key.
+D: As a prediction it is astonishing, and as an argument it has holes. Machines do not reproduce by themselves and do not struggle for existence. People do that for them, for money. So the question "What do the machines want?" often hides another one: **who earns by it?**
+D: Some take the text as a warning, others as a satire on people who see evolution everywhere. Butler himself later moved on to defend a kind of memory in all living things, and quarreled bitterly with Darwin. He thought the potato was closer to the truth than the machine.
+D: Would the solution of the Erewhonians, to smash everything, be right? Butler lets his scholar say that we would be extinct in six weeks without tools. We are the animal that has moved part of itself outside.
+A: George Orwell praised the book in a radio talk in 1945. In Frank Herbert's Dune there was a "Butlerian Jihad" against thinking machines. Alan Turing mentioned Butler in 1951 at the end of a lecture: at some stage we should have to expect the machines to take control, "in the way that is mentioned in Samuel Butler's Erewhon". The French philosophers Deleuze and Guattari built on the chapter in 1972.
+R: Without which machine would you be helpless in a week? Who has the off switch?
+R: Replace "machine" with "company" throughout one paragraph. Does it become truer or less true?
+R: Which being do you not take seriously because it makes no noise?
+S: Erewhon | https://en.wikipedia.org/wiki/Erewhon
+S: Erewhon, Project Gutenberg | https://www.gutenberg.org/ebooks/1906
+
+@ minsky-society
+B: Marvin Minsky, born in New York in 1927, built a machine out of 40 artificial nerve cells in 1951, which was to learn like a rat in a maze. In 1956 he was one of those who invited people to the meeting at Dartmouth at which the field got its name, artificial intelligence. At MIT he founded a laboratory with John McCarthy. In 1969 he and Seymour Papert wrote a book on the limits of simple neural networks. For a long time it was blamed for the fact that hardly any money went to this research afterward.
+B: In the early seventies he and Papert tried to get a robot with a hand and a camera to build a tower of toy blocks. It was humiliating. Out of all the little steps that a child does without thinking, the theory of the society of mind came into being. Papert had worked with Piaget, and the child is in every chapter.
+W: Each essay is exactly one page long. The author explains why: a mind is made of small parts that support one another, and so is the book. **You may begin anywhere.** Cross-references lead you on. If one page tells you nothing, turn it over.
+W: Four ideas are worth looking for. **Agents and agencies**: seen from below a mere switch, seen from above "someone who can do something". **K-lines**: a memory is not a picture in a drawer, it is a thread that ties together the agents that were active at the time, so that you get into the same state again. **Censors and suppressors**: a part of the mind works only on preventing things. Jokes, he says, are a way of learning what one had better not think. **The Papert principle**: growing up does not mean only getting new skills but new managers for the old ones.
+W: A good way through: chapters 1 to 6, then 8 on memory, 17 on development, 27 on censors and jokes. That is about a hundred short pages. The text is available free of charge online, see below.
+D: Critics object that there is hardly an experiment in the book, and hardly a mention of the brain. It is a construction kit of guesses. Minsky would have agreed and asked what you would build with it. The successful programs of today, large networks that learn from data, are not made of agents that someone thought up. In this respect his way was not the one that won.
+D: And yet something of it is coming back: systems in which several programs with separate tasks work together and check one another. Whether this is more than the word agent is being argued.
+D: On consciousness Minsky was brusque. He called it a suitcase word: we pack twenty different things into it and wonder that it is so heavy. Nagel and Chalmers would say: you have unpacked everything except the one thing.
+D: In 2019 Minsky's name came up in connection with the case of Jeffrey Epstein, in the statement of a witness. He had died in 2016, and his widow denied it. One can know this and still read the book, and one should know it.
+A: The picture of the many has become common property. In psychotherapy there is a method with inner parts, developed separately in the eighties by Richard Schwartz. The film Inside Out shows it to children. In Buddhism and in Hume it was there long before.
+R: Which three of your agents are always quarreling, and who profits?
+R: Find your censor. What does it forbid you to think, and since when?
+R: What would a page of your own look like? Write one, exactly one page, about something that you can do and cannot explain.
+S: The Society of Mind, the text online | http://aurellem.org/society-of-mind/
+S: Minsky's course at MIT, lectures of 2011 | https://ocw.mit.edu/courses/6-868j-the-society-of-mind-fall-2011/
+S: Marvin Minsky | https://en.wikipedia.org/wiki/Marvin_Minsky
+
+@ nagel-bat
+B: In 1974 the mood in philosophy was confident. Mental states were states of the brain, just as water is H2O and lightning is electricity. It was only a matter of time. Thomas Nagel, thirty-seven years old, born in Belgrade to Jewish refugees from Germany, wrote fifteen pages against this. He does not say that it is wrong. He says that we do not understand what it is supposed to mean.
+B: He had come across bats in person, he says: anyone who has spent some time in a closed room with an excited bat knows what it is to meet a fundamentally alien form of life.
+W: The essay has three movements. First the definition: an organism has conscious mental states if there is something that it is like **to be** that organism. Then the bat, as a case that is close enough to us for us to believe that there is something, and far enough away for us not to know what. Then the general point: the methods of science consist in leaving points of view behind. With lightning this is right. With experience one leaves behind the thing itself.
+W: Read it with one question: is he speaking about what we **can** know, or about what **is**? He slides between the two, and the whole dispute hangs on it.
+W: Do not skip the ending. He proposes an "objective phenomenology": a language in which one could describe experience to beings who do not have it. Someone who was born blind asked, whether red is not like the sound of a trumpet. He thinks we could do better than that.
+D: Daniel Dennett answered that the bat is not so foreign to us at all. One can find out quite a lot about what matters to it, what it notices and what it does not. What would be left after this is nothing. Kathleen Akins looked closely at what the brain of the bat does with echoes, and concluded that perhaps there is not such a "point of view" there as we imagine.
+D: Laurence Nemirow and David Lewis said: what we lack is an ability, not a piece of knowledge.
+D: Feminists and historians have asked a different question: why the bat, when we do not even ask what it is like to be the person who cleans the office? Nagel himself touches on it. The problem, he says, exists between persons too, for instance with someone who has been deaf and blind from birth.
+A: "What it is like" has become a technical term. Hardly a paper on consciousness does without it. David Chalmers built his hard problem on it. In 2012 Nagel published the book Mind and Cosmos, in which he doubted that evolution as it is now understood can explain mind. Many colleagues were angry. He said that he was an atheist and simply not satisfied.
+R: Choose a person whose life you think you know well. Write three questions to which you honestly do not know the answer.
+R: What do you want to know about the bat that no measurement could tell you? Try to say it precisely.
+R: Does the essay give you reverence for other minds, or only an excuse for not understanding them?
+S: What Is It Like to Be a Bat? | https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F
+S: The essay in The Philosophical Review, 1974 | https://doi.org/10.2307/2183914
+
+@ turing-machinery
+B: Alan Turing had described in 1936, at twenty-four, what a computer is, before there was one. In the war he had a leading part in breaking the German Enigma at Bletchley Park. No one was allowed to know. In 1950 he was working in Manchester on one of the first real computers, a room full of tubes with a memory smaller than that of a greeting card that plays a tune.
+B: Two years later he was convicted for a relationship with a man, which was a crime in England, and was made to take hormones. In 1954 he died of cyanide poisoning. The inquest said suicide. In 2013 he was pardoned by the Queen. When you read that he asks how one can tell from outside what someone is, you may think of this. It is an interpretation, and he does not say it.
+W: It is one of the most readable essays in the whole of philosophy. At the beginning there is a party game: a man and a woman in another room, written answers, who is who? Then he replaces one of them with a machine. **He answers a question by exchanging it for a better one**, and says so.
+W: The middle consists of nine objections, one after another, and he answers each: the theological one, the heads in the sand, the mathematical one from Gödel, consciousness, "but it can never enjoy strawberries and cream", Lady Lovelace's, who said that a machine can only do what we tell it, the nervous system, the rules of behavior, and telepathy. The last one is no joke. He held the evidence for telepathy to be overwhelming, and was wrong.
+W: The last section is the most important today. Do not build a grown-up mind, he says, build a **child's mind** and teach it. With reward and punishment, and with an element of chance. That is quite near to what has been done since about 2010.
+D: Is the game a definition of thinking, or only evidence? Read closely: he calls the original question too meaningless to deserve discussion, and predicts that at the end of the century people will speak of thinking machines without expecting to be contradicted. So he is speaking about words and habits, and not about souls.
+D: Searle's Chinese room is directed against this. Ned Block imagined a machine that has all possible conversations stored as a list. It would pass the test and would be as clever as a toaster. Turing would perhaps have asked how you know that about your neighbor.
+D: Lady Lovelace deserves a better hearing than she is given. She wrote in 1843 that the machine has no pretensions to originate anything. Whether new texts from old ones are something new is being argued over today in courts.
+A: For fifty years the test was something for competitions. Since 2022 millions of people have been playing it every day without having been asked. In 2025 a language model that had been told to play a person was taken for the human more often than the human was. The banknote for fifty pounds bears his portrait.
+R: Take his nine objections. Which do you hold yourself, and what is his answer to it?
+R: He proposes to teach a machine like a child. What would you teach it first, and what would you be careful not to teach it?
+R: Where do you apply the "polite convention" that everyone thinks, and where not?
+S: Computing Machinery and Intelligence, the full text | https://courses.cs.umbc.edu/471/papers/turing.pdf
+S: Computing Machinery and Intelligence | https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence
+S: Alan Turing, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/turing/
