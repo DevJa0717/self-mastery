@@ -26,7 +26,7 @@ P: with his teeth set and his tongue pressed to the roof of his mouth || The bod
 P: The thought that he does not want to think, he will not think || A tremendous promise. Whether anyone has fulfilled it we cannot test. As a direction it is clear: not to have fewer thoughts, but to be less at their mercy.
 D: Cognitive therapists have found much that is familiar here: shifting attention, weighing costs, letting a thought pass. The differences matter as well. Therapy asks whether a thought is true. This text asks what it leads to.
 D: The last step has been criticized since research on suppression showed that forbidden thoughts tend to return. A defender would say that the order takes care of this. A critic would say that readers in distress will jump to step five, because it feels like doing something.
-A: In Thailand, Burma and Sri Lanka the discourse is still used in teaching meditation. In the West it is less known than the one on mindfulness, though it is the more useful one at three in the morning.
+A: The discourse is less known in the West than the one on mindfulness, though it is the more useful one at three in the morning.
 R: At which step do you usually give up, and what do you do then?
 R: What is the "hurry" behind your most frequent thought?
 S: Middle Discourse 20, SuttaCentral | https://suttacentral.net/mn20
@@ -43,7 +43,7 @@ P: as long as no unpleasant words reach him || Here the story is turned toward t
 P: anyone who let his mind turn to hate because of it would not be carrying out my teaching || Look exactly at what is asked. Not that you should agree, nor that you should not run away. The demand concerns hatred alone. Whether this can be separated from defending yourself is the open question.
 D: There is a hard modern objection. The one who is hit is a servant, and the text is interested in the lady's inner state. Afterward it says nothing about Kali's wound. Those who use the parable to teach staff to be calm repeat this blindness.
 D: Is the saying about the saw a rule or an exaggeration? Some have taken it literally, as a measure for monks under torture. Others read it as one reads the plucked-out eye in the Gospel: as a picture whose size is the message. Compare it with the Sermon on the Mount, which is also in the library.
-A: "The simile of the saw" is a fixed expression in Buddhist countries, somewhat like "the other cheek" elsewhere.
+A: The saw returns in discourse 28, where a monk who is being beaten is told to remember it. So the early tradition itself already quoted the picture as a known one, somewhat as people elsewhere say "the other cheek".
 R: Who is the Kali in your life, whose good work makes you look calm?
 R: Is there a difference between not hating and not resisting? Give a case.
 S: Middle Discourse 21, SuttaCentral | https://suttacentral.net/mn21
@@ -51,7 +51,7 @@ S: Ethics in Indian Buddhism, Stanford Encyclopedia of Philosophy | https://plat
 
 @ mn-raft
 B: Both pictures come from discourse 22, which begins with a quarrel. A monk named Arittha, formerly a trainer of vultures, claims that the teacher had said that sensual pleasures are no obstacle. The others try to argue him out of it. He does not give way. So the question is how one can hear someone's words correctly and still get them entirely wrong.
-B: Snakes and rivers were everyday dangers on the plain of the Ganges. In the rainy season a river could be miles wide, and bridges were rare. People who built rafts and left them on the bank were a common sight.
+B: Snakes and rivers were everyday dangers on the plain of the Ganges. In the rainy season a river could be miles wide, and a traveler without a boat had to build something. The text says expressly that there is no ferry and no bridge.
 W: The two pictures correct each other. The snake warns of **bad grasping**: with the wrong purpose, even a true teaching is harmful. The raft warns of **good grasping that lasts too long**. Whoever knows only the first becomes a dogmatist with correct technique. Whoever knows only the second throws the raft away in the middle of the stream.
 W: Notice the calculation in the raft story. The man considers. He is grateful. Gratitude is precisely the trap: this raft has been of great help to me. The text does not laugh at the feeling. It only asks what should be done with a raft.
 P: They learn it for the sake of finding fault with others || How did he know? Every generation of students includes people for whom an idea is a stick. The text gives a reliable sign: they never come to the good for which one learns it.
@@ -60,7 +60,7 @@ P: It is for crossing over, and not for holding on to || The key sentence. In Pa
 P: you will let go even of good teachings, and how much more of bad ones || Commentators have worried about this line. Does he really mean his own teaching, or only pleasant states of meditation? The wording allows both. The careful reading is narrower, and the bolder one has been the more influential.
 D: The Diamond Sutra, some centuries later, quotes the raft and draws the radical conclusion. Zen went further still: "If you meet the Buddha, kill him." Theravada teachers reply that the raft is left behind on the **other** shore, and that most people who quote the parable are not wet yet.
 D: Wittgenstein ends his Tractatus with a ladder that one must throw away after climbing up. There is no evidence that he knew the raft. The same thought can be had twice.
-A: It has become the most quoted defense of Buddhism against its own dogmatism. Critics of organized Buddhism, among them B. R. Ambedkar, have measured institutions by it.
+A: It has become the most quoted defense of Buddhism against its own dogmatism. You can hold it up to any school that has begun to defend itself more than its purpose.
 R: Where in your thinking do you hold a snake by the tail?
 R: What would be a sign that you have reached the other shore, and are not only tired of paddling?
 S: Middle Discourse 22, SuttaCentral | https://suttacentral.net/mn22
@@ -94,7 +94,7 @@ P: While you are doing it, you should look at it || The middle moment. We know t
 P: you may live glad and joyful || The mirror also shows what was good. Many self-examinations leave this out. The text demands that you be happy about it, and calls this training.
 D: A modern parent hears something else as well: a father who left when the child was born now explains to him what honesty is. The texts see no contradiction. In another place the grandfather complains bitterly about the ordination and gets a rule that in future no child may be ordained without the parents' consent.
 D: The philosopher Damien Keown and others discuss whether early Buddhist ethics looks at consequences or at character. This text looks like consequences: does it harm? But the harm includes harm to oneself, and what is being trained is a habit of looking. So perhaps it is both.
-A: In Thailand and Sri Lanka it is used in school. The three questions make a good evening exercise that takes two minutes. Compare them with the evening review that Seneca describes.
+A: The three questions make a good evening exercise that takes two minutes. Compare them with the evening review that Seneca describes.
 R: What did you say today "only as a joke"?
 R: Which act from today would you have broken off halfway if you had looked?
 S: Middle Discourse 61, SuttaCentral | https://suttacentral.net/mn61
@@ -153,7 +153,7 @@ S: Angulimala, an overview | https://en.wikipedia.org/wiki/A%E1%B9%85gulim%C4%81
 
 @ mn-night
 B: These verses stand at the center of discourse 131 and return in the three that follow it. They were evidently known and prized: monks are asked whether they know them by heart. The title, Bhaddekaratta, has puzzled translators. "One good night" is one reading, others are "a single excellent night" or "an auspicious day".
-B: In Pali there are four-line stanzas with eight syllables to the line, the common meter of the epics. They were made to be recited while walking.
+B: In Pali there are four-line stanzas with eight syllables to the line, the common meter of the epics. They were made to be learned by heart and recited.
 W: The poem first closes two doors. Past: left behind. Future: not reached. Then it opens a third, and does not say "enjoy it". It says **see it clearly**. This is a different thing from the advice to live in the moment, which one finds on calendars.
 W: In the middle stands a sentence like a blow, with death in it. After it, everything is calm again. The night of the title is not a night of sleep. It is one that a person has spent awake.
 P: The past has been left behind. / The future has not been reached || Two statements, not two commands. They only describe the situation. Regret and worry are attempts to live at an address where nobody is at home.
