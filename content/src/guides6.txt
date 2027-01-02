@@ -63,7 +63,7 @@ P: to recommend thrift to the poor is both grotesque and insulting. It is like a
 P: If the Socialism is Authoritarian; if there are Governments armed with economic power as they are now with political power || Written 26 years before the Russian Revolution. One of the clearest warnings came from a man in a velvet jacket.
 D: Then he makes a serious mistake, and you should catch him at it. He claims that the enslaved in America did hardly anything for their own freedom. That is **false**. There were revolts and escapes throughout, and about 180,000 Black soldiers fought for the Union. Du Bois wrote in 1935 of a general strike of the enslaved. Wilde is repeating what a gentleman in London had heard. This is testimonial injustice, in a text on liberation.
 D: Is this socialism at all? George Orwell reviewed the essay in 1948 and found it touching and naive: Wilde assumed that machines would do the work and that there was enough of everything. Others see in this assumption the actual point, since without abundance there is no freedom.
-A: The essay was banned in tsarist Russia and read there all the more. In the 1960s it was discovered again. It is one of the few texts that both anarchists and lovers of art regard as their own.
+A: The Russian anarchist Peter Kropotkin admired the essay, and wrote that some of its words were worth engraving. Wilde had read him and called himself an anarchist too. It is one of the few texts that both anarchists and lovers of art regard as their own.
 R: Which of his reversals can you not refute?
 R: Where do you help in such a way that nothing has to change?
 S: The Soul of Man under Socialism, Project Gutenberg | https://www.gutenberg.org/ebooks/1017
@@ -131,7 +131,7 @@ P: Impervious to logic of reason, and it is highly sensitive to logic of force |
 P: with which doctor studies unruly and unreasonable individual || Good advice, arrogant picture. In it, only one side is ill.
 P: There is nothing as dangerous or as terrifying as the unknown || His argument for educating the public. A few years later the politics of fear took over just the same.
 P: the greatest danger that can befall us in coping with this problem of Soviet communism, is that we shall allow ourselves to become like those with whom we are coping || The last sentence, and the best. In the same months began the loyalty tests, and later came secret coups. He himself had a hand in founding covert operations and called it the greatest mistake he ever made.
-D: Was he right? The Soviet Union did in the end collapse from within, as he had thought possible. His admirers call this one of the best forecasts in diplomacy. Critics say that containment cost millions of lives, in Korea and Vietnam above all. Kennan himself was against the war in Vietnam. In 1997, at 93, he called the eastward expansion of NATO a "fateful error". Whether he was right about this too is being argued bitterly, since the countries of Eastern Europe wanted to join for reasons of their own.
+D: Was he right? The Soviet Union did in the end collapse from within, as he had thought possible. His admirers call this one of the best forecasts in diplomacy. Critics say that containment cost millions of lives, in Korea and Vietnam above all. Kennan himself was against the war in Vietnam. In February 1997, a few days before he turned 93, he called the eastward expansion of NATO a "fateful error". Whether he was right about this too is being argued bitterly, since the countries of Eastern Europe wanted to join for reasons of their own.
 D: Recently opened Soviet documents show that Stalin acted from both ideology and fear for security. Historians weigh the two differently.
 A: The telegram is taught in every school of diplomacy. Since about 2020 people have been writing "longer telegrams" about China.
 R: Replace "Soviet" by the name of a person with whom you are in conflict. What remains useful?
@@ -141,7 +141,7 @@ S: George F. Kennan, an overview | https://en.wikipedia.org/wiki/George_F._Kenna
 
 @ eisenhower
 B: Dwight D. Eisenhower had commanded the landing in Normandy and had then been president for eight years. On 17 January 1961, three days before the inauguration of John F. Kennedy, he said farewell on television. Drafts of the speech have been found which go back to 1959. So the warning was no mood.
-B: The background: a nuclear arsenal which had grown under him from about a thousand to over twenty thousand warheads, and constant talk of a "missile gap", which he knew from secret photographs did not exist. He could not say so publicly.
+B: The background: a nuclear arsenal which had grown under him from about a thousand to around twenty thousand warheads, and constant talk of a "missile gap", which he knew from secret photographs did not exist. He could not say so publicly.
 W: The speech is built on balance. For every "but" there is a "yes". Arms are necessary **and** they are dangerous. Research needs the state **and** can be bought by it. You can draw it as a pair of scales.
 W: The famous phrase was "military-industrial complex". Drafts had a longer version, and people argue about whether Congress was once included in it. Since he was speaking as a general, nobody could call him naive.
 P: Until the latest of our world conflicts, the United States had no armaments industry || Something that to us looks eternal was for him new, within his own life. That is the use of old people in politics.
@@ -285,7 +285,7 @@ S: Epicurus, Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/en
 S: Letter to Menoeceus, an overview | https://en.wikipedia.org/wiki/Letter_to_Menoeceus
 
 @ fdr-fear
-B: On 4 March 1933 a quarter of all workers in the United States had no job. Thousands of banks had failed, and that morning most of those left were closed. Three weeks earlier an assassin had shot at the president-elect in Miami and had fatally hit the mayor of Chicago. Franklin Roosevelt stood on legs that polio had paralyzed, held up by steel braces, and the public was not told how bad it was.
+B: On 4 March 1933 a quarter of all workers in the United States had no job. Thousands of banks had failed, and that morning most of those left were closed. Seventeen days earlier an assassin had shot at the president-elect in Miami and had hit the mayor of Chicago, who died two days after the inauguration. Franklin Roosevelt stood on legs that polio had paralyzed, held up by steel braces, and the public was not told how bad it was.
 B: The draft was written by his adviser Raymond Moley. The sentence about fear was added late, probably through another adviser, Louis Howe. Similar thoughts are in Thoreau, Bacon and Montaigne.
 W: The speech gives and takes in turn. First: we will be honest. Then: do not be afraid. Then: here is how bad it is. Then: it is not a plague of nature. And then comes the question of who is to blame. Up to that point it is an exercise in calm. From there it becomes an attack.
 W: Look at the religious language: "money changers", "plague of locusts", "when there is no vision the people perish". Everybody heard the Bible in it. The bankers are driven out of the temple.
